@@ -1,10 +1,63 @@
 {
-  "generatedAtSgt": "2026-11-29T11:20:07.545775+08:00",
+  "generatedAtSgt": "2026-11-29T21:43:20.840311+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 204,
+  "articleCount": 200,
   "analyses": [
+    {
+      "articleId": "c3adf412f04830a369ad6f0d89aabb17942608f0952311ad704d581132708a77",
+      "relevant": false,
+      "category": "REJECT",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "The article discusses advice from a child psychiatrist on how to limit smartphone use in children to promote better health and success.",
+      "assetClasses": [],
+      "geographies": [],
+      "sectors": [],
+      "investorImpact": "The article focuses on parenting and child psychiatry advice, offering no material financial, macroeconomic, or market impact for investors.",
+      "reasoning": "Despite passing initial collection filters due to keywords, the content is strictly lifestyle/parenting advice and has no bearing on financial markets, economic indicators, or corporate earnings, making it irrelevant for fund monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+      "publishedAtSgt": "2026-11-29T21:00:01+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-29T21:27:43+08:00"
+    },
+    {
+      "articleId": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "K-beauty is experiencing a global boom and strong social media popularity, but investors are questioning the long-term sustainability of the growth amid potential headwinds like tariff swings and fast-moving consumer trends.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "South Korea",
+        "Global"
+      ],
+      "sectors": [
+        "Consumer Staples",
+        "Retail",
+        "Beauty and Personal Care"
+      ],
+      "investorImpact": "Investors should weigh the viral growth and global demand of K-beauty against the risks of volatile consumer trends and potential tariff headwinds before committing long-term capital.",
+      "reasoning": "Classified as MARKET because it discusses global investor interest, sector growth trends, and market risks for the beauty industry. Sentiment is MIXED due to strong current popularity balanced against long-term sustainability concerns.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "publishedAtSgt": "2026-11-29T14:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-29T21:27:43+08:00"
+    },
     {
       "articleId": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
       "relevant": true,
@@ -5969,179 +6022,6 @@
       "collectorRelevanceScore": 71,
       "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
       "collectedAtSgt": "2026-11-16T16:01:54+08:00"
-    },
-    {
-      "articleId": "9f4f148c7778a2faeb29e5dd8497684c920d6367194a6b8a21afb37cd0e0b754",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "The upcoming Nasdaq IPO of a prominent AI chatbot creator and a light economic calendar featuring retail sales, industrial production, and Fed minutes are the key events for the stock market in the week ahead.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors will closely watch the AI company's IPO as a major test of investor appetite for artificial intelligence stocks, while upcoming economic data and Fed minutes will provide further direction on monetary policy.",
-      "reasoning": "Classified as MARKET and HIGH importance because it outlines major upcoming market catalysts including a historic tech IPO and key macroeconomic data releases.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "3 big things we're watching in the stock market in the week ahead",
-      "publishedAtSgt": "2026-11-15T23:26:20+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/15/3-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-16T01:14:06+08:00"
-    },
-    {
-      "articleId": "86df9fc3792a606843eb6f34bc26a6560dde242ebbcbb205ba21669f950a7ef4",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Experts discuss potential policy adjustments to address Social Security's funding shortfall, including adjustments to payroll taxes and senior tax breaks following political shifts.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Potential changes to Social Security funding and payroll taxes could impact disposable incomes, consumer spending, and corporate payroll expenses, affecting broad economic conditions and specific sectors.",
-      "reasoning": "The article discusses macro-level fiscal policy and social security funding issues which fall under economic news and have moderate relevance to overall market and consumer trends.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Social Security and the blue wave: What could happen to payroll taxes and senior tax breaks",
-      "publishedAtSgt": "2026-11-15T22:30:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/15/social-security-tax-changes-midterm-election.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-16T01:14:06+08:00"
-    },
-    {
-      "articleId": "1463ee5758f323cba0625ea5392cdcaeeb72d88978e17bdcadb824ac06f03a0f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "LOW",
-      "summary": "Major indexes experienced volatility due to AI earnings, economic releases, and a scandal involving Nvidia's former CEO, but analysts recommend maintaining a long-term horizon and tracking top Wall Street analyst ratings for attractive stock picks.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Provides general perspective on market volatility driven by AI earnings and macro factors, suggesting a long-term horizon, but lacks specific actionable trade recommendations.",
-      "reasoning": "The article discusses recent market volatility and analyst perspectives on long-term stock investing, categorizing it as MARKET sentiment with mixed drivers (AI earnings/scandal vs. long-term bullish views).",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Top Wall Street analysts are bullish on these 3 stocks for the long term",
-      "publishedAtSgt": "2026-11-15T20:49:07+08:00",
-      "url": "https://www.cnbc.com/2026/11/15/top-wall-street-analysts-are-bullish-on-these-3-stocks-for-the-long-term.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-16T01:14:06+08:00"
-    },
-    {
-      "articleId": "251f02296f227cddc72124485d5edb2df6c73ab42b38ac176bdcf1e0e1650918",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Anthropic's upcoming IPO is positioned as a pivotal event for the artificial intelligence sector, featuring $26 billion in collective investments from major tech firms like AMD, Broadcom, Google, Micron, Microsoft, Nvidia, and TSMC at an expected IPO price of $70 to $78 per share, potentially yielding over $90 billion in proceeds.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The IPO serves as a major litmus test for investor sentiment regarding the artificial intelligence trade, impacting broader technology valuations and capital flows into AI-related equities.",
-      "reasoning": "Classified as MARKET because it details a major initial public offering and its capitalization structure involving key technology heavyweights. It is of high importance due to its potential to dictate sector-wide sentiment and valuation benchmarks for AI investments.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic’s IPO lands as the embattled AI trade looks for a much-needed bright spot",
-      "publishedAtSgt": "2026-11-15T20:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-16T01:14:06+08:00"
-    },
-    {
-      "articleId": "790c380671a7c8dc8d4a1d23b56c7864d8e206e3727f14ff2fc8414ef209f327",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia experienced a major C-suite leadership shake-up that sent its shares tumbling nearly 13% for the week, rattling the broader AI trade and creating uncertainty on Wall Street.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The leadership crisis at Nvidia directly impacts semiconductor and technology equity valuations, creating volatility and prompting portfolio adjustments among investors exposed to the AI trade.",
-      "reasoning": "The article details a significant leadership crisis and subsequent stock sell-off in a major market bellwether, directly impacting market sentiment and sector performance, making it highly relevant for investment monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia's leadership crisis rattles the AI trade. Here's how we're adjusting our portfolio",
-      "publishedAtSgt": "2026-11-15T02:48:39+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/14/nvidias-leadership-crisis-rattles-wall-street-how-were-adjusting.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-15T07:00:26+08:00"
-    },
-    {
-      "articleId": "16c0527b91f5403e47e5f65e0acf9100ff061ff9a4c4653abf4b5a9ce9fa3e21",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Two major investors have urged Nvidia's board to consider the potential return of Jensen Huang, while Atreides held shares and a Singapore-based company faces a DOJ investigation over restricted AI chips.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "China",
-        "Singapore"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors in Nvidia and semiconductor equities need to monitor governance updates, executive leadership considerations, and regulatory investigations involving restricted AI chip redirection to China.",
-      "reasoning": "The article discusses key governance and leadership matters for a major technology stock, alongside regulatory scrutiny regarding AI chips, making it highly relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia board urged to consider 'potential return of Jensen Huang' by two major investors",
-      "publishedAtSgt": "2026-11-15T01:46:06+08:00",
-      "url": "https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-15T02:45:29+08:00"
     }
   ]
 }
