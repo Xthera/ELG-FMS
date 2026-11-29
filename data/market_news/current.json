@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-11-29T11:04:29+08:00",
+  "generatedAtSgt": "2026-11-29T21:27:47+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,37 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "c3adf412f04830a369ad6f0d89aabb17942608f0952311ad704d581132708a77",
+      "source": "CNBC",
+      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+      "publishedAtSgt": "2026-11-29T21:00:01+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Ran Barzilay's years of research have a simple takeaway: If you limit kids' smartphone use at home, you stand a better chance of raising successful children. The amount of time a kid spends on their phone each day is associated with a range of physical and mental health outcomes, says Barzilay, a child psychiatrist at Children's Hospital of Philadelphia and associate professor of psychiatry at the Perelman School of Medicine at the University of Pennsylvania.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-11-29T21:27:43+08:00"
+    },
+    {
+      "id": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
+      "source": "CNBC",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "publishedAtSgt": "2026-11-29T14:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "market and continues to gain global popularity on social media, investors are questioning whether the industry will see long-term gains as tariff swings and fast-moving consumer trends pose potential headwinds. However, viral consumer trends don't always translate into long-term growth for investors, Debach said.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-29T21:27:43+08:00"
+    },
     {
       "id": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
       "source": "CNBC",
@@ -1576,38 +1607,6 @@
       "feeds": [
         "latest",
         "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T05:11:03+08:00"
-    },
-    {
-      "id": "2ca50a3c25fa1f68b2a95267145623ea35059dfc1a38d9bb6afa1708d82646c7",
-      "source": "CNBC",
-      "title": "Some FHA borrowers pay mortgage insurance for a decade or more. There's an industry push to change the rules",
-      "publishedAtSgt": "2026-11-20T21:35:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/fha-mortgage-insurance-cuts-cancellation.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The trade group was one of a handful of organizations that put out statements calling for changes. Existing homeowners are also facing rising costs alongside their mortgages, including property taxes and homeowners insurance amid overall high inflation. Borrowers generally pay both an upfront mortgage insurance premium and an annual premium, which is typically divided into monthly payments.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-21T05:11:03+08:00"
-    },
-    {
-      "id": "3b3179911c1d50421f42164d0cdb456ef98da935b0ea38fa09e86d0bc7f60946",
-      "source": "CNBC",
-      "title": "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia",
-      "publishedAtSgt": "2026-11-20T21:29:50+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "SHENZHEN, China — Even as Asia-Pacific Economic Cooperation leaders gathered for high-profile photos at the summit's close, key issues from Nvidia to Taiwan remained unaddressed. \"Southeast Asia, which is increasingly central to global manufacturing and investment, was overshadowed by major-power diplomacy.\" President Donald Trump did not meet with North Korea's leader Kim Jong Un, despite speculation.",
-      "feeds": [
-        "latest",
-        "finance",
         "world"
       ],
       "collectedAtSgt": "2026-11-21T05:11:03+08:00"
