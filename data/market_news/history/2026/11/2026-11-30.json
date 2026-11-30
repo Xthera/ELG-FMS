@@ -5,6 +5,38 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "846e4642a5bfa881e102133c9fba307c6dfcc674bd3c7d3fb667edc3566c23f2",
+      "source": "CNBC",
+      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "publishedAtSgt": "2026-11-30T19:54:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The AI trade could be shaped, once again, by one man this week, as Nvidia's CEO Jensen Huang prepares to face multiple congressional hearings. Technology stocks are driving gains across global equity markets on Monday, with Nasdaq futures building momentum through early trading.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-01T07:26:29+08:00"
+    },
+    {
+      "id": "caa21330134c20c15a085ce48b6fb38811b915ceed3f51041d79548eadedd473",
+      "source": "CNBC",
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "publishedAtSgt": "2026-11-30T19:06:32+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months. Exports reported \"higher growth\" in the July-September quarter, while government final consumption expenditure was \"subdued.\" The high growth print gives the RBI the \"comfort\" to deal with inflationary pressures, Gaura Sengupta, chief economist at India's IDFC First Bank, told CNBC.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-01T07:26:28+08:00"
+    },
+    {
       "id": "9d5a177f8a9f4405cba291aaf9246b57eb6e41b62cc6a301992cb62904cc8662",
       "source": "CNBC",
       "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
@@ -53,6 +85,6 @@
       "collectedAtSgt": "2026-11-30T17:54:42+08:00"
     }
   ],
-  "articleCount": 3,
-  "updatedAtSgt": "2026-11-30T17:54:42+08:00"
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-01T07:26:29+08:00"
 }
