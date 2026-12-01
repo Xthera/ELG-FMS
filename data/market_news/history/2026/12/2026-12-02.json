@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "c3c4eda101cfd46985d92110664df078e76ca8bf12565f8cf2580210eefa5bba",
+      "source": "CNBC",
+      "title": "10-year Treasury yield moves back above 5%",
+      "publishedAtSgt": "2026-12-02T01:01:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields climbed on Tuesday, pushing the 10-year Treasury note yield back above 5% as investors moved into more risky assets. Federal Reserve policymakers meet next week for the final time this year, with a quarter percentage point increase in the central bank's benchmark lending rate widely expected at the conclusion of the meeting on Wednesday, December 9. ISM Manufacturing PMI data, which tracks economic activity in the U.S.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T01:27:25+08:00"
+    },
+    {
+      "id": "995d82b3ded4d898283dc6c9a57f4ffeac1f00b8e3c85c691b6e005afe308cea",
+      "source": "CNBC",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "publishedAtSgt": "2026-12-02T00:57:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Holiday sales through the December holidays are expected to top $1 trillion for the first time, though some of that growth is driven by inflation. That spending comes against a backdrop of high inflation, fluctuating gas prices and macroeconomic uncertainty. Artificial intelligence also drove significant spending and product discovery during the holiday weekend, according to Salesforce.",
+      "feeds": [
+        "latest",
+        "business",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T01:27:22+08:00"
+    },
+    {
+      "id": "77d2356ae81e8d05f011dabec2e00b4dc012c26aa9f646128576535e8c5e847a",
+      "source": "CNBC",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "publishedAtSgt": "2026-12-02T00:51:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "As AI financing ramps up, companies are getting resourceful and looking outside the corporate bond market to access capital. Barclays expects a greater share of 2027 investment-grade AI financing to come through chip, data center and neocloud financing. But both investment grade and lower-rated firms may now have scant choice but to finance AI capex outside the bond market.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T01:27:21+08:00"
+    }
+  ],
+  "articleCount": 3,
+  "updatedAtSgt": "2026-12-02T01:27:25+08:00"
+}
