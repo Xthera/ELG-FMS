@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "d86ee93b17f1649162e5008b6388bef04f4465c02c0762d9c676d04076f85494",
+      "source": "CNBC",
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "publishedAtSgt": "2026-12-04T02:01:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia artificial intelligence chips were used to train an Iranian-owned Chinese satellite's AI that targeted U.S. placed export restrictions on the A800 and other AI chips to prevent the most powerful artificial intelligence technology from falling into the hands of its enemies.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    },
+    {
+      "id": "8fad06c4c3ae82f2eb50cc87ec50badf933f273382587b240a24d3509e69986b",
+      "source": "CNBC",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "publishedAtSgt": "2026-12-04T01:56:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Tesla will hold its annual shareholder meeting today in Austin, Texas, as investors seek more details on a potential merger. Shares of SpaceX have dropped about 6% since Oct. A major focus for investors will be the exchange ratio in the stock swap.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    }
+  ],
+  "articleCount": 2,
+  "updatedAtSgt": "2026-12-04T02:15:20+08:00"
+}

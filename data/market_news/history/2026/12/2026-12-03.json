@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "8f5aa701916ad28110fad3246e387a79bfd987d95d76780e159e616cfa59df6f",
+      "source": "CNBC",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "publishedAtSgt": "2026-12-03T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "The National Security Agency said Wednesday that businesses urgently need to upgrade their digital systems to protect against artificial intelligence security risks that \"present a significant threat to cryptographic systems protecting sensitive information.\" Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement in response to the NSA warning.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    },
+    {
+      "id": "3f54520f0352284db540a5cf5747f2b93a295684b7112ac64489ec7e7ebf3773",
+      "source": "CNBC",
+      "title": "Warren Buffett mourned as far more than a great investor",
+      "publishedAtSgt": "2026-12-03T22:58:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "I will miss him terribly.\" - Mohamed El-Erian, Allianz chief economic advisor on CNBC Tuesday night: \"He was always there for the little investor, the little person on the street, and worried about what they were living through and trying to bring to them things that were reserved for the wealthy investors.\" - Jamie Dimon, JPMorgan Chase CEO: \"Warren represented the best of American capitalism — in many ways, the best of America...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "id": "65d6431cb8060eaa6cf58992180535ed068f84319bb527843117b2b660495be1",
+      "source": "CNBC",
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+      "publishedAtSgt": "2026-12-03T22:48:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Changes to AI chip compliance rules could have far-reaching implications for the whole tech sector, Ed Mills, Washington policy analyst at Raymond James, said. As well as the new interim rule from the Commerce Department, proposed legislation, the Remote Access Security Act, would also clamp down on China's AI chip access.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:22+08:00"
+    },
+    {
+      "id": "8a60133b68a27eaaa4276d99d0f9c1044863cacf882848d1e6e9213cf6d6a34f",
+      "source": "CNBC",
+      "title": "Tech companies give markets a scare about encryption. What investors need to know",
+      "publishedAtSgt": "2026-12-03T22:13:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investment managers say that now could be a great time to invest in quantum computing companies as their capabilities grow along with AI – especially since they've taken such a hit during the downtrend in the AI trade over the past few months. \"There's a lot of opportunity,\" Sylvia Jablonski, CIO of Defiance ETFs and a specialist in quantum investing, told CNBC on Tuesday, emphasizing the prospect of big returns for investors who intend to hold the industry's shares for the very long term.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    },
+    {
+      "id": "33f76870e44e70e426c5ff7d0795c729c14bf38ffd0e90dacc501d06ee5c3f9e",
+      "source": "CNBC",
+      "title": "Buffett's best advice for most individual investors",
+      "publishedAtSgt": "2026-12-03T21:46:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investors have been souring on chip stocks, neoclouds, and other parts of the AI trade. Berkshire under Buffett was a proxy for the American economy — holding industrials, energy, technology, consumer staples and financials in the stock portfolio, while also owning a conglomerate of operating companies in everything from insurance to housing and aerospace.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    },
+    {
+      "id": "609250252a791bf974fa7a8f13b3f362203fddc59c2368c6c1fdfe9f22dbd70e",
+      "source": "CNBC",
+      "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+      "publishedAtSgt": "2026-12-03T21:40:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The iPhone maker is the conglomerate's largest stock holding, ballooning more than five times to roughly $185 billion, before tax, from a roughly $36 billion investment that Berkshire first made in 2016, just a decade ago. \"His investment in AAPL is one of my favorite major investments of ANYONE EVER,\" read a trader note Wednesday from Bank of America Securities.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "id": "0fcfdeb94705279d80aec069c70ffa8bffa3ec3974159cb7f17f37579f8adad6",
+      "source": "CNBC",
+      "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
+      "publishedAtSgt": "2026-12-03T18:28:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Despite concerns about an artificial intelligence bubble and overconcentration in technology stocks, the ultra-wealthy are ramping up their bets on stocks and infrastructure, according to a new survey of billionaires by UBS. \"What we've seen with a lot of our clients is they're staying allocated to large cap equities, but they're diversifying more into different sectors, like the industrials or the energy sector,\" Scansaroli said.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "id": "b34f4a05af55180f5e8962160b340e385bc1c76d793c40396807d7da2839e783",
+      "source": "CNBC",
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "publishedAtSgt": "2026-12-03T17:16:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Salesforce shares were down more than 10% in premarket trading on Thursday, after the cloud software vendor issued quarterly guidance that fell short of analysts' estimates. And artificial intelligence services are contributing to growth. The plugin will connect to OpenAI's dots AI agents, and is compatible with the artificial intelligence lab's voice mode, giving users the ability to plan client meetings and update pipelines by speaking to ChatGPT.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    },
+    {
+      "id": "cea472a99c498f118d71efee50a24d8cb8e28f6ee38c085d5b34bc030e9dfcab",
+      "source": "CNBC",
+      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+      "publishedAtSgt": "2026-12-03T13:43:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Iran's military leader has renewed threats to destroy energy infrastructure across the Middle East, if Tehran's own facilities are targeted, as fighting with U.S. Abdollahi said that Iran would not spare any regional energy infrastructure, including oil terminals, if its power plants or facilities were hit. The bank sees a sizeable energy surplus emerging next year.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "id": "075a2cc7983b7bd1c945ce34bce46973dda72d9f471e8cd85e682b337d1f2169",
+      "source": "CNBC",
+      "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "publishedAtSgt": "2026-12-03T06:41:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Huang has admitted to an affair with Megapseed executive Alice Huang, a suspected Chinese intelligence asset who reportedly has ties to several Chinese companies that acquired servers containing advanced Nvidia semiconductor chips that the U.S. Secretary of State Marco Rubio, in an interview with NBC News on Wednesday that touched on investigations of Nvidia chip diversion, said, \"We'll let the evidence and the facts take us where it may, and then we'll take the appropriate steps.\" \"I'm sure...",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    },
+    {
+      "id": "cc287de58bb0a88b7bf2ebe679cfdcf855d9d1df97cb6ee7c8ca7e268ef8a147",
+      "source": "CNBC",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "publishedAtSgt": "2026-12-03T05:37:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Snowflake shares rose 10% in extended trading after the data analytics software maker reported a revenue beat but delivered lower profit than expected. Adjusted earnings exclude stock-based compensation costs. Meanwhile, Snowflake is seeing growth as clients adopt artificial intelligence services.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:22+08:00"
+    },
+    {
+      "id": "dc6ba7bc0d6106d69fcb7204bb5aba032312d5c5f3aefbadf4b21f67045f8caa",
+      "source": "CNBC",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "publishedAtSgt": "2026-12-03T05:28:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The National Security Agency on Wednesday urged businesses to immediately upgrade digital systems to combat emerging artificial intelligence risks following a significant encryption breakthrough. AI labs have also disclosed and discussed the impact of these discoveries with the U.S. Businesses typically use cryptography to protect sensitive data, but the findings raise questions about how AI advancements can affect cryptographic systems created to withstand future quantum computing attacks.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    },
+    {
+      "id": "291e3df1c344912a79f12c07126cfc849d0e9d665f04fbbfa2af2e30130aea3d",
+      "source": "CNBC",
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "publishedAtSgt": "2026-12-03T04:08:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Elizabeth Warren, D-Mass., and Ron Wyden, D-Ore., are opening a new front in the congressional scrutiny of Nvidia, questioning whether the chipmaker changed its accounting practices to conceal sales tied to suspected chip smuggling, according to a letter obtained by CNBC. In the Wednesday letter to Nvidia CEO Jensen Huang, the senators asked why the company stopped separately reporting billions of dollars in sales billed to customers in Singapore after federal investigators in May 2025 began...",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    }
+  ],
+  "articleCount": 13,
+  "updatedAtSgt": "2026-12-04T02:15:23+08:00"
+}
