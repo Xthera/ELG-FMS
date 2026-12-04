@@ -1,10 +1,407 @@
 {
-  "generatedAtSgt": "2026-12-04T02:33:12.933419+08:00",
+  "generatedAtSgt": "2026-12-04T18:13:13.746083+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 150,
+  "articleCount": 163,
   "analyses": [
+    {
+      "articleId": "70fd24a528be1f6346ea57c972c8c96ba6bb746a051268ce05a532547ef42c94",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Neocloud stocks plunged following a Wall Street Journal report highlighting OpenAI fourth-quarter revenue weakness, adding to investor concerns about financial metrics and revenues across the artificial intelligence trade.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors in artificial intelligence and neocloud stocks face increased volatility and heightened scrutiny regarding financial fundamentals and revenue targets.",
+      "reasoning": "The article highlights a significant market reaction in neocloud and artificial intelligence stocks driven by revenue concerns at a major industry player, directly impacting market sentiment and sector valuations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "publishedAtSgt": "2026-12-04T17:32:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T17:57:04+08:00"
+    },
+    {
+      "articleId": "a045799ad3a826b774bcf4eebe01c0e406e48b0df48af28e80b594a3c8ff90e7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "The FTSE 100 closed at a record high as investors sought insulation from artificial intelligence trade volatility affecting U.S. stocks, benefiting from its high proportion of traditional mining and banking stocks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sectors": [
+        "Mining",
+        "Banking",
+        "Technology"
+      ],
+      "investorImpact": "Investors seeking safe havens from AI-driven market volatility are rotating into traditional value-heavy indices like the FTSE 100, providing an edge for UK equities over U.S. markets in the near term.",
+      "reasoning": "Classified as MARKET due to the performance of the FTSE 100 hitting record highs as a hedge against tech/AI volatility. Sentiment is positive for UK stocks, and importance is medium given the broader sectoral rotation trend.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "publishedAtSgt": "2026-12-04T17:07:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T17:57:04+08:00"
+    },
+    {
+      "articleId": "53e6a94dc07e303a23ea95dda111b37df825e2806b1aa3bd4102de5045fd85ab",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Indonesia's sovereign wealth fund is actively courting global investors across strategic sectors such as data centers, power and water infrastructure, energy, renewables, critical minerals, and advanced manufacturing, showcasing over $194 billion worth of projects at the New Asia Forum in Bali.",
+      "assetClasses": [
+        "Private Equity",
+        "Infrastructure",
+        "Direct Investment"
+      ],
+      "geographies": [
+        "Indonesia",
+        "Asia"
+      ],
+      "sectors": [
+        "Data Centers",
+        "Infrastructure",
+        "Energy",
+        "Renewables",
+        "Mining",
+        "Advanced Manufacturing"
+      ],
+      "investorImpact": "Provides global institutional and private investors with large-scale capital deployment opportunities across strategic Indonesian sectors, potentially opening new avenues for infrastructure and sustainable investments.",
+      "reasoning": "Classified as MARKET due to its focus on capital raising and investment projects presented to global investors. Sentiment is POSITIVE reflecting growth and capital attraction efforts. It is relevant for fund monitoring as it highlights major cross-border investment opportunities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Indonesia’s sovereign wealth fund courts global investors across strategic sectors",
+      "publishedAtSgt": "2026-12-04T16:38:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-sovereign-wealth-fund-investment.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T17:57:06+08:00"
+    },
+    {
+      "articleId": "b9d6f4198f8235ab2d5c60d8b00bb5220f47766f759e5fd85f36b08d4115e7d7",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Indonesia has discovered over $200 billion in rare earth reserves, as President Prabowo pushes to expand domestic mineral processing and attract foreign investment.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Indonesia",
+        "Southeast Asia"
+      ],
+      "sectors": [
+        "Mining",
+        "Materials",
+        "Technology"
+      ],
+      "investorImpact": "The discovery of major rare earth reserves provides new opportunities for investors in mining, materials, and technology supply chains, while positioning Indonesia as a key player in critical minerals.",
+      "reasoning": "Classified as GEOPOLITICAL due to the national resource discovery and strategic economic ambitions outlined by the Indonesian government, impacting global rare earth supply dynamics and regional investment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+      "publishedAtSgt": "2026-12-04T14:50:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-04T17:57:05+08:00"
+    },
+    {
+      "articleId": "962d5d47d67ec31d68dd4118ced78e8238e5eefddcf4980c71f7d126b90e8a31",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Reserve Bank of India raised benchmark interest rates by a sharper-than-expected 50 basis points to combat rising inflation that breached its 6% threshold, with expectations of further rate hikes.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities",
+        "Currencies"
+      ],
+      "geographies": [
+        "India"
+      ],
+      "sectors": [
+        "Banking",
+        "Financial Services"
+      ],
+      "investorImpact": "Higher interest rates increase borrowing costs for corporations and consumers in India, likely exerting downward pressure on local equities and bond valuations while impacting the Indian rupee.",
+      "reasoning": "The article details a major central bank monetary policy decision with aggressive tightening, making it critical for economic and fund monitoring in emerging markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "publishedAtSgt": "2026-12-04T14:03:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-04T17:57:04+08:00"
+    },
+    {
+      "articleId": "cf8b462aff20213a9ab0508cb366f0b7119f6aa1bacacd521d6eb5331e2f4d2b",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "According to Susquehanna Financial Group, investors are placing multimillion-dollar bets via call options on a year-end stock market melt-up, targeting major indices like the S&P 500 and Nasdaq-100, as well as Tesla and semiconductor stocks.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Consumer Discretionary"
+      ],
+      "investorImpact": "Highlights strong bullish sentiment and institutional risk-taking heading into year-end, potentially signaling expectations for continued upward momentum in equities, particularly in tech and semiconductors.",
+      "reasoning": "The article is classified under MARKET with POSITIVE sentiment due to large institutional and trader inflows into bullish call options. It is relevant for fund monitoring as it provides insight into market positioning and sentiment regarding year-end equity performance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "publishedAtSgt": "2026-12-04T12:57:36+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T17:57:04+08:00"
+    },
+    {
+      "articleId": "ececec27275f68c29a4fa59c649ca40b2883033bae5fa79f99b7aa4edaa0b5a1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Delta Air Lines is resuming its service to Singapore, connecting Seattle and Singapore with a daily Airbus A350-900 flight, posing a potential premium threat to Singapore Airlines according to analysts.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Singapore"
+      ],
+      "sectors": [
+        "Airlines",
+        "Transportation"
+      ],
+      "investorImpact": "The resumption of the route introduces increased competition in the premium segment for airlines operating between the US and Singapore, though the broad macroeconomic impact on portfolios is minimal.",
+      "reasoning": "Classified as MARKET because it discusses airline route competition and potential impacts on airline market share. Importance is LOW as it is specific to the aviation sector and a few individual carriers rather than broad market trends.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+      "publishedAtSgt": "2026-12-04T12:14:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T17:57:06+08:00"
+    },
+    {
+      "articleId": "efe88047d2191993369cb07a76f34a6dfbafb080b779fcbc760ca4afc7a91c42",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Anthropic is set to join the Nasdaq-100 Index using fast-entry rules following its record IPO, driving an 8% share price increase to $121.04.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Inclusion in the Nasdaq-100 Index will force passive index funds and institutional ETFs tracking the benchmark to acquire shares of Anthropic, boosting demand and providing strong upward momentum.",
+      "reasoning": "Classified as MARKET due to the direct impact of index reconstitution and fast-entry rules on equity valuation and institutional fund positioning.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "publishedAtSgt": "2026-12-04T09:49:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 100,
+      "collectorRelevanceReason": "financial_market_legal_story",
+      "collectedAtSgt": "2026-12-04T17:57:05+08:00"
+    },
+    {
+      "articleId": "70073afe932dafa9e1c7536b5a44c168c49c80adfa56b3f12f963bfe61d73229",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Amazon has debuted its first open-weight artificial intelligence model and Nvidia plans to expand its Nemotron family, marking a U.S. push to attract developers as Chinese labs continue to account for a dominant share of tokens on the OpenRouter AI routing platform.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The competitive dynamics between U.S. tech giants entering the open-weight AI space and dominant Chinese AI labs highlight ongoing shifts in developer adoption and market share, which are critical for investors monitoring semiconductor and software sectors.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on new AI model rollouts by Amazon and Nvidia, along with developer adoption metrics comparing U.S. and Chinese labs. It is relevant for fund monitoring given its implications for major technology equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+      "publishedAtSgt": "2026-12-04T07:53:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-04T17:57:06+08:00"
+    },
+    {
+      "articleId": "4e75ac05723e44062241f0d008eaa7bbbc17c5434e6c0b155fe57334b3e1aa50",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Anthropic's AI models have achieved a breakthrough by solving complex math problems tied to advanced encryption systems, creating significant cybersecurity concerns and fueling a cyberattack explosion.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Investors should monitor cybersecurity holdings and enterprises relying on legacy encryption, as rapid AI advancements in breaking cryptography will require substantial capital expenditure for post-quantum security upgrades.",
+      "reasoning": "The article highlights a major technological breakthrough that threatens current encryption standards, posing significant systemic risks to cybersecurity and driving urgent demand for tech sector adaptations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "publishedAtSgt": "2026-12-04T07:47:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-04T17:57:06+08:00"
+    },
+    {
+      "articleId": "b8232345a601a6be35b8655e6e2a29f33254224db7630e7688de51343621b808",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Tesla Board Chair Robyn Denholm announced that Tesla has not yet reached a merger agreement with SpaceX, while confirming that she is leading a special committee in ongoing negotiations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Automotive",
+        "Technology",
+        "Aerospace"
+      ],
+      "investorImpact": "The potential merger between Tesla and SpaceX is a major corporate event with significant valuation and governance implications for Tesla shareholders, though current discussions have not yielded a final agreement.",
+      "reasoning": "Classified as MARKET because it details high-level corporate merger negotiations between two major Elon Musk-led entities that directly affect Tesla's equity valuation and governance structure.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "publishedAtSgt": "2026-12-04T05:37:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T17:57:06+08:00"
+    },
+    {
+      "articleId": "963d8d9bf880c8345c8b6a561e78e5aef7f43e69365cfac81149a4ab92d45024",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "President Trump has signed a permit reform law intended to accelerate energy projects and streamline environmental reviews. The legislation was supported by both the renewable energy and oil industries, though opponents express concern that it will be used to fast-track oil and gas initiatives while hindering renewables.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Renewable Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The streamlining of energy project permits could reduce regulatory delays and costs for both oil and gas producers and renewable energy companies, though regulatory uncertainty remains regarding how the administration will prioritize different energy sources.",
+      "reasoning": "The legislation directly impacts the energy sector and regulatory environment in the United States, carrying mixed sentiment due to competing interests between fossil fuels and renewables. It is significant for fund monitoring as it affects sector-wide project timelines and capital expenditure outlooks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "publishedAtSgt": "2026-12-04T04:59:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-04T17:57:06+08:00"
+    },
+    {
+      "articleId": "091bdbca76f56e01f2eabd23abf4b3d0f7ffbe2c7a9aa5fab66ae8944fdecd9f",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Cybersecurity stocks such as CrowdStrike and Palo Alto surged following an urgent warning from major tech companies and the NSA regarding digital system vulnerabilities driven by AI, prompting heightened demand.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Investors in cybersecurity equities benefit from increased institutional focus and demand driven by new AI security warnings, boosting valuations for sector leaders like CrowdStrike and Palo Alto.",
+      "reasoning": "The article is classified as MARKET and HIGH importance due to the substantial surge in cybersecurity stocks following a high-profile government and tech sector joint statement, directly affecting technology sector allocations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+      "publishedAtSgt": "2026-12-04T04:31:42+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T17:57:06+08:00"
+    },
     {
       "articleId": "d86ee93b17f1649162e5008b6388bef04f4465c02c0762d9c676d04076f85494",
       "relevant": true,
