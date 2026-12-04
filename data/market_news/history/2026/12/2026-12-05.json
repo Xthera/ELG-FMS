@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
+      "source": "CNBC",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "publishedAtSgt": "2026-12-05T02:25:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "category": "MARKET",
+      "relevanceScore": 94,
+      "relevanceReason": "strong_market_title",
+      "summary": "Yields have jumped from about 6% to 8% this year, according to the ICE BofA US High Yield Index. About 8% of the iShares Broad USD High Yield Corporate Bond ETF sits in CCC, lower rated and unrated debt issues. For instance, the Angel Oak High Yield Opportunities ETF has generated a 1.29% total return so far this year compared to the iShares Broad USD High Yield Corporate Bond ETF total return of 0.33%.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:20+08:00"
+    },
+    {
+      "id": "9b676768273dba6adce8adb6b86b0ea2513adb8371f67a3be7dbe257c9d44bfd",
+      "source": "CNBC",
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "publishedAtSgt": "2026-12-05T01:53:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Wealthy investors are feeling whiplash with the top custodians piling on restrictions, and the changes have left their financial advisors scrambling, waiting for the next boom to fall in the form of increased minimums, caps on leverage and potentially higher fees. AQR and Quantinno, prominent investment management firms in long-short strategies, are also creating commingled vehicles similar to hedge funds for investors, said Haley Schaffer, founder and managing partner at Waypoint West in San...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:20+08:00"
+    },
+    {
+      "id": "2202f644da94f64aa999a0ad2ca808030c371b6c239c5c37b786928252649b86",
+      "source": "CNBC",
+      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "publishedAtSgt": "2026-12-05T01:00:01+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Buffett, one of the most successful investors of all time, counted his own home — one he purchased in 1958 and owned for the rest of his life — among his best investments for reasons that had little to do with money. \"All things considered, the third best investment I ever made was the purchase of my home, though I would have made far more money had I instead rented and used the purchase money to buy stocks,\" Buffett wrote in his 2010 annual letter to Berkshire Hathaway shareholders.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:20+08:00"
+    }
+  ],
+  "articleCount": 3,
+  "updatedAtSgt": "2026-12-05T03:10:20+08:00"
+}

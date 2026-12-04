@@ -5,6 +5,37 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
+      "source": "CNBC",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "publishedAtSgt": "2026-12-04T23:52:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 63,
+      "relevanceReason": "supporting_economic_description",
+      "summary": "economy unexpectedly shed jobs in November, countering signs of labor market stability ahead of a Federal Reserve meeting where the central bank is widely expected to raise interest rates, though the unemployment rate edged lower. A generally stable labor market has allowed the Fed to focus on inflation, which has run above the central bank's 2% target for some 5½ years.",
+      "feeds": [
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:24+08:00"
+    },
+    {
+      "id": "b7fee35aa1c665b45ecc9b671864cf4fc7a26105d2385f019b9332402d4041a5",
+      "source": "CNBC",
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+      "publishedAtSgt": "2026-12-04T23:19:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The encryption scare is keeping assets from bitcoin to exposed stocks in the red, while Nvidia looks set to lead chipmakers lower after Jensen Huang's hearing created more uncertainty for the stock. The WSJ reports that, \"The November figure is nearly 20% lower than its internal outlook for the quarter, one of the people said.\" Chips stocks and neocloud group shares are falling in premarket trading on the report. Shares rallied on Thursday to close at $121.04, well above the IPO opening price.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:24+08:00"
+    },
+    {
       "id": "70fd24a528be1f6346ea57c972c8c96ba6bb746a051268ce05a532547ef42c94",
       "source": "CNBC",
       "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
@@ -245,6 +276,6 @@
       "collectedAtSgt": "2026-12-04T02:15:20+08:00"
     }
   ],
-  "articleCount": 15,
-  "updatedAtSgt": "2026-12-04T17:57:06+08:00"
+  "articleCount": 17,
+  "updatedAtSgt": "2026-12-05T03:10:24+08:00"
 }

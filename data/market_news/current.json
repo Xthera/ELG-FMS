@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-04T17:57:06+08:00",
+  "generatedAtSgt": "2026-12-05T03:10:24+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,82 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
+      "source": "CNBC",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "publishedAtSgt": "2026-12-05T02:25:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "category": "MARKET",
+      "relevanceScore": 94,
+      "relevanceReason": "strong_market_title",
+      "summary": "Yields have jumped from about 6% to 8% this year, according to the ICE BofA US High Yield Index. About 8% of the iShares Broad USD High Yield Corporate Bond ETF sits in CCC, lower rated and unrated debt issues. For instance, the Angel Oak High Yield Opportunities ETF has generated a 1.29% total return so far this year compared to the iShares Broad USD High Yield Corporate Bond ETF total return of 0.33%.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:20+08:00"
+    },
+    {
+      "id": "9b676768273dba6adce8adb6b86b0ea2513adb8371f67a3be7dbe257c9d44bfd",
+      "source": "CNBC",
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "publishedAtSgt": "2026-12-05T01:53:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Wealthy investors are feeling whiplash with the top custodians piling on restrictions, and the changes have left their financial advisors scrambling, waiting for the next boom to fall in the form of increased minimums, caps on leverage and potentially higher fees. AQR and Quantinno, prominent investment management firms in long-short strategies, are also creating commingled vehicles similar to hedge funds for investors, said Haley Schaffer, founder and managing partner at Waypoint West in San...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:20+08:00"
+    },
+    {
+      "id": "2202f644da94f64aa999a0ad2ca808030c371b6c239c5c37b786928252649b86",
+      "source": "CNBC",
+      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "publishedAtSgt": "2026-12-05T01:00:01+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Buffett, one of the most successful investors of all time, counted his own home — one he purchased in 1958 and owned for the rest of his life — among his best investments for reasons that had little to do with money. \"All things considered, the third best investment I ever made was the purchase of my home, though I would have made far more money had I instead rented and used the purchase money to buy stocks,\" Buffett wrote in his 2010 annual letter to Berkshire Hathaway shareholders.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:20+08:00"
+    },
+    {
+      "id": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
+      "source": "CNBC",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "publishedAtSgt": "2026-12-04T23:52:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 63,
+      "relevanceReason": "supporting_economic_description",
+      "summary": "economy unexpectedly shed jobs in November, countering signs of labor market stability ahead of a Federal Reserve meeting where the central bank is widely expected to raise interest rates, though the unemployment rate edged lower. A generally stable labor market has allowed the Fed to focus on inflation, which has run above the central bank's 2% target for some 5½ years.",
+      "feeds": [
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:24+08:00"
+    },
+    {
+      "id": "b7fee35aa1c665b45ecc9b671864cf4fc7a26105d2385f019b9332402d4041a5",
+      "source": "CNBC",
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+      "publishedAtSgt": "2026-12-04T23:19:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The encryption scare is keeping assets from bitcoin to exposed stocks in the red, while Nvidia looks set to lead chipmakers lower after Jensen Huang's hearing created more uncertainty for the stock. The WSJ reports that, \"The November figure is nearly 20% lower than its internal outlook for the quarter, one of the people said.\" Chips stocks and neocloud group shares are falling in premarket trading on the report. Shares rallied on Thursday to close at $121.04, well above the IPO opening price.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-05T03:10:24+08:00"
+    },
     {
       "id": "70fd24a528be1f6346ea57c972c8c96ba6bb746a051268ce05a532547ef42c94",
       "source": "CNBC",
@@ -1523,88 +1599,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-26T12:11:11+08:00"
-    },
-    {
-      "id": "b70e6ac695c84776d6f1d9b8a676920c21fad9cca1c909434ac0ed1b2db45258",
-      "source": "CNBC",
-      "title": "K-beauty stocks rally as Korean brands top Amazon bestseller lists globally ahead of Black Friday",
-      "publishedAtSgt": "2026-11-26T11:09:47+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/k-beauty-firms-amazon-sales-black-friday.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "South Korean beauty stocks jumped Thursday as the country's skincare brands dominated Amazon's bestseller rankings ahead of Black Friday. Shares of K-beauty giant APR climbed 3.77%, while cosmetic contracts manufacturers Kolmar Korea and Cosmax gained 5.46% and 2.91%, respectively. APR shares, in particular, have rallied sharply this week, up 28%, defying a broader market sell-off in Seoul markets, with the benchmark Kospi index down 2.65% during the same period.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T12:11:11+08:00"
-    },
-    {
-      "id": "42c28e82e7b437d966c5f8c133f9e201173256118ad09b1732b6fe567e40dfee",
-      "source": "CNBC",
-      "title": "Where the market may be mispricing risk most: AI boom, volatility, high-yield bonds",
-      "publishedAtSgt": "2026-11-26T09:34:58+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The artificial intelligence boom could lead to a recession, whether through a collapse in AI investment or widespread job losses as the technology advances, a hedge fund manager said. \"I do worry that if we don't have an AI-led recession in a few years, we're going to have an unemployment-led recession,\" Sheru Chowdhry, founder and chief investment officer at DSC Meridian Capital, said during a panel discussion moderated by CNBC's Joanna Ossinger at the iConnections Global Alts Asia conference...",
-      "feeds": [
-        "latest",
-        "finance",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T12:11:11+08:00"
-    },
-    {
-      "id": "a42e1a5402c6f72c3a9848a1dc57c61c3de834919122fcb1af336129283f3699",
-      "source": "CNBC",
-      "title": "Hedge funds are no longer just for the rich. They’re coming for everyday investors",
-      "publishedAtSgt": "2026-11-26T09:10:58+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/hedge-funds-retail-investors.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"Heightened geopolitical uncertainty, greater market volatility, inflation concerns, and the higher correlation between equities and bonds have raised questions about the effectiveness of conventional portfolio diversification,\" said Ricky Siao, a hedge fund specialist at Swiss private bank UBP. The investment environment has become more challenging for investors who have historically relied on traditional allocations to equities and fixed income, he added.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T12:11:11+08:00"
-    },
-    {
-      "id": "3b271d4f51bcc1fc984352102f42ad6804a83fa2320fb5b2e4465fa7e5f7f21f",
-      "source": "CNBC",
-      "title": "Inside India newsletter: Roaring economy, foreign investors’ return and now record auto sales",
-      "publishedAtSgt": "2026-11-26T08:12:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/india-auto-slaes-economy-suzuki-hyundai-toyota.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Despite 2026 being a challenging year with high global energy prices and supply chain disruptions, the Indian economy has fared surprisingly well. India's economy expanded at 7.8% in the June quarter, beating expectations, even as growth in several major economies cooled. The auto industry contributes 7.1% to the country's gross domestic product, 49% to manufacturing GDP, 15% to goods and services tax collection, and supports 30 million jobs, as per government data.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T12:11:11+08:00"
-    },
-    {
-      "id": "934f4316730631ee1ee16db25b4dea1332fa152cd938549f0e0a770cc6fd0998",
-      "source": "CNBC",
-      "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-      "publishedAtSgt": "2026-11-26T05:56:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Greenspan famously leaned against inflation hawks on his committee in 1995 and 1996, holding the line on interest rates amid strong growth, because he believed in the productivity promise of the internet revolution. Unfortunately, a quick look at the numbers shows just how different the situation is for Warsh when it comes to inflation, the magnitude of the capital-investment boom and the monetary and fiscal stimulus boosting the economy.",
-      "feeds": [
-        "latest",
-        "economy"
-      ],
-      "collectedAtSgt": "2026-11-26T12:11:12+08:00"
     }
   ]
 }
