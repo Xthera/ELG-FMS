@@ -1,10 +1,156 @@
 {
-  "generatedAtSgt": "2026-12-05T03:27:49.118922+08:00",
+  "generatedAtSgt": "2026-12-05T10:08:05.085007+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 159,
+  "articleCount": 164,
   "analyses": [
+    {
+      "articleId": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Treasury yields declined on Friday following an unexpected drop in November job creation, pushing the 10-year Treasury yield down 6 basis points to 5.016% ahead of the Federal Reserve's final rate decision for 2026.",
+      "assetClasses": [
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The decline in Treasury yields and weaker-than-expected jobs data affect borrowing costs and bond valuations, influencing market expectations for the Federal Reserve's upcoming interest rate decision.",
+      "reasoning": "The article is classified as MARKET because it reports on immediate fluctuations in Treasury yields driven by employment data and monetary policy expectations, which are critical inputs for portfolio monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "publishedAtSgt": "2026-12-05T05:11:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T09:51:56+08:00"
+    },
+    {
+      "articleId": "56639bd47d47bb19a3a001fa804c651ea42f75238f516eb4cdc1997dc214d2c1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "As bitcoin prices decline amid security concerns, investors are presented with a year-end tax loss harvesting opportunity. Currently, the wash sale rule does not apply to direct holdings of digital currency, allowing investors to quickly repurchase assets after realizing losses.",
+      "assetClasses": [
+        "Cryptocurrency",
+        "Digital Assets"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financial Services",
+        "Technology"
+      ],
+      "investorImpact": "Investors holding bitcoin can utilize year-end tax loss harvesting strategies while taking advantage of the exemption from the wash sale rule for direct crypto holdings to optimize tax liabilities.",
+      "reasoning": "The article discusses market movements in bitcoin and actionable tax strategies for digital asset investors, making it relevant for portfolio and wealth management monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "publishedAtSgt": "2026-12-05T04:25:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T09:51:56+08:00"
+    },
+    {
+      "articleId": "94b5310558d6a5bbf2974c98d2d8ce84374a7ae34448b2c2f3e1bbf55ce62e2e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Artificial intelligence stocks declined amid growth jitters surrounding OpenAI and concerns over AI funding, computing power demand, and a reported delayed quarterly filing by Nvidia due to chip export scrutiny, prompting investor rotation into defensive sectors.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors in AI and technology stocks face heightened volatility and sentiment shifts, driving a rotation towards defensive asset classes and caution around high-growth tech valuations.",
+      "reasoning": "Classified as MARKET due to the broader stock price movements, sector rotation, and direct impact on AI-related equities. It is important for monitoring tech sector sentiment and regulatory risks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "publishedAtSgt": "2026-12-05T03:49:21+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T09:51:56+08:00"
+    },
+    {
+      "articleId": "bb72cfbb3b6ceff4813100b607e1572b21522e590fe6367b25d2f6905a23147c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Shares of Carl Icahn's Icahn Enterprises plunged nearly 20% following reports that creditors are meeting to discuss the company's distressed debt, with bonds signaling extreme yield distress.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors holding exposure to Icahn Enterprises equity or debt face severe downward pressure and default risk, highlighting heightened credit risks in leveraged activist investment vehicles.",
+      "reasoning": "The article details significant market distress for a major publicly traded holding company and its debt instruments, making it relevant for market monitoring and credit risk assessment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "publishedAtSgt": "2026-12-05T03:28:52+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-05T09:51:56+08:00"
+    },
+    {
+      "articleId": "6d87b997517ec23dfdac5069d6304d9d22e1c15cb5c262cdcbabc0f974faa856",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Rep. Meeks revealed that Nvidia CEO Jensen Huang held a high-level security clearance until November, granting access to Department of Energy facilities. Huang is currently under scrutiny regarding his relationship with a tech executive suspected of being a Chinese spy and whose firm is under investigation for potentially diverting Nvidia advanced AI chips to China.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The revelations introduce regulatory and political risks for Nvidia, potentially impacting investor sentiment and adding scrutiny to its chip export compliance and executive relationships.",
+      "reasoning": "Classified under GEOPOLITICAL due to the intersection of national security, high-level government clearances, investigations into chip diversion to China, and political scrutiny involving a major semiconductor CEO.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "publishedAtSgt": "2026-12-05T03:08:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-05T09:51:56+08:00"
+    },
     {
       "articleId": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
       "relevant": true,
