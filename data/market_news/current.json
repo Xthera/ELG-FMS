@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-05T09:51:56+08:00",
+  "generatedAtSgt": "2026-12-05T21:25:28+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,22 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
+      "source": "CNBC",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Disruption to shipping through the Strait of Hormuz has cost Qatar \"billions and billions\" of dollars, Energy Minister Saad Sherida Al Kaabi told CNBC on Saturday, as the Gulf state's liquefied natural gas industry continues to recover from missile strikes on key energy infrastructure amid the Iran war.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T21:25:28+08:00"
+    },
     {
       "id": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
       "source": "CNBC",
@@ -1573,22 +1589,6 @@
       "relevanceScore": 91,
       "relevanceReason": "strong_market_title",
       "summary": "But Switzerland's biggest bank still faces a major fight over sweeping plans that would force it to hold more capital against its foreign subsidiaries. FINMA, the Swiss markets regulator, said Wednesday that UBS's resolvability — or its ability to fail safely, without wreaking havoc on the economy — has improved since it integrated rival Credit Suisse, with progress made in implementing the emergency plan across group-wide resolution planning.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T21:57:33+08:00"
-    },
-    {
-      "id": "84b757dcf48149f41479f2ecb47c400c195affc4bcac32c4d5e34b6f3f68e149",
-      "source": "CNBC",
-      "title": "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify",
-      "publishedAtSgt": "2026-11-26T18:45:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "President Donald Trump and NATO chief Mark Rutte issued a joint statement on Thursday urging Russia not to take any actions, intentionally or otherwise, that would further expand the Ukraine war. While some have questioned whether this approach has delivered any tangible benefits, Trump has previously described Rutte as a \"great leader\" and NATO's \"biggest asset.\" Russia has stepped up its attacks on Ukraine's energy infrastructure in recent weeks, with further attacks on the central Ukrainian...",
       "feeds": [
         "latest",
         "world"
