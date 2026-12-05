@@ -1,10 +1,42 @@
 {
-  "generatedAtSgt": "2026-12-05T10:08:05.085007+08:00",
+  "generatedAtSgt": "2026-12-05T21:41:04.988577+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 164,
+  "articleCount": 165,
   "analyses": [
+    {
+      "articleId": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Qatar's Energy Minister Saad Sherida Al Kaabi told CNBC that shipping disruptions through the Strait of Hormuz and missile strikes on key energy infrastructure amid the Iran war have cost the country billions of dollars.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Qatar",
+        "Middle East"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Shipping"
+      ],
+      "investorImpact": "The disruption of energy supplies and infrastructure in the Strait of Hormuz poses significant risks to global energy markets, potentially leading to higher natural gas and oil prices, supply chain bottlenecks, and increased volatility for energy and shipping sectors.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on regional conflict, military strikes, and strategic shipping chokepoints affecting a major global energy exporter. It is highly relevant for fund monitoring given its direct economic impact on energy supplies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-05T21:25:28+08:00"
+    },
     {
       "articleId": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
       "relevant": true,
