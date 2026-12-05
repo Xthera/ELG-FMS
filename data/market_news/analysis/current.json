@@ -1,10 +1,100 @@
 {
-  "generatedAtSgt": "2026-12-05T21:41:04.988577+08:00",
+  "generatedAtSgt": "2026-12-06T06:59:16.089465+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
   "articleCount": 165,
   "analyses": [
+    {
+      "articleId": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia's delayed 10-Q filing has increased investor anxiety, compounding concerns following CEO Jensen Huang's reinstatement after a brief resignation and contentious congressional hearings. These developments weigh heavily on Nvidia and the broader global artificial intelligence trade.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The combination of reporting delays, executive governance concerns, and bipartisan political scrutiny heightens volatility and downside risk for Nvidia shares and could weigh on the broader artificial intelligence sector.",
+      "reasoning": "Classified as MARKET due to the direct impact of corporate governance issues and regulatory scrutiny on investor sentiment for a major market pillar. Sentiment is negative given the anxiety caused by filing delays and political tensions, and it is highly relevant for fund monitoring as Nvidia is a bellwether for the AI trade.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "publishedAtSgt": "2026-12-06T05:18:36+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-06T06:43:29+08:00"
+    },
+    {
+      "articleId": "c1ff3c2c3f632b1dc99c205d8017fd2e291e70b100f4c26930d5c5a454b7d4cd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Cybersecurity stocks surged due to urgent AI encryption needs, while Nvidia dropped and Salesforce fell short, coinciding with a weaker-than-expected November jobs report showing a loss of 6,000 nonfarm payrolls.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity",
+        "Software"
+      ],
+      "investorImpact": "Investors face conflicting signals with strong momentum in cybersecurity offset by weakness in major tech names like Nvidia and Salesforce, alongside a concerning contraction in the labor market.",
+      "reasoning": "The article captures significant cross-currents in the market, including tech sector divergence, cybersecurity trends, and critical economic data regarding nonfarm payrolls, making it highly relevant for portfolio and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "publishedAtSgt": "2026-12-06T03:16:29+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-06T06:43:29+08:00"
+    },
+    {
+      "articleId": "1b684c194c4beb325a886cc7bdc17e1d51803351d2e77636d9eb3a24d059fcc6",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "President Trump has signed a new law, BAAJA, aimed at speeding up energy projects by cutting through the permitting red tape that has historically delayed or canceled energy infrastructure developments.",
+      "assetClasses": [
+        "Equities",
+        "Infrastructure",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Utilities"
+      ],
+      "investorImpact": "The legislation is expected to unleash significant investment across the energy value chain, benefiting businesses and energy infrastructure projects by reducing compliance timelines and expenses.",
+      "reasoning": "Classified as Geopolitical because it covers a newly signed federal law impacting the energy sector, offering broad pro-energy regulatory changes that affect market investments and infrastructure development.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "publishedAtSgt": "2026-12-06T00:58:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-06T06:43:29+08:00"
+    },
     {
       "articleId": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
       "relevant": true,
@@ -4889,95 +4979,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-11-23T22:45:21+08:00"
-    },
-    {
-      "articleId": "ec5f3e18984d5d84956adbb2ffcc72ca1dc62d95bbaf4690b5697dee847f51a7",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Top Wall Street analysts favor specific dividend stocks, such as Devon Energy which reported better-than-expected third-quarter results, for potential share price appreciation and regular income.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Energy"
-      ],
-      "investorImpact": "Investors looking for regular income and stock appreciation can consider top Wall Street analyst-favored dividend stocks in the energy sector, which show strong financial results and growth potential.",
-      "reasoning": "The article highlights specific top-performing dividend stocks favored by Wall Street analysts, providing actionable market insights for equity investors within the energy sector.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
-      "publishedAtSgt": "2026-11-22T20:13:56+08:00",
-      "url": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-22T20:38:46+08:00"
-    },
-    {
-      "articleId": "eca73525028771fe86f39a33ae04703419f14c072ba11fbee3b40cd607d61f0a",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Quantum computing software is being tested for near-term real-world applications in the energy sector, including power grid stabilization and the discovery of better materials for solar cells and hydrogen production, rather than solely focusing on long-term goals like drug discovery.",
-      "assetClasses": [
-        "Equities",
-        "Private Equity"
-      ],
-      "geographies": [
-        "United Kingdom",
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Energy",
-        "Clean Energy"
-      ],
-      "investorImpact": "Investors in quantum software and clean energy technologies should note the shifting commercialization timeline toward energy transition use cases, which may accelerate near-term revenue opportunities for specialized firms.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on quantum computing software advancements and real-world applications. It is relevant for fund monitoring as it highlights emerging commercial use cases in the energy sector.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Quantum computing’s first real-world payoff may come in energy, not drug discovery",
-      "publishedAtSgt": "2026-11-22T14:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-22T20:38:46+08:00"
-    },
-    {
-      "articleId": "ed23bc2a1ab6a37da3d5475e1d4f41c8ca3cd04b57beeee1cd7e85a4634b804b",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Anthropic launched a blockbuster IPO during the worst week for tech stocks on Wall Street since 2020, leaving investors to debate whether the pure-play AI developer will trade alongside hardware suppliers or stand as a unique market leader.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The blockbuster IPO of a major pure-play AI developer during a broader tech market sell-off provides crucial valuation signals and sentiment indicators for tech and AI-focused portfolios.",
-      "reasoning": "Classified as MARKET due to the intersection of a major IPO event and a significant tech sector sell-off. It is highly important for tracking investor sentiment, AI valuations, and market volatility.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
-      "publishedAtSgt": "2026-11-22T00:40:05+08:00",
-      "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-22T04:08:13+08:00"
     }
   ]
 }
