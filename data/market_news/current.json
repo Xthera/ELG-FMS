@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-06T16:56:05+08:00",
+  "generatedAtSgt": "2026-12-07T02:45:25+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,68 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
+      "source": "CNBC",
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-12-07T00:09:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investor days, earnings, a Fed decision, inflation data, conference presentations. Both our drugmakers are, coincidentally, slated to hold investor days this week, offering the market a detailed look at their long-term strategies and growth plans. For investors to be willing to up even more for J & J shares, they need to be more confident about that double-digit growth target.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:45:22+08:00"
+    },
+    {
+      "id": "8bdd936d0af341e6ba6fed539def220f355afb30ba860b06d11c28006d7833ce",
+      "source": "CNBC",
+      "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
+      "publishedAtSgt": "2026-12-06T22:59:59+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "We all want our children to succeed in school. But in trying so hard to set them up for success, we can unknowingly become part of what makes school so stressful. Rest is part of what makes learning and growth possible.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:45:25+08:00"
+    },
+    {
+      "id": "276e6bf6d750d8da8a09234a317bf521ef77b51c79f52d4d47cf67dc19fc6a2d",
+      "source": "CNBC",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "publishedAtSgt": "2026-12-06T22:19:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Crypto has normalized 24/7 access, futures already trade close to around the clock during the week, and newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access,\" Cyprys said. hours increasingly looks dated for an asset class with a global investor base.\" The new schedule should give investors more opportunity to respond to market-moving events like breaking news, corporate earnings and geopolitical developments...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-07T02:45:24+08:00"
+    },
+    {
+      "id": "da8eecd665c90b9ceadf4e15ebd0ed2d17f24dd0b1f7830b61ec256ccc737e0a",
+      "source": "CNBC",
+      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "publishedAtSgt": "2026-12-06T21:50:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A temporary tax break that had the lofty goal of unleashing investment into economically distressed communities gets a permanent successor on Jan. That credit gives investors a tax credit worth 39% of their investment over seven years for backing businesses in low-income communities.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:45:24+08:00"
+    },
     {
       "id": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
       "source": "CNBC",
@@ -1530,71 +1592,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-27T08:37:41+08:00"
-    },
-    {
-      "id": "d36673b4a2a328c6c3d40ff499a34590bb1722c65cd8f4df3bfc1728454119f2",
-      "source": "CNBC",
-      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-      "publishedAtSgt": "2026-11-26T23:28:26+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "Analysts say de Cos's commentary and actions over more than two decades at Spain's central bank paint him as moderately dovish — inclined to favor lower interest rates to support economic growth — but also as a pragmatist who has been willing to adapt. \"We are now clearly in a higher-inflation regime, with core inflation in the euro area expected to remain above the ECB's target through 2029.\" Kopf added that de Cos was the candidate with the \"strongest technical understanding of monetary...",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T08:37:45+08:00"
-    },
-    {
-      "id": "5ad7238d11d28810cf0ad0290fa3f940daf1f85ef059e5575a8774295e4357f8",
-      "source": "CNBC",
-      "title": "The great aluminum squeeze: London supply crunch deepens as warehouse stocks slide",
-      "publishedAtSgt": "2026-11-26T22:09:10+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/lme-aluminum-squeeze-supply.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Iran war disruption has driven the historic London Metal Exchange's warehoused stock of aluminum to levels not seen in decades — forcing it to act. LME-registered warehouses' available aluminum stocks have declined by 51% since the war began in late February, according to a Nov. But now the overwhelming majority of stock in LME warehouses — more than 99% — is of Russian origin — a source many Western traders are unwilling to touch.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T17:43:33+08:00"
-    },
-    {
-      "id": "5ea344a76f6280bf2b542a5d724470216e3afdf8bd90132d9e560a6fbcc766f9",
-      "source": "CNBC",
-      "title": "Semiconductor chips are the new oil. Here's why",
-      "publishedAtSgt": "2026-11-26T21:19:25+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The artificial intelligence boom has pushed semiconductors past oil and gas in global export value for the first time, according to a Deutsche Bank analysis of International Trade Centre data. Yet the milestone arrives at an awkward moment, just as investors reassess the outlook for artificial intelligence spending and drive down the price of semiconductor stocks. technology stocks, startups and data centers, further helping to finance the AI investment cycle.",
-      "feeds": [
-        "finance"
-      ],
-      "collectedAtSgt": "2026-11-26T21:57:34+08:00"
-    },
-    {
-      "id": "620ae6b61d70bcf8e3e6f323e5a17bcce51f38108fa6f399643ffc5b0a32b464",
-      "source": "CNBC",
-      "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-      "publishedAtSgt": "2026-11-26T20:46:55+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 72,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The Trump administration has unveiled a fresh tariff salvo on more than a dozen trading partners, with China, Vietnam, and India facing some of the steepest potential rates and mounting pressure to conclude trade deals with Washington. Still, the proposal could give some countries an incentive to speed up trade talks in order to lock in lower tariff rates, analysts said.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T21:57:33+08:00"
     }
   ]
 }
