@@ -1,10 +1,124 @@
 {
-  "generatedAtSgt": "2026-12-06T17:11:39.377902+08:00",
+  "generatedAtSgt": "2026-12-07T03:02:35.551163+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 165,
+  "articleCount": 157,
   "analyses": [
+    {
+      "articleId": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The article outlines key market events for the upcoming week, including investor days for drugmakers, upcoming earnings, a Federal Reserve decision, inflation data, and conference presentations.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Financials"
+      ],
+      "investorImpact": "Investors should monitor upcoming macro releases such as inflation data and the Fed decision, alongside corporate updates and drugmaker investor days, as these will guide near-term market sentiment and valuations.",
+      "reasoning": "Classified as MARKET because it highlights scheduled stock market events, economic data, and central bank decisions for the week ahead, which are pertinent for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-12-07T00:09:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T02:45:22+08:00"
+    },
+    {
+      "articleId": "8bdd936d0af341e6ba6fed539def220f355afb30ba860b06d11c28006d7833ce",
+      "relevant": false,
+      "category": "REJECT",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "An article offering parenting advice on how to avoid placing excessive academic pressure on children and the importance of rest for learning.",
+      "assetClasses": [],
+      "geographies": [],
+      "sectors": [],
+      "investorImpact": "This article has no direct impact on financial markets, asset classes, or corporate earnings, as it focuses entirely on lifestyle and parenting.",
+      "reasoning": "Despite passing initial collection filters, the content is purely lifestyle and parenting advice rather than financial, economic, or market news, making it irrelevant for investment fund monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
+      "publishedAtSgt": "2026-12-06T22:59:59+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T02:45:25+08:00"
+    },
+    {
+      "articleId": "276e6bf6d750d8da8a09234a317bf521ef77b51c79f52d4d47cf67dc19fc6a2d",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "U.S. stock exchanges have launched 23/5 trading, shifting closer to continuous equity markets driven by global demand, crypto normalization, and the need to react to breaking news and earnings around the clock.",
+      "assetClasses": [
+        "Equities",
+        "Futures"
+      ],
+      "geographies": [
+        "United States",
+        "Global"
+      ],
+      "sectors": [
+        "Financials",
+        "Trading Venues",
+        "Exchanges"
+      ],
+      "investorImpact": "Investors gain greater flexibility to react immediately to breaking news, earnings, and geopolitical developments outside of traditional trading hours, potentially increasing liquidity and trading volume.",
+      "reasoning": "The expansion of trading hours to 23/5 by major U.S. stock exchanges represents a structural shift in market operations, impacting market liquidity, risk management, and trading strategies for institutional and retail investors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "publishedAtSgt": "2026-12-06T22:19:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T02:45:24+08:00"
+    },
+    {
+      "articleId": "da8eecd665c90b9ceadf4e15ebd0ed2d17f24dd0b1f7830b61ec256ccc737e0a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "A permanent successor to the temporary Opportunity Zone tax break begins on Jan. 1, offering investors a 39% tax credit over seven years for investing in businesses located in low-income communities.",
+      "assetClasses": [
+        "Real Estate",
+        "Private Equity"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Financials"
+      ],
+      "investorImpact": "Wealthy investors and fund managers can leverage the new permanent tax credit structure to plan long-term capital deployment into low-income communities starting in 2027.",
+      "reasoning": "The article discusses changes to tax rules affecting investment incentives in distressed communities, which is relevant for market participants and fund strategies involving tax-advantaged vehicles.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "publishedAtSgt": "2026-12-06T21:50:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T02:45:24+08:00"
+    },
     {
       "articleId": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
       "relevant": true,
@@ -4621,364 +4735,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-11-24T10:56:07+08:00"
-    },
-    {
-      "articleId": "919bf1d6e10c41dd4852f70df2d115e5927f9877f53b674d39e423b03b4f2ade",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "U.S. authorities are investigating Alice Huang and her former company Megaspeed regarding Nvidia chip sales to China, while the Treasury seeks answers from Nvidia on compliance oversight.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China",
-        "Singapore"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Increased regulatory and geopolitical scrutiny on Nvidia and semiconductor export controls to China can create short-term volatility and compliance overhead for tech sector investments.",
-      "reasoning": "Classified as GEOPOLITICAL due to state investigations into export control circumvention involving major chipmakers, carrying high importance for semiconductor sector equities and regulatory risk monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case",
-      "publishedAtSgt": "2026-11-23T22:40:11+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-23T22:45:21+08:00"
-    },
-    {
-      "articleId": "3453f425bf2d40ee3a0be5353414fcfb2d170e123a9087c31b00d8424ba18cc0",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Major tech stocks rebounded following a steep sell-off after Nvidia's board approved Jensen Huang's return as CEO, providing a lift to AI-related equities despite ongoing valuation concerns.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The market rebound offers temporary relief for tech and AI investors following a volatile week, highlighting continued sensitivity to leadership stability and sector sentiment.",
-      "reasoning": "Classified as MARKET due to the broader tech sector rebound and stock price movements, with HIGH importance given its reflection of intense market sensitivity to AI valuations and key executive news.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Tech stocks rally after Nvidia board approves Jensen Huang's return as CEO",
-      "publishedAtSgt": "2026-11-23T22:39:52+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:21+08:00"
-    },
-    {
-      "articleId": "2efa60d77e1c02d96f7e0efbe6a50152f043abaea377c7ba9ef50cd16178214c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "LOW",
-      "summary": "Jim Cramer outlines top things to watch for the stock market on Monday, highlighting a holiday-shortened trading week following a brutal period for artificial intelligence and broader equities, with tech stocks currently leading a rebound.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Provides daily commentary and sector rotation context for retail and institutional investors navigating short-term market rebounds.",
-      "reasoning": "Classified as MARKET because it discusses daily stock market trends and sector movements, though its general commentary nature limits its high-level strategic importance.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
-      "publishedAtSgt": "2026-11-23T22:17:05+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/23/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:20+08:00"
-    },
-    {
-      "articleId": "1919a1d4a6540dd5a1c761ec4c0cabf629787c9e012942fb549e072e6c07f493",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Tokenized stocks are facing pushback from major public companies, with 56 out of 62 companies objecting to having their shares tokenized and traded on the OKXICE platform, even as traditional exchanges like NYSE and Nasdaq explore new market pivots.",
-      "assetClasses": [
-        "Equities",
-        "Digital Assets"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Investors monitoring the intersection of traditional equities and digital asset tokenization should note the resistance from listed companies regarding 24/7 global access, which could slow down the adoption of tokenized securities.",
-      "reasoning": "The article discusses significant market friction between platforms offering tokenized stocks and traditional equity issuers, impacting market infrastructure and asset accessibility.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
-      "publishedAtSgt": "2026-11-23T22:07:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:20+08:00"
-    },
-    {
-      "articleId": "67d843fb02397704aef278fcb692685855ec95c96a7e4327a87a69a8836e75e4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Treasury yields rose on Monday, partially unwinding prior price action, as stock futures pointed to a strong rebound on Wall Street and investors awaited a speech from New York Fed President John Williams. The 2-year Treasury note yield rose more than 5 basis points to 4.67%.",
-      "assetClasses": [
-        "Fixed Income",
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Rising Treasury yields and changing expectations regarding Federal Reserve policy directly impact bond pricing and equity valuations, influencing portfolio rebalancing decisions.",
-      "reasoning": "The article details movements in U.S. Treasury yields alongside stock futures and central bank commentary, which are core drivers for financial market conditions and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Treasury yields jump as stock futures rebound, investors await New York Fed President Williams speech",
-      "publishedAtSgt": "2026-11-23T21:18:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:21+08:00"
-    },
-    {
-      "articleId": "be723b9243d0d8cce8fa9d7b4c9758e9e81a5b9453b9fd03a72162a1de4cf150",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "An increasing number of Americans are paying the 3.8% Net Investment Income Tax (NIIT) on investment gains as earnings cross income thresholds of $200,000 for single filers and $250,000 for married couples filing jointly, though tax planning strategies can help reduce or avoid the liability.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Real Estate"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "High-income retail investors and high-net-worth individuals need to be aware of tax-planning strategies to mitigate the 3.8% NIIT liability on investment gains as thresholds are increasingly crossed.",
-      "reasoning": "The article discusses tax policy and investment income rules affecting retail investors, which is marginally relevant to personal wealth management but has minimal direct impact on broader institutional fund monitoring.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "More Americans pay this Obama-era investment tax every year — how to avoid it",
-      "publishedAtSgt": "2026-11-23T21:15:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/net-investment-income-tax-niit.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:20+08:00"
-    },
-    {
-      "articleId": "52bb90aca41ab5a898008288caa0119dab61391fc18a3d5f4267f6d33dbeb49d",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "SpaceX is facing lawsuits from Oregon and Virginia over AI deepfake porn issues related to its Grok AI image generator and safety claims, marking the first state-level legal actions against the company on these matters.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Oregon",
-        "Virginia"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Regulatory and legal challenges regarding AI safety and consumer protection can create headline risk and potential compliance costs for companies developing generative AI technologies.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on AI safety, deepfakes, and consumer protection laws involving tech products. Important for monitoring regulatory and legal risks surrounding artificial intelligence.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
-      "publishedAtSgt": "2026-11-23T20:40:37+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 80,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-23T22:45:20+08:00"
-    },
-    {
-      "articleId": "f4014968f4133785d9308e7d575e527d1cdc084087777c1edf3049de9f9c4927",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "The article discusses the shift in energy trades, the impact of Washington energy policies, and a notable selloff in AI, neocloud, and data center power-related stocks tied to broader market developments.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Energy",
-        "Technology"
-      ],
-      "investorImpact": "Investors should note the rotation out of previous winning energy and power-related trades into potential new opportunities, while managing volatility in AI and data center infrastructure equities.",
-      "reasoning": "Classified as MARKET because it discusses stock selloffs, sector rotation, and investment strategies in response to changing policies and market trends. It is relevant for fund monitoring due to its coverage of shifting sector valuations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "The biggest money-making energy trade looks over. What to buy instead",
-      "publishedAtSgt": "2026-11-23T20:00:20+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-23T22:45:20+08:00"
-    },
-    {
-      "articleId": "93b8447ca713e5dacf9551c596f85c56c9e8891ca0020b2105cd8ba065845dd4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Stock futures are rallying to help major markets recover from correction territory following a difficult week, with chip stocks rebounding from prior sell-offs despite some overnight losses in technology shares like SK Hynix weighing on South Korea's Kospi.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "South Korea"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The market rebound offers potential relief for equity portfolios recovering from recent corrections and extreme volatility, particularly within the technology and semiconductor sectors.",
-      "reasoning": "Classified as MARKET due to the discussion of stock futures rallying and sector-specific rebounds after a steep sell-off. Sentiment is marked POSITIVE based on the recovery movement, and importance is MEDIUM given general market-wide relevance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Futures rally after Wall Street's nightmare week",
-      "publishedAtSgt": "2026-11-23T19:10:34+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/futures-rally-after-wall-streets-nightmare-week-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-11-23T22:45:21+08:00"
-    },
-    {
-      "articleId": "1cffa7327234c1559efc24d3551a4af3171cf6e06739a2ad425bfe7bd3e081c6",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "French biotech firm Abivax saw its shares plunge 17% following a short seller report from Scorpion Capital alleging cancer-risk claims regarding its experimental inflammatory bowel disease drug, obefazimod. Abivax refuted the claims as factually inaccurate, leading to a partial recovery with shares rising 10% in Monday morning trading.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "France",
-        "Europe"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "investorImpact": "Investors holding or considering shares in Abivax or similar biotech firms face elevated volatility due to short-seller activism and safety claims regarding experimental drugs, requiring careful monitoring of clinical pipeline data and corporate governance responses.",
-      "reasoning": "Classified as MARKET due to significant equity price volatility triggered by a short-seller report and subsequent corporate rebuttal. It is relevant for fund monitoring as it highlights short-seller impact and single-stock biotech risk.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "French biotech rejects short seller’s cancer-risk claims after shares plunge 17%",
-      "publishedAtSgt": "2026-11-23T17:45:42+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/abivax-scorpion-capital-obefazimod.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:21+08:00"
-    },
-    {
-      "articleId": "39d3af6d3d8ec303d736650440f3c0926025d5e7e37405475d5c5f8cc301d722",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Tata Steel's announced $1.67 billion acquisition deal for APL Apollo met with negative investor reaction, causing Tata Steel shares to slide over 9% and APL Apollo shares to crash more than 19% due to a complex structure and lack of clarity.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "India"
-      ],
-      "sectors": [
-        "Steel",
-        "Metals and Mining"
-      ],
-      "investorImpact": "Investors holding Tata Steel or APL Apollo experienced significant downside volatility following the deal announcement, highlighting market sensitivity to complex corporate acquisitions and lack of strategic clarity.",
-      "reasoning": "The article details a major corporate transaction causing sharp share price drops for prominent companies, making it highly relevant for equity market and sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares",
-      "publishedAtSgt": "2026-11-23T15:25:24+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/tata-steel-acquisition-deal-apl-india.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:20+08:00"
-    },
-    {
-      "articleId": "24c56025eb65efb7b98c8f1b175997fe7422a99090204744204880e7633b093c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Asian markets face increased volatility and declining stock prices as an AI downturn impacts key tech heavyweights like Samsung Electronics and SK Hynix, prompting Asian governments to explore measures to prop up their markets amid global AI and semiconductor uncertainties and U.S. factors.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Asia",
-        "South Korea",
-        "Taiwan",
-        "China",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors with exposure to Asian equities, particularly in the technology and semiconductor sectors, face increased volatility and downside risks stemming from the current AI downturn and market corrections.",
-      "reasoning": "The article is classified as MARKET and HIGH importance because it covers significant market volatility and government interventions driven by an AI downturn affecting major semiconductor and tech stocks across Asian indices.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "How Asian countries are looking to prop up markets as AI downturn sinks stocks",
-      "publishedAtSgt": "2026-11-23T14:50:48+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/asia-markets-kospi-taiwan-china-csi300.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T22:45:21+08:00"
     }
   ]
 }
