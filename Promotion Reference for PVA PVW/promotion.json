@@ -1,8 +1,8 @@
 {
-  "_about": "Promotion bonus units for PRUVantage Assure II and PRUVantage Wealth III (SGD). The Plan Calculator reads this file; delete it (or this folder) and the calculator applies no promotion units. Rates are % of first-year base premium invested in the named funds. Source: Promotion Table C, 'Protect Today, Build Your Future' (images in this folder).",
+  "_about": "Promotion bonus units for PRUVantage Assure II and PRUVantage Wealth III (SGD). The Plan Calculator reads this file; delete it (or this folder) and the calculator applies no promotion units. Rates are % of first-year base premium invested in the named funds. Source: Promotion Table C, 'Protect Today, Build Your Future' (images in this folder; December 2026 tables).",
   "name": "Protect Today, Build Your Future",
   "period": {
-    "start": "2026-10-01",
+    "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "fundGroups": {
@@ -67,17 +67,17 @@
         "10": [
           {
             "minAnnualPremium": 8000,
-            "cioFunds": 6.0,
+            "cioFunds": 25.0,
             "strategicInvestIncome": 3.0
           },
           {
             "minAnnualPremium": 15000,
-            "cioFunds": 8.5,
+            "cioFunds": 25.0,
             "strategicInvestIncome": 4.25
           },
           {
             "minAnnualPremium": 25000,
-            "cioFunds": 12.0,
+            "cioFunds": 25.0,
             "strategicInvestIncome": 6.0
           },
           {
@@ -191,12 +191,12 @@
         "10": [
           {
             "minAnnualPremium": 36000,
-            "cioFunds": 15.0,
+            "cioFunds": 25.0,
             "strategicInvestIncome": 7.5
           },
           {
             "minAnnualPremium": 50000,
-            "cioFunds": 18.0,
+            "cioFunds": 25.0,
             "strategicInvestIncome": 9.0
           },
           {
