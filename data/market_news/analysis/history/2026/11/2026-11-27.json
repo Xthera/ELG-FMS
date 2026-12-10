@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 8,
+  "analyses": [
+    {
+      "articleId": "8a23bd25f0461dc07bf14da02e30d38589dfd16dd44265e7c2491331f250109c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Neocloud stocks have dropped amid investor doubts about the AI boom's sustainability. While Jensen Huang's return as Nvidia CEO sparked an early-week market rally, analysts note it does not fully resolve broader industry concerns regarding potential investment peaks and moderating earnings growth.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors should recognize that while leadership news like Jensen Huang's return can trigger short-term market rallies in AI-related equities, fundamental concerns regarding industry investment peaks and moderating earnings growth remain unaddressed.",
+      "reasoning": "The article discusses market sentiment and stock price movements related to the AI sector and Nvidia leadership, making it relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
+      "publishedAtSgt": "2026-11-27T20:00:22+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-11-28T03:30:12+08:00"
+    },
+    {
+      "articleId": "afa777ba6487778e381672df2e0f1e7456966af617ae3debd50401a281f9931f",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "High inflation and economic headwinds have made consumers cautious, leading to a hunt for value, yet holiday spending through Black Friday remains robust with total sales expected to top $1 trillion.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Retail"
+      ],
+      "investorImpact": "Highlights resilient consumer demand despite inflationary pressures, signaling positive revenue opportunities for value-oriented retailers during the crucial holiday shopping season.",
+      "reasoning": "Classified as ECONOMIC because it discusses macroeconomic inflation trends affecting consumer behavior and holiday retail performance. Sentiment is MIXED as caution from inflation contrasts with robust spending figures. It is important for monitoring retail and consumer sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+      "publishedAtSgt": "2026-11-27T19:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-11-28T03:30:12+08:00"
+    },
+    {
+      "articleId": "92848794f4cf0a923ede59393e5facacb5d6fe6511b3939208d253b633c243de",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Chinese semiconductor stocks surged, notching their biggest single-day gain on record after state media reported that top policymakers pledged to expand the role of state-backed funds in supporting the market.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors with exposure to Chinese equities, particularly in the semiconductor sector, experienced substantial positive returns due to direct state support.",
+      "reasoning": "The article details a record-breaking surge in Chinese chip stocks driven by government policy signals and state-backed fund support, making it highly relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+      "publishedAtSgt": "2026-11-27T18:13:44+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-28T03:30:13+08:00"
+    },
+    {
+      "articleId": "3a571f01562eed085661aa8794ba53c12eb023133f95b9076c88494bb283752b",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Private markets are becoming increasingly accessible and important for retail investors, with 77% of surveyed fund distributors planning to offer them. However, liquidity and getting out remain challenging, and only 15% of asset managers provide comprehensive retail investor education.",
+      "assetClasses": [
+        "Private Equity",
+        "Private Debt",
+        "Alternative Investments"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financial Services",
+        "Asset Management"
+      ],
+      "investorImpact": "Investors gain greater access to private market opportunities, but face significant liquidity constraints and a gap in comprehensive education from asset managers.",
+      "reasoning": "The article highlights an important market trend regarding retail participation in private funds, balancing the increased accessibility with liquidity challenges and educational gaps, making it relevant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Private markets are more accessible than ever for investors. Getting out is another matter",
+      "publishedAtSgt": "2026-11-27T16:05:09+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-27T17:43:33+08:00"
+    },
+    {
+      "articleId": "05690ceef5b308aa2432da272db8c2edfd383cf3a09cf3b18574c4b1d34a2da7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "SpaceX shares jumped 7.47% on alternative trading platform Blue Ocean ATS following CEO Elon Musk's expansion of a share-donation plan involving Trump Accounts for American children.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Aerospace & Defense"
+      ],
+      "investorImpact": "The jump in alternative trading platform valuation highlights strong retail and speculative interest surrounding SpaceX equity events and executive announcements.",
+      "reasoning": "Classified as MARKET due to direct stock valuation movement on alternative trading platforms. Important for monitoring private equity sentiment and retail reaction to high-profile corporate announcements.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "SpaceX shares jump on alternative trading platform after Musk says he will expand on Trump Account share donations",
+      "publishedAtSgt": "2026-11-27T15:15:13+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-27T17:43:33+08:00"
+    },
+    {
+      "articleId": "05f0420aeac13e316069940b116f137feb9506b8f030c379d6ec14055d8a1b6f",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "China's industrial profits are growing again, driven by AI-related manufacturing, exports, and renewable energy demand lifting commodity prices like copper and aluminum, even as domestic household consumption lags.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Industrials",
+        "Materials"
+      ],
+      "investorImpact": "Investors should note that while AI-related manufacturing and commodity producers are benefiting from strong structural demand, lagging domestic consumption in China poses uneven risks across sectors, impacting global supply chains and commodity markets.",
+      "reasoning": "The article highlights macroeconomic trends in China regarding industrial profits and the bifurcated economy driven by AI and renewable energy demand, making it relevant for economic and sector-specific fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
+      "publishedAtSgt": "2026-11-27T14:09:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-27T17:43:33+08:00"
+    },
+    {
+      "articleId": "b6aee9a8cbc2bfe17ac935c3d928e4b1829343dd92c3b87a489856f14136cbed",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Third-quarter GDP data underwent a massive upward revision, showing real GDP grew at an annualized rate of 4.3% compared to the initial estimate of 3.4%. Following the release, Donald Trump demanded an investigation into the initial figures, calling the discrepancy a record-setting error.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Broad Economy"
+      ],
+      "investorImpact": "The significantly stronger-than-expected GDP growth indicates robust economic resilience in the third quarter, which can influence market sentiment, Federal Reserve policy expectations, and valuation assessments across asset classes.",
+      "reasoning": "The article is classified under ECONOMIC because it discusses a major revision to GDP growth figures and the subsequent political fallout and demand for an investigation, carrying medium importance for market sentiment and economic health monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+      "publishedAtSgt": "2026-11-27T05:13:17+08:00",
+      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-11-27T08:37:40+08:00"
+    },
+    {
+      "articleId": "d8d2c8ba79367cdaf584c0726ec7d1f2b0a3f6fc51919c5c2af8714169ee4d6d",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Chip sellers have instructed neocloud buyers to rule out Chinese renters for advanced Nvidia GPUs, aiming to close export control loopholes allowing Chinese entities to access high-end chips via overseas data centers. Neocloud stocks are under pressure amid questions regarding the sustainability of the AI boom.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "China",
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Cloud Computing"
+      ],
+      "investorImpact": "Investors in neoclouds and semiconductor companies face headwinds as stricter export controls restrict potential customer bases and revenue growth tied to Chinese demand.",
+      "reasoning": "The article highlights tightening export controls and pressures on neocloud stocks, making it relevant for technology sector monitoring and semiconductor supply chain assessments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
+      "publishedAtSgt": "2026-11-27T01:04:54+08:00",
+      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-11-27T08:37:41+08:00"
+    }
+  ]
+}
