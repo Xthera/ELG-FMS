@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "V2.3.1",
+      "date": "2026-12-10",
+      "summary": "Plan Calculator: choose when Investment Booster dividend payouts start.",
+      "sections": [
+        {
+          "title": "Improved",
+          "items": [
+            "Plan Calculator (PRUVantage Assure 2 and PRUVantage Wealth 3): when Investment Booster dividends are paid out, a new “Booster payout starts at age” box sets the age payouts start. Before that age the dividends are reinvested. It fills in the first Investment Booster's age when Paid out is chosen, and the results notes say from which age and policy year payouts start."
+          ]
+        }
+      ]
+    },
+    {
       "version": "V2.3.0",
       "date": "2026-11-26",
       "summary": "New Tax / SRS calculator beside the Financial calculator.",
