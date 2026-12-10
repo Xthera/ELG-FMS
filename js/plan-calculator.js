@@ -684,7 +684,7 @@ function project(input, promotion) {
         if (sleeve.price) sleeve.units += amount / sleeve.price;
     };
     const payingOut = (account, y) => account === "booster"
-        ? input.dividends?.booster === "payout"
+        ? input.dividends?.booster === "payout" && input.age + y - 1 >= (input.dividends.boosterStartAge ?? input.age)
         : account === "flex"
             ? input.dividends?.flex === "payout"
             : input.dividends?.growth === "payout" && y >= 11 && input.age + y - 1 >= (input.dividends.growthStartAge ?? input.age + 10);
@@ -1045,6 +1045,7 @@ function readInput() {
             .map(item => ({ code: item.code, account: "booster", boosterIndex: i, share: (Number(item.weight) || 0) / 100 })))
     };
     input.dividends.booster = qs("#calc-div-booster")?.value === "payout" ? "payout" : "reinvest";
+    input.dividends.boosterStartAge = qs("#calc-div-booster-age")?.value.trim() ? Number(qs("#calc-div-booster-age").value) : null;
 
     // Expected return per chosen fund (Growth, Flex and Investment Booster funds)
     input.returnCodes = [...new Set([...input.shares, ...input.boosterShares].map(item => item.code).filter(Boolean))];
@@ -1181,6 +1182,15 @@ function validate(input) {
         if (chosen === null) problems.push("Enter the age when Growth Account dividend payouts start.");
         else if (!Number.isInteger(chosen) || chosen < earliest) {
             problems.push(`Growth Account dividends can be paid out only from age ${earliest} (policy year 11, 10 years after the cover start date).`);
+        }
+    }
+
+    if (input.dividends?.booster === "payout" && boosterHasDividendFunds(input) && Number.isInteger(input.age)) {
+        const chosen = input.dividends.boosterStartAge;
+
+        if (chosen === null) problems.push("Enter the age when Investment Booster dividend payouts start.");
+        else if (!Number.isInteger(chosen) || chosen < input.age) {
+            problems.push(`Investment Booster dividends: the payout start age must be a whole number from ${input.age} (age next birthday at the start).`);
         }
     }
 
@@ -1729,6 +1739,17 @@ function renderReturns(input) {
     });
 }
 
+// Any Investment Booster fund that pays dividends
+function boosterHasDividendFunds(input) {
+    return (input.boosterShares ?? []).some(item => item.share > 0 && paysDividend(item.code));
+}
+
+// First age an Investment Booster is paid in (dividends can be paid out from then, at any time)
+function firstBoosterAge(input) {
+    const ages = (input.boosters ?? []).map(row => row.age).filter(Number.isInteger);
+    return ages.length ? Math.min(...ages) : (Number.isInteger(input.age) ? input.age : null);
+}
+
 function renderDividendOptions(input) {
     const hasDividends = account => input.shares.some(item => item.account === account && item.share > 0 && paysDividend(item.code));
     const growthOn = input.growthShare > 0 && hasDividends("growth");
@@ -1792,6 +1813,26 @@ function renderDividendOptions(input) {
     }
 
     qs("#calc-div-booster-field")?.toggleAttribute("hidden", !boosterOn);
+
+    // Payout start age (Investment Booster, paid out)
+    const boosterAgeInput = qs("#calc-div-booster-age");
+    const boosterAgeNote = qs("#calc-div-booster-age-note");
+    const showBoosterAge = boosterOn && input.dividends.booster === "payout";
+    const boosterChosen = input.dividends.boosterStartAge;
+    const boosterAgeOff = Boolean(showBoosterAge && Number.isInteger(input.age) && (boosterChosen === null || !Number.isInteger(boosterChosen) || boosterChosen < input.age));
+
+    qs("#calc-div-booster-age-field")?.toggleAttribute("hidden", !showBoosterAge);
+
+    if (boosterAgeNote) {
+        const first = firstBoosterAge(input);
+
+        boosterAgeNote.textContent = Number.isInteger(input.age)
+            ? `Any age; Investment Booster paid in from age ${first ?? input.age}`
+            : "Enter the date of birth first";
+        boosterAgeNote.classList.toggle("is-off", boosterAgeOff);
+    }
+
+    boosterAgeInput?.classList.toggle("calc-input-off", boosterAgeOff);
 
     const note = qs("#calc-div-note");
 
@@ -2414,8 +2455,11 @@ function dividendNotes(input) {
     }
 
     if (input.boosterShares.some(item => item.share > 0 && dividendInfo(item.code))) {
+        const boosterStart = input.dividends.boosterStartAge;
+        const reinvestFirst = Number.isInteger(boosterStart) && boosterStart > firstBoosterAge(input);
+
         parts.push(input.dividends.booster === "payout"
-            ? "Investment Booster (Additional Investment Account) dividends are paid out in cash and shown separately from the Growth + Flex payouts."
+            ? `Investment Booster (Additional Investment Account) dividends are ${reinvestFirst ? `reinvested until age ${boosterStart} (policy year ${boosterStart - input.age + 1}) and ` : ""}paid out in cash${reinvestFirst ? " from then on" : ""}, shown separately from the Growth + Flex payouts.`
             : "Investment Booster (Additional Investment Account) dividends are reinvested, with no premium charge.");
     }
 
@@ -2509,7 +2553,7 @@ function bindEvents() {
         render();
     });
 
-    for (const selector of ["#calc-premium", "#calc-frequency", "#calc-dob", "#calc-sex", "#calc-smoker", "#calc-start", "#calc-years", "#calc-div-growth", "#calc-div-flex", "#calc-div-age", "#calc-div-booster", "#calc-booster-pay", "#calc-booster-withdraw"]) {
+    for (const selector of ["#calc-premium", "#calc-frequency", "#calc-dob", "#calc-sex", "#calc-smoker", "#calc-start", "#calc-years", "#calc-div-growth", "#calc-div-flex", "#calc-div-age", "#calc-div-booster", "#calc-div-booster-age", "#calc-booster-pay", "#calc-booster-withdraw"]) {
         qs(selector)?.addEventListener("input", schedule);
         qs(selector)?.addEventListener("change", schedule);
     }
@@ -2542,6 +2586,17 @@ function bindEvents() {
         const earliest = earliestPayoutAge(readInput());
 
         if (earliest) ageInput.value = String(earliest);
+    });
+
+    // Same for Investment Booster payouts: fill in the first booster's age once
+    qs("#calc-div-booster")?.addEventListener("change", () => {
+        const ageInput = qs("#calc-div-booster-age");
+
+        if (qs("#calc-div-booster").value !== "payout" || !ageInput || ageInput.value.trim()) return;
+
+        const first = firstBoosterAge(readInput());
+
+        if (first) ageInput.value = String(first);
     });
 
     qs("#calc-generate")?.addEventListener("click", () => {
