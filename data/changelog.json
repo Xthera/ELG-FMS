@@ -3,11 +3,12 @@
     {
       "version": "V2.3.1",
       "date": "2026-12-10",
-      "summary": "Plan Calculator: choose when Investment Booster dividend payouts start.",
+      "summary": "Plan Calculator: December promotion rates, and choose when Investment Booster dividend payouts start.",
       "sections": [
         {
           "title": "Improved",
           "items": [
+            "Plan Calculator: promotion bonus units updated to the December 2026 tables for PRUVantage Assure II and PRUVantage Wealth III (1 – 31 Dec 2026). The 10-year premium term now gives 25% on PRUPrime CIO Funds from the lowest tier up to S$200,000 a year, with new PRULink StrategicInvest Income Fund rates; the other terms are unchanged.",
             "Plan Calculator (PRUVantage Assure 2 and PRUVantage Wealth 3): when Investment Booster dividends are paid out, a new “Booster payout starts at age” box sets the age payouts start. Before that age the dividends are reinvested. It fills in the first Investment Booster's age when Paid out is chosen, and the results notes say from which age and policy year payouts start."
           ]
         }
