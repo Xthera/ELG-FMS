@@ -1,10 +1,279 @@
 {
-  "generatedAtSgt": "2026-12-11T19:51:47.919735+08:00",
+  "generatedAtSgt": "2026-12-12T14:51:20.890060+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 163,
+  "articleCount": 166,
   "analyses": [
+    {
+      "articleId": "6f26af9525f0301e585f76feee935917fcbaf76f658db58493a623c17b210c6f",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Europe is increasingly investing in homegrown clean energy startups to support growing AI power demands, with London-based venture capital firm Plural recently raising 1 billion euros for frontier technology and energy startups focusing on storage, batteries, fuels, and fusion.",
+      "assetClasses": [
+        "Private Equity",
+        "Venture Capital"
+      ],
+      "geographies": [
+        "Europe",
+        "United Kingdom"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Highlights emerging investment opportunities in European clean energy and frontier technology sectors driven by AI infrastructure demands.",
+      "reasoning": "Classified under technology and energy as it highlights venture capital activity and funding rounds targeting AI-related energy infrastructure in Europe.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "publishedAtSgt": "2026-12-12T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-12T14:35:28+08:00"
+    },
+    {
+      "articleId": "bf873a581b915bfaa11dbadcaefbb41ebbea5bd7961933b72b2a1c8f2d72f0dd",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "The Senate passed a government funding bill late Friday, averting a government shutdown with hours to spare and extending most funding at current levels through March 19.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Government"
+      ],
+      "investorImpact": "Averting a government shutdown removes near-term political uncertainty and fiscal disruption, providing stability for broader financial markets and government-linked contractors.",
+      "reasoning": "The Senate passing the funding bill avoids a disruptive government shutdown, which is a significant geopolitical and fiscal event that impacts market sentiment and economic continuity.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "publishedAtSgt": "2026-12-12T10:05:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:35:27+08:00"
+    },
+    {
+      "articleId": "7905bb3dc0aba5d198c740a56465b32312a147fbbf8eca8de6a62162598f629b",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Potential U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue. Oil exports and petrochemicals represent about 40% of Iranian state revenues, while inflation surges to 80% and the economy faces a projected 7.6% contraction.",
+      "assetClasses": [
+        "Commodities",
+        "Equities",
+        "Energy"
+      ],
+      "geographies": [
+        "United States",
+        "Iran",
+        "Middle East"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Geopolitical tensions involving potential naval blockades and energy exports can cause severe volatility in global crude oil prices, impacting energy sector equities and broader market sentiment.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on U.S. naval blockades and escalating tensions with Iran, with significant implications for global energy markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "publishedAtSgt": "2026-12-12T04:23:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:35:27+08:00"
+    },
+    {
+      "articleId": "191d058bbf0ef3f657e501c2a0847edbadaa20e5bcfdf73f78da7d2cfb859bb3",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Despite a quiet trading session on Friday, an investor has executed a large options trade involving VIX call options, resembling a calendar spread that hedges against a potential sharp spike in market volatility.",
+      "assetClasses": [
+        "Equities",
+        "Derivatives"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The heavy buying of VIX call options highlights tail-risk hedging activity by an institutional or sophisticated market participant, signaling that some capital is positioning for sudden market turbulence despite current calm conditions.",
+      "reasoning": "Classified as MARKET due to its focus on options trading and volatility indexes. Sentiment is NEUTRAL as the underlying market remains quiet while the trade represents a specific defensive hedge rather than a broad directional market move. Fund monitoring relevance is low as it indicates localized positioning rather than a systemic macroeconomic shift.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+      "publishedAtSgt": "2026-12-12T04:15:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:35:29+08:00"
+    },
+    {
+      "articleId": "6fab978243e79433ac5b4519a5e91bbad0763a19f6ddd2f7aec0b4bd8e70571f",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Chicago Fed President Austan Goolsbee expressed concern that inflation progress has stalled and may be worsening, pointing to services and artificial intelligence infrastructure drivers, while Fed Governor Waller presses for additional rate hikes.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Expect heightened volatility in equities and fixed income as central bank officials signal persistent inflationary pressures and potential further rate hikes, raising borrowing costs and impacting tech valuations linked to AI buildout.",
+      "reasoning": "Classified as ECONOMIC because it focuses directly on Federal Reserve commentary regarding inflation and interest rate policy. Sentiment is NEGATIVE due to concerns over stalling inflation progress. Importance is HIGH because monetary policy shifts directly impact global asset prices and borrowing costs.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "publishedAtSgt": "2026-12-12T03:52:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-12T14:35:28+08:00"
+    },
+    {
+      "articleId": "a5a35ed1f56e0ff391d2288f3d1f2c2d15efdd88305d5e949a62176cfb4665e5",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Value investing holds a significant lead over growth stocks in the 2026 market driven by rising interest rates, a 10-year Treasury near 5%, and growing skepticism over AI valuations. The reversal has caused value stocks to trade at a P/E premium to growth stocks on a one-year forward basis, prompting questions on whether investors should shift strategies.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors must evaluate style allocation as rising interest rates and AI valuation concerns drive a historic rotation from growth to value stocks.",
+      "reasoning": "Classified as MARKET due to the discussion of stock style performance and P/E valuations. Sentiment is MIXED as it highlights strong gains for value alongside uncertainty surrounding growth and AI stocks. Significance is HIGH due to the macro implications of changing style leadership and high bond yields.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "publishedAtSgt": "2026-12-12T03:21:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:35:28+08:00"
+    },
+    {
+      "articleId": "63fba972adf7b6e334a67eefc3446492ff11c0b1a608c502d0373139b267b0f4",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "Anthropic co-founder Tom Brown announced plans to donate personal company shares to nearly 20 million American children via Trump Accounts, requiring the donated stock to be held for at least five years.",
+      "assetClasses": [
+        "Equity"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The donation of private company shares to broad public accounts introduces minor philanthropic and liquidity dynamics for early-stage or private tech holdings, but has negligible direct impact on institutional investment portfolios.",
+      "reasoning": "Classified as MARKET due to corporate share allocation and private equity involvement. Importance is LOW because the initiative is philanthropic and does not materially shift broader market fundamentals or Anthropic's core commercial operations.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "publishedAtSgt": "2026-12-12T01:05:55+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:35:28+08:00"
+    },
+    {
+      "articleId": "38cbc7c7b27e0893b0ae8352e19fc44bed8b0d1d2f17e1364730e547a70a1b2e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Private credit faces a significant refinancing test with $107 billion looming as interest rates climb. While higher rates provide better yields for investors through floating-rate structures, borrowers face increased pressures from rising operating costs and interest bills.",
+      "assetClasses": [
+        "Private Credit",
+        "Debt"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors face potential default risks in private credit portfolios as borrowers struggle with refinancing under higher interest rates, despite the benefit of higher yields.",
+      "reasoning": "Classified as MARKET due to its focus on private credit refinancing risks and interest rate impacts. Sentiment is negative reflecting default risks and borrower pressures.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "publishedAtSgt": "2026-12-11T20:03:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:35:32+08:00"
+    },
+    {
+      "articleId": "b8ec3c3cd7e6e94f2a653c22e462a5a2c5c9835a838689c2da80fd1d1bb0c39a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Global stocks fell due to a tech sell-off driven by concerns over the AI trade and a hawkish Federal Reserve, while oil prices plunged to multi-month lows with forecasts pointing to a market surplus in 2027.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy"
+      ],
+      "investorImpact": "Investors face heightened volatility across global equities and commodities, particularly within the technology and energy sectors, as shifting Fed expectations and AI trade concerns pressure asset valuations.",
+      "reasoning": "Classified as MARKET due to broad declines in global stocks and oil prices driven by sentiment shifts around tech and macroeconomic conditions. High importance and fund relevance are justified by systemic impact on multi-asset portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+      "publishedAtSgt": "2026-12-11T19:51:30+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:35:32+08:00"
+    },
     {
       "articleId": "f3a66bd010694248f23a55890f1dee8ae1ce69ccac0547f1a9a53a4cb3457500",
       "relevant": true,
@@ -4732,188 +5001,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-11-29T21:27:43+08:00"
-    },
-    {
-      "articleId": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The Iran war and risks in the Strait of Hormuz threaten to shatter rising expectations of surplus oil supply in coming months, despite recent sell-offs and forecasts of a fourth-quarter surplus by the International Energy Agency.",
-      "assetClasses": [
-        "Commodities"
-      ],
-      "geographies": [
-        "Middle East",
-        "Global"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "Investors in energy and commodities markets must weigh fragile surplus expectations against ongoing geopolitical risks in the Middle East, which could cause sudden price volatility if exports are disrupted.",
-      "reasoning": "Classified as GEOPOLITICAL due to the Iran war and its direct impact on oil supplies and market expectations. It is relevant for fund monitoring as it addresses major macroeconomic and commodity risks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "publishedAtSgt": "2026-11-28T22:34:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-29T04:58:54+08:00"
-    },
-    {
-      "articleId": "e327b875403935418e808213315af03d44c6028dcbed740b96a65c8ea6d33153",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The U.S. denies Iranian claims regarding a strike on the USS Abraham Lincoln and Hormuz tolls, while energy supplies through the Strait of Hormuz face severe disruptions from attacks on tankers and Saudi infrastructure, causing Brent oil prices to snap a three-week losing streak.",
-      "assetClasses": [
-        "Commodities",
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Iran",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "Escalating geopolitical tensions in the Middle East and attacks on energy infrastructure directly drive up global oil prices, impacting energy sector equities and increasing inflationary pressures across markets.",
-      "reasoning": "Classified as GEOPOLITICAL due to military and territorial claims involving the U.S. and Iran in the Strait of Hormuz. It is important and fund-monitoring relevant because the resulting supply disruptions directly affect global oil markets and energy commodities.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-      "publishedAtSgt": "2026-11-28T22:06:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-29T04:58:54+08:00"
-    },
-    {
-      "articleId": "5f0aa59be5941227731139117ea340f86ad1b2033af26cff57116097b6245a07",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "The ongoing AI data center construction boom in the U.S. is facing a significant worker shortage, creating operational bottlenecks for the artificial intelligence industry infrastructure despite high demand.",
-      "assetClasses": [
-        "Equities",
-        "Real Estate"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Construction",
-        "Real Estate"
-      ],
-      "investorImpact": "Labor constraints in data center construction could slow down AI infrastructure deployment, potentially impacting revenue timelines for tech and real estate companies involved in data center development.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on AI data center infrastructure. Sentiment is negative because labor shortages constrain industry growth, making it important for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "publishedAtSgt": "2026-11-28T22:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-29T04:58:54+08:00"
-    },
-    {
-      "articleId": "74e55768efb721453e5781b8a1e74b49f6e6e3e4468b6ffb566983c2c7877111",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Dangote Petroleum Refinery and Petrochemicals FZE, founded by Nigerian billionaire Aliko Dangote, is preparing for a blockbuster initial public offering in Lagos to become Africa's biggest public firm.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Africa",
-        "Nigeria"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "The IPO represents a major liquidity and investment event in African capital markets, potentially offering significant public market exposure to the energy sector in the region.",
-      "reasoning": "Classified as MARKET due to the upcoming blockbuster IPO of a major oil refinery. It is significant for regional market developments and investor opportunities.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-      "publishedAtSgt": "2026-11-28T14:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-28T21:05:44+08:00"
-    },
-    {
-      "articleId": "488b01fbc71ed191176a7e2cb5d6d28ba9fac9d62478fe7c0c201a968f2adf9c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Budget carrier Norse Atlantic filed for bankruptcy after failing to secure funding amid soaring fuel costs, with shares previously dropping 85%.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Europe"
-      ],
-      "sectors": [
-        "Airlines",
-        "Transportation"
-      ],
-      "investorImpact": "Highlights credit and operational distress risks within the low-cost airline sector due to sustained high fuel costs and liquidity pressures.",
-      "reasoning": "Classified as MARKET due to corporate bankruptcy and equity destruction. Important for monitoring airline and discretionary transport sector risk.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-      "publishedAtSgt": "2026-11-28T02:20:32+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-28T03:30:07+08:00"
-    },
-    {
-      "articleId": "edd0b258b0b1628353e404eb8700acee2a0ffe4f8d976f7eb087278df2ecc29c",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "AI shopping agents are emerging to make purchases on behalf of users, but major retailers like Amazon and others are introducing blocks that threaten to stunt their growth.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Retail",
-        "E-commerce"
-      ],
-      "investorImpact": "Investors in e-commerce and AI technologies should monitor the friction between AI shopping agents and large retailers, as platform access restrictions could impact the adoption and monetization of agentic commerce.",
-      "reasoning": "Classified as TECHNOLOGY as it covers AI shopping agents and retailer responses. Importance is MEDIUM due to emerging trends in agentic commerce that could affect major retail platforms and AI developers. Fund monitoring is relevant because it touches on structural shifts in e-commerce technology.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-      "publishedAtSgt": "2026-11-28T00:43:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 54,
-      "collectorRelevanceReason": "supporting_technology_description",
-      "collectedAtSgt": "2026-11-28T03:30:07+08:00"
     }
   ]
 }

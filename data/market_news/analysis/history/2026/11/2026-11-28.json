@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 6,
+  "analyses": [
+    {
+      "articleId": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Iran war and risks in the Strait of Hormuz threaten to shatter rising expectations of surplus oil supply in coming months, despite recent sell-offs and forecasts of a fourth-quarter surplus by the International Energy Agency.",
+      "assetClasses": [
+        "Commodities"
+      ],
+      "geographies": [
+        "Middle East",
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Investors in energy and commodities markets must weigh fragile surplus expectations against ongoing geopolitical risks in the Middle East, which could cause sudden price volatility if exports are disrupted.",
+      "reasoning": "Classified as GEOPOLITICAL due to the Iran war and its direct impact on oil supplies and market expectations. It is relevant for fund monitoring as it addresses major macroeconomic and commodity risks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "publishedAtSgt": "2026-11-28T22:34:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-29T04:58:54+08:00"
+    },
+    {
+      "articleId": "e327b875403935418e808213315af03d44c6028dcbed740b96a65c8ea6d33153",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The U.S. denies Iranian claims regarding a strike on the USS Abraham Lincoln and Hormuz tolls, while energy supplies through the Strait of Hormuz face severe disruptions from attacks on tankers and Saudi infrastructure, causing Brent oil prices to snap a three-week losing streak.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Iran",
+        "Middle East"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Escalating geopolitical tensions in the Middle East and attacks on energy infrastructure directly drive up global oil prices, impacting energy sector equities and increasing inflationary pressures across markets.",
+      "reasoning": "Classified as GEOPOLITICAL due to military and territorial claims involving the U.S. and Iran in the Strait of Hormuz. It is important and fund-monitoring relevant because the resulting supply disruptions directly affect global oil markets and energy commodities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "publishedAtSgt": "2026-11-28T22:06:43+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-29T04:58:54+08:00"
+    },
+    {
+      "articleId": "5f0aa59be5941227731139117ea340f86ad1b2033af26cff57116097b6245a07",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "The ongoing AI data center construction boom in the U.S. is facing a significant worker shortage, creating operational bottlenecks for the artificial intelligence industry infrastructure despite high demand.",
+      "assetClasses": [
+        "Equities",
+        "Real Estate"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Construction",
+        "Real Estate"
+      ],
+      "investorImpact": "Labor constraints in data center construction could slow down AI infrastructure deployment, potentially impacting revenue timelines for tech and real estate companies involved in data center development.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on AI data center infrastructure. Sentiment is negative because labor shortages constrain industry growth, making it important for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "publishedAtSgt": "2026-11-28T22:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-11-29T04:58:54+08:00"
+    },
+    {
+      "articleId": "74e55768efb721453e5781b8a1e74b49f6e6e3e4468b6ffb566983c2c7877111",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Dangote Petroleum Refinery and Petrochemicals FZE, founded by Nigerian billionaire Aliko Dangote, is preparing for a blockbuster initial public offering in Lagos to become Africa's biggest public firm.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Africa",
+        "Nigeria"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The IPO represents a major liquidity and investment event in African capital markets, potentially offering significant public market exposure to the energy sector in the region.",
+      "reasoning": "Classified as MARKET due to the upcoming blockbuster IPO of a major oil refinery. It is significant for regional market developments and investor opportunities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+      "publishedAtSgt": "2026-11-28T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-28T21:05:44+08:00"
+    },
+    {
+      "articleId": "488b01fbc71ed191176a7e2cb5d6d28ba9fac9d62478fe7c0c201a968f2adf9c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Budget carrier Norse Atlantic filed for bankruptcy after failing to secure funding amid soaring fuel costs, with shares previously dropping 85%.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Europe"
+      ],
+      "sectors": [
+        "Airlines",
+        "Transportation"
+      ],
+      "investorImpact": "Highlights credit and operational distress risks within the low-cost airline sector due to sustained high fuel costs and liquidity pressures.",
+      "reasoning": "Classified as MARKET due to corporate bankruptcy and equity destruction. Important for monitoring airline and discretionary transport sector risk.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
+      "publishedAtSgt": "2026-11-28T02:20:32+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-28T03:30:07+08:00"
+    },
+    {
+      "articleId": "edd0b258b0b1628353e404eb8700acee2a0ffe4f8d976f7eb087278df2ecc29c",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "AI shopping agents are emerging to make purchases on behalf of users, but major retailers like Amazon and others are introducing blocks that threaten to stunt their growth.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Retail",
+        "E-commerce"
+      ],
+      "investorImpact": "Investors in e-commerce and AI technologies should monitor the friction between AI shopping agents and large retailers, as platform access restrictions could impact the adoption and monetization of agentic commerce.",
+      "reasoning": "Classified as TECHNOLOGY as it covers AI shopping agents and retailer responses. Importance is MEDIUM due to emerging trends in agentic commerce that could affect major retail platforms and AI developers. Fund monitoring is relevant because it touches on structural shifts in e-commerce technology.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+      "publishedAtSgt": "2026-11-28T00:43:14+08:00",
+      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 54,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-11-28T03:30:07+08:00"
+    }
+  ]
+}
