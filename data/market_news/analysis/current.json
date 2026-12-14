@@ -1,10 +1,186 @@
 {
-  "generatedAtSgt": "2026-12-13T22:45:20.606899+08:00",
+  "generatedAtSgt": "2026-12-14T14:44:54.211606+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 174,
+  "articleCount": 175,
   "analyses": [
+    {
+      "articleId": "08d159d6c1eeac3fc03760dd274c43ad69bc3bc4615997e5dfa359157742ff2e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Analyst Aadil Ebrahim of Klay Group suggests that Nvidia cutting its revenue forecast could help the broader chip sector find a bottom, as the Philadelphia Semiconductor Index sits significantly below its previous peak.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor stocks may face near-term pain if guidance is cut, but a reset in expectations could create attractive entry points with a multi-year horizon.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on Nvidia and the semiconductor sector. Sentiment is mixed because a guidance cut implies negative near-term fundamental adjustments, but potentially positive market timing for a sector floor. Importance is HIGH given Nvidia's systemic influence on the broader tech market.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+      "publishedAtSgt": "2026-12-14T14:28:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-14T14:29:04+08:00"
+    },
+    {
+      "articleId": "3b3f051d82f1ec89baaf0fdfda48e215a7c68af99466afdcd7707234ac0e0657",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Canada and India finalized a trade deal eliminating or reducing tariffs on over 95% of trade, aiming to double bilateral trade to 48.6 billion dollars by 2030, while U.S. President Trump stated a U.S.-India trade deal is very close.",
+      "assetClasses": [
+        "Equities",
+        "Forex"
+      ],
+      "geographies": [
+        "United States",
+        "India",
+        "Canada"
+      ],
+      "sectors": [
+        "International Trade"
+      ],
+      "investorImpact": "The reduction of trade barriers and potential new U.S.-India trade agreements could improve market access, boost bilateral commerce, and benefit companies operating in India, Canada, and the United States.",
+      "reasoning": "Classified as GEOPOLITICAL due to international trade agreements and statements from government leaders. It holds medium importance because it affects cross-border trade policy and bilateral economic expansion.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "publishedAtSgt": "2026-12-14T14:27:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-14T14:29:05+08:00"
+    },
+    {
+      "articleId": "ef28d94dd0a969c177b5879e4ce3355e9ae7280f9e32bfd8e88fefcba756292f",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Boeing has unveiled an order for up to 20 jets just ahead of a U.S.-Vietnam trade agreement expected to be signed by President Donald Trump and Vietnamese President To Lam at the Group of 20 summit. The trade deal comes amid proposed U.S. tariffs on Vietnamese imports that could be lowered depending on the agreement.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Vietnam"
+      ],
+      "sectors": [
+        "Aerospace & Defense",
+        "Trade"
+      ],
+      "investorImpact": "The announcement is a positive development for Boeing and the aerospace sector, showcasing international demand, while the broader U.S.-Vietnam trade pact may affect trade flows, supply chains, and tariff risks for companies operating in the region.",
+      "reasoning": "Classified as GEOPOLITICAL because it centers on an upcoming bilateral trade agreement between the U.S. and Vietnam alongside a significant commercial aircraft order. It is relevant for monitoring trade policy changes and aerospace sector performance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "publishedAtSgt": "2026-12-14T11:13:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-14T14:29:04+08:00"
+    },
+    {
+      "articleId": "c9ebe8732d59100dbf7e885a7c1b07c40c9c66b8de77881ade03f78266bcd3bf",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "South Korea's president made a direct appeal to investors, suggesting that now may be the cheapest time to buy the country's stocks as it addresses its valuation discount. The appeal is supported by South Korea's growing role in the AI boom through chip heavyweights Samsung Electronics and SK Hynix, as well as outsized economic growth powered by semiconductor exports in 2026.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "South Korea"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors looking at international equity allocations may find potential upside in South Korean equities, particularly in the semiconductor and technology sectors, given the president's bullish outlook and the country's AI-driven export growth.",
+      "reasoning": "The article discusses national equity market valuations and economic tailwinds supported by the technology sector, making it highly relevant for market intelligence and fund monitoring regarding Asian equity allocations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "publishedAtSgt": "2026-12-14T07:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-14T14:29:04+08:00"
+    },
+    {
+      "articleId": "850d8720409ff212e34ce641adddb61556c103aa8a5c0e1b8bc32658ec9b14ae",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Federal Reserve Chair Kevin Warsh eliminated the concept of the Fed put following a quarter-percentage point interest rate hike, signaling that the central bank will no longer automatically step in with easier monetary policy to save the stock market from severe downturns.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors must reevaluate stock strategies and risk management as the removal of the Fed put increases downside risk for equities during market corrections.",
+      "reasoning": "The article discusses a major structural shift in monetary policy expectations under Fed Chair Kevin Warsh, impacting equity valuation models and investor risk appetite.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "publishedAtSgt": "2026-12-14T01:35:20+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-14T14:29:05+08:00"
+    },
+    {
+      "articleId": "43c4de7fa47cb40856cad45d1168f3bb65ada804adc02891895e5fec2524b255",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Wall Street's confidence in the artificial intelligence trade will face upcoming tests next week, which will be crucial for evaluating valuations and earnings for companies like Micron amidst anticipated spending shifts in 2027.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors should monitor upcoming tests on the AI trade as they will heavily influence technology sector valuations, earnings outlooks, and stock pricing such as Micron.",
+      "reasoning": "Classified as MARKET due to its direct focus on stock market sentiment and sector valuation trends. It is relevant for fund monitoring because it highlights impending market catalysts for the technology sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "4 big things we're watching in the stock market this week",
+      "publishedAtSgt": "2026-12-13T23:40:54+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-14T14:29:08+08:00"
+    },
     {
       "articleId": "30df53ce35c266a421e7dd373fecf6359c78a6a7ffb38eb863cef4de661b8d6b",
       "relevant": true,
@@ -5094,162 +5270,6 @@
       "collectorRelevanceScore": 82,
       "collectorRelevanceReason": "technology_business_or_infrastructure",
       "collectedAtSgt": "2026-12-01T07:26:24+08:00"
-    },
-    {
-      "articleId": "846e4642a5bfa881e102133c9fba307c6dfcc674bd3c7d3fb667edc3566c23f2",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Technology stocks are currently driving global equity gains, but upcoming congressional testimony from Nvidia CEO Jensen Huang introduces uncertainty and potential regulatory or geopolitical headwinds for the broader artificial intelligence trade.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors in the AI sector should monitor the upcoming congressional hearings involving Nvidia's CEO, as regulatory or policy outcomes could introduce volatility into tech stocks and broader equity market momentum.",
-      "reasoning": "Classified under TECHNOLOGY due to its heavy focus on the AI trade, tech stocks, and Nvidia. Sentiment is MIXED because positive equity momentum contrasts with the uncertainty of looming CEO testimony. It is important for monitoring due to the systemic influence of Nvidia and the AI sector on broader markets.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-      "publishedAtSgt": "2026-11-30T19:54:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-01T07:26:29+08:00"
-    },
-    {
-      "articleId": "caa21330134c20c15a085ce48b6fb38811b915ceed3f51041d79548eadedd473",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "India's economy expanded by 7.9% in the second quarter, driven by higher export growth despite subdued government consumption. This strong growth print provides room for the central bank to hike interest rates to combat persistent inflation.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "India"
-      ],
-      "sectors": [
-        "Exports",
-        "Government"
-      ],
-      "investorImpact": "High GDP growth strengthens the case for Indian equities through economic expansion, but potential central bank rate hikes to control inflation could increase borrowing costs and pressure fixed income and equity valuations.",
-      "reasoning": "Classified as ECONOMIC because it details national GDP growth and monetary policy implications. Importance is HIGH due to the large growth figure and potential for interest rate hikes by the central bank. Fund monitoring is relevant because macroeconomic shifts in emerging markets impact asset allocation.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "publishedAtSgt": "2026-11-30T19:06:32+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-01T07:26:28+08:00"
-    },
-    {
-      "articleId": "9d5a177f8a9f4405cba291aaf9246b57eb6e41b62cc6a301992cb62904cc8662",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Oil prices are heading for their first monthly decline since June following disagreements at the OPEC+ meeting and a recovery in Middle East exports, though ongoing geopolitical risks in the Strait of Hormuz and attacks on Saudi energy facilities have capped further losses.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "Middle East",
-        "Global"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "The expected monthly decline in oil prices affects energy sector equities and commodity-linked portfolios, while ongoing Middle East supply risks create continued volatility for oil traders.",
-      "reasoning": "Classified as MARKET due to the direct discussion of oil price movements and OPEC+ dynamics. Sentiment is NEGATIVE regarding the price trend, and importance is HIGH due to its broad macroeconomic and sector impact.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-      "publishedAtSgt": "2026-11-30T17:24:57+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-30T17:54:41+08:00"
-    },
-    {
-      "articleId": "1c200dc5cdc2785529d655e1035e411512b27e3d104807cf82f9c783ba5441d5",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Bank of Japan Governor Kazuo Ueda stated that monthly core inflation in Japan could exceed 3% toward the end of the financial year ending March 2027, driven by high producer prices, AI demand, oil prices, and yen depreciation, thereby raising market expectations for further interest rate hikes.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "Japan"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Rising rate expectations in Japan can impact global bond yields, Japanese equity valuations, and yen exchange rates, influencing cross-border capital flows and portfolio allocations.",
-      "reasoning": "The article discusses critical monetary policy developments and inflation forecasts by the Bank of Japan, which directly affects macroeconomic conditions, currency valuations, and market interest rates.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "publishedAtSgt": "2026-11-30T14:43:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-30T17:54:41+08:00"
-    },
-    {
-      "articleId": "87c786216f91f215836ea80ae2f07c3a2db644d176cf30c400e2d8d3fad275cd",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "A third tanker has reportedly struck a naval mine in the Strait of Hormuz according to Iran's Revolutionary Guard Corps, following previous attacks on supertankers and Saudi Arabia's Public Investment Fund headquarters.",
-      "assetClasses": [
-        "Commodities",
-        "Equities",
-        "Energy"
-      ],
-      "geographies": [
-        "Middle East",
-        "Strait of Hormuz",
-        "Saudi Arabia",
-        "Iran"
-      ],
-      "sectors": [
-        "Energy",
-        "Transportation",
-        "Oil and Gas"
-      ],
-      "investorImpact": "Escalating military and geopolitical tensions in the Strait of Hormuz pose severe risks to global oil shipping routes, which could trigger sharp spikes in energy prices and increase market volatility across equity and commodity asset classes.",
-      "reasoning": "The article is classified as GEOPOLITICAL and HIGH importance due to direct military escalation affecting critical global shipping chokepoints and energy infrastructure. It is highly relevant for fund monitoring as energy supply disruptions directly impact macro inflation and asset prices.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-      "publishedAtSgt": "2026-11-30T10:34:00+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-30T17:54:42+08:00"
     }
   ]
 }

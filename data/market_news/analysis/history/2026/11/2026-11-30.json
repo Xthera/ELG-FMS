@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 5,
+  "analyses": [
+    {
+      "articleId": "846e4642a5bfa881e102133c9fba307c6dfcc674bd3c7d3fb667edc3566c23f2",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Technology stocks are currently driving global equity gains, but upcoming congressional testimony from Nvidia CEO Jensen Huang introduces uncertainty and potential regulatory or geopolitical headwinds for the broader artificial intelligence trade.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors in the AI sector should monitor the upcoming congressional hearings involving Nvidia's CEO, as regulatory or policy outcomes could introduce volatility into tech stocks and broader equity market momentum.",
+      "reasoning": "Classified under TECHNOLOGY due to its heavy focus on the AI trade, tech stocks, and Nvidia. Sentiment is MIXED because positive equity momentum contrasts with the uncertainty of looming CEO testimony. It is important for monitoring due to the systemic influence of Nvidia and the AI sector on broader markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "publishedAtSgt": "2026-11-30T19:54:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-01T07:26:29+08:00"
+    },
+    {
+      "articleId": "caa21330134c20c15a085ce48b6fb38811b915ceed3f51041d79548eadedd473",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "India's economy expanded by 7.9% in the second quarter, driven by higher export growth despite subdued government consumption. This strong growth print provides room for the central bank to hike interest rates to combat persistent inflation.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "India"
+      ],
+      "sectors": [
+        "Exports",
+        "Government"
+      ],
+      "investorImpact": "High GDP growth strengthens the case for Indian equities through economic expansion, but potential central bank rate hikes to control inflation could increase borrowing costs and pressure fixed income and equity valuations.",
+      "reasoning": "Classified as ECONOMIC because it details national GDP growth and monetary policy implications. Importance is HIGH due to the large growth figure and potential for interest rate hikes by the central bank. Fund monitoring is relevant because macroeconomic shifts in emerging markets impact asset allocation.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "publishedAtSgt": "2026-11-30T19:06:32+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-01T07:26:28+08:00"
+    },
+    {
+      "articleId": "9d5a177f8a9f4405cba291aaf9246b57eb6e41b62cc6a301992cb62904cc8662",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Oil prices are heading for their first monthly decline since June following disagreements at the OPEC+ meeting and a recovery in Middle East exports, though ongoing geopolitical risks in the Strait of Hormuz and attacks on Saudi energy facilities have capped further losses.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The expected monthly decline in oil prices affects energy sector equities and commodity-linked portfolios, while ongoing Middle East supply risks create continued volatility for oil traders.",
+      "reasoning": "Classified as MARKET due to the direct discussion of oil price movements and OPEC+ dynamics. Sentiment is NEGATIVE regarding the price trend, and importance is HIGH due to its broad macroeconomic and sector impact.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "publishedAtSgt": "2026-11-30T17:24:57+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-30T17:54:41+08:00"
+    },
+    {
+      "articleId": "1c200dc5cdc2785529d655e1035e411512b27e3d104807cf82f9c783ba5441d5",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Bank of Japan Governor Kazuo Ueda stated that monthly core inflation in Japan could exceed 3% toward the end of the financial year ending March 2027, driven by high producer prices, AI demand, oil prices, and yen depreciation, thereby raising market expectations for further interest rate hikes.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "Japan"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Rising rate expectations in Japan can impact global bond yields, Japanese equity valuations, and yen exchange rates, influencing cross-border capital flows and portfolio allocations.",
+      "reasoning": "The article discusses critical monetary policy developments and inflation forecasts by the Bank of Japan, which directly affects macroeconomic conditions, currency valuations, and market interest rates.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "publishedAtSgt": "2026-11-30T14:43:14+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-11-30T17:54:41+08:00"
+    },
+    {
+      "articleId": "87c786216f91f215836ea80ae2f07c3a2db644d176cf30c400e2d8d3fad275cd",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "A third tanker has reportedly struck a naval mine in the Strait of Hormuz according to Iran's Revolutionary Guard Corps, following previous attacks on supertankers and Saudi Arabia's Public Investment Fund headquarters.",
+      "assetClasses": [
+        "Commodities",
+        "Equities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Transportation",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Escalating military and geopolitical tensions in the Strait of Hormuz pose severe risks to global oil shipping routes, which could trigger sharp spikes in energy prices and increase market volatility across equity and commodity asset classes.",
+      "reasoning": "The article is classified as GEOPOLITICAL and HIGH importance due to direct military escalation affecting critical global shipping chokepoints and energy infrastructure. It is highly relevant for fund monitoring as energy supply disruptions directly impact macro inflation and asset prices.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "publishedAtSgt": "2026-11-30T10:34:00+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-30T17:54:42+08:00"
+    }
+  ]
+}
