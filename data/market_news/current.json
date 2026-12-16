@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-16T20:28:37+08:00",
+  "generatedAtSgt": "2026-12-17T05:47:05+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,70 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "66a157e66477c579f985fb3870c36d58b17dadf1dab9c533ec562715cd8b7545",
+      "source": "CNBC",
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "publishedAtSgt": "2026-12-17T05:29:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Mehmet Oz, the Trump administration's top Medicare and Medicaid official, missed his ethics deadline to sell JPMorgan Chase shares by more than 15 months and sold Ohio hospital bonds the same day he announced $92 million in federal healthcare funding for the state, according to a newly released financial disclosure obtained by CNBC. It is unclear whether the funding affected the value of Oz's investment or whether he participated in selecting the recipients.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-17T05:47:02+08:00"
+    },
+    {
+      "id": "f93f170645d77c02ce5d390ff0f0533e56b0bd83f4a6f521461f62c1725d70dc",
+      "source": "CNBC",
+      "title": "Options Action: A massive trade just happened in Anthropic",
+      "publishedAtSgt": "2026-12-17T04:56:25+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "If there is one stock that has recently emerged as a tell on the AI complex, it's Anthropic. Shares of the AI giant extended recent gains on Wednesday, and options traders are betting on more good times ahead. That means the trader needs the AI leader to get to $150, or 15% higher, for the trade to work.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-17T05:47:02+08:00"
+    },
+    {
+      "id": "aaafd18d378cd902ee06de16b5e356df54f2c64d320aba7997f128a1e561c879",
+      "source": "CNBC",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "publishedAtSgt": "2026-12-17T03:37:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Hard to see that thematic reversing until people get comfortable underwriting the structural risk.\" Growth scare, disruption risk A flattening yield curve — wherein the gap between the 2-year and 10-year yields narrows — hurts funding costs for banks and their net interest income.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T05:47:01+08:00"
+    },
+    {
+      "id": "d460a71979c7083c755d450c0fe8913519f0585f3edac17e2c56a7e1b48303e9",
+      "source": "CNBC",
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "publishedAtSgt": "2026-12-16T23:57:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Samsung is boosting its Texas buildout investment to up to $133 billion and will build three more chip fabrication plants, the company announced on Wednesday. Samsung is one of only three companies in the world capable of making the most advanced chips, and its Texas fabs could offer a much-needed alternative to Taiwan Semiconductor Manufacturing Company, where AI giants like Nvidia and Advanced Micro Devices are locked in a fierce battle for capacity.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T05:47:05+08:00"
+    },
     {
       "id": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
       "source": "CNBC",
@@ -1521,67 +1585,6 @@
       "summary": "Stocks fluctuated in the first half of the session, with the Cboe Volatility Index (VIX), slipping to below 21 after the open, the lowest reading of the week. Market-makers are pricing a 9% move in the stock after earnings, the highest implied move going into an earnings since 2015. Options are pointing towards a 9% move after today's report, with the most popular trade the purchase of 200-strike puts expiring Friday, according to SpotGamma data.",
       "feeds": [
         "latest"
-      ],
-      "collectedAtSgt": "2026-12-10T12:14:16+08:00"
-    },
-    {
-      "id": "56ad4c6865b27b1cd8f309bfdb50904ac59d84588690d0ff4a044c7760ba30ed",
-      "source": "CNBC",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "publishedAtSgt": "2026-12-10T04:11:16+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The unusual direct email to members of the Fed's top governing body — sent days before a Fed meeting — is an escalation of Trump's efforts to push the central bank to cut interest rates, even as inflation remains well above the Fed's 2% target. They should know the facts.\" The Fed's independent ability to set interest rates based on its own judgements about the economy is core to the functioning of the central bank.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "id": "26d632bf9f78d4fc28e86e7ea18ce6d873e1637f1792fb6554d8f7a1cbee9e5e",
-      "source": "CNBC",
-      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-      "publishedAtSgt": "2026-12-10T03:41:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "central bank sets, is the interest rate at which banks borrow and lend to one another overnight. Longer-term rates, like mortgages, are influenced more by inflation expectations, economic growth and broader market conditions. However, mortgage rates may climb as well because bond yields reflect inflation expectations and many of the economic factors behind the Fed's latest move, according to Marta Norton, chief investment strategist at financial services firm Empower.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-10T12:14:16+08:00"
-    },
-    {
-      "id": "61d7a4adfb84b8dcbc440f180ea8bb80277eef0bcd3b6c324271e5d21b5bf1c3",
-      "source": "CNBC",
-      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "publishedAtSgt": "2026-12-10T02:34:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Bitcoin and crypto stocks jumped Wednesday after Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing — which have weighed on the market recently and pushed bitcoin to multiyear lows and hurt publicly traded crypto treasury names. Coinbase's stock jumped 9%, while Circle's gained 5% and shares of Galaxy added more than 8%.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-10T12:14:16+08:00"
-    },
-    {
-      "id": "8fe3495b3694e051ec18b65a1a3cdf4cd670952c54e02f3f91f93de8f61a8bd9",
-      "source": "CNBC",
-      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-      "publishedAtSgt": "2026-12-10T01:40:51+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 54,
-      "relevanceReason": "supporting_technology_description",
-      "summary": "Google is stepping up its enterprise artificial intelligence push, betting that the next big opportunity in workplace software is selling businesses AI agents that function like employees. The Alphabet-owned company on Wednesday began a global rollout of its Gemini agent, first announced in October, and introduced specialized AI co-workers called \"minis\" that can be assigned ongoing responsibilities and work alongside entire teams.",
-      "feeds": [
-        "technology"
       ],
       "collectedAtSgt": "2026-12-10T12:14:16+08:00"
     }
