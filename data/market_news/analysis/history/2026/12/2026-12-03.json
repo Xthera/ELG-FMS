@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 13,
+  "analyses": [
+    {
+      "articleId": "8f5aa701916ad28110fad3246e387a79bfd987d95d76780e159e616cfa59df6f",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The NSA warned that AI and advanced tech pose significant threats to current cryptographic systems protecting sensitive information, prompting major tech giants including Amazon, Anthropic, Apple, Google, and Microsoft to issue a joint statement urging immediate upgrades to post-quantum encryption.",
+      "assetClasses": [
+        "Equities",
+        "Technology"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Investors in the technology and cybersecurity sectors should monitor the massive infrastructure upgrades required for post-quantum encryption, which will create opportunities for cybersecurity providers but present operational and cost challenges for major tech enterprises.",
+      "reasoning": "The article is classified as TECHNOLOGY due to its focus on cybersecurity, quantum encryption, and artificial intelligence threats. It is rated HIGH importance because it involves a major directive from the NSA backed by a coalition of the world's largest technology companies, signaling a fundamental shift in enterprise IT and cybersecurity infrastructure.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "publishedAtSgt": "2026-12-03T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    },
+    {
+      "articleId": "3f54520f0352284db540a5cf5747f2b93a295684b7112ac64489ec7e7ebf3773",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Financial leaders including Mohamed El-Erian and Jamie Dimon mourn the passing of Warren Buffett, praising him as a champion for the everyday investor and the embodiment of American capitalism.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The passing of Warren Buffett marks a historic sentiment shift for the broader equity markets and value investing community, though it does not immediately impact fundamental economic data or direct asset prices.",
+      "reasoning": "Classified as MARKET due to the profound symbolic impact of Warren Buffett's passing on the investment community and market sentiment. Important for general market monitoring, making fundMonitoringRelevant true.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Warren Buffett mourned as far more than a great investor",
+      "publishedAtSgt": "2026-12-03T22:58:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "articleId": "65d6431cb8060eaa6cf58992180535ed068f84319bb527843117b2b660495be1",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Changes to AI chip compliance rules and proposed legislation like the Remote Access Security Act from the Commerce Department are reshaping the market for Nvidia chips by clamping down on China's AI chip access.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "U.S.",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Increased regulatory restrictions on AI chip access to China create headwinds for semiconductor companies like Nvidia and can generate volatility across the broader technology sector.",
+      "reasoning": "Classified as TECHNOLOGY and HIGH importance because regulatory actions impacting major semiconductor markets and leading AI hardware suppliers carry significant financial and operational implications for tech equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+      "publishedAtSgt": "2026-12-03T22:48:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-04T02:15:22+08:00"
+    },
+    {
+      "articleId": "8a60133b68a27eaaa4276d99d0f9c1044863cacf882848d1e6e9213cf6d6a34f",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Investment managers highlight quantum computing as an appealing long-term investment opportunity following a recent downturn in the broader AI trade, noting strong growth potential as capabilities advance alongside artificial intelligence.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors may find attractive entry points in quantum computing companies following recent market pullbacks, presenting long-term growth opportunities tied to technological advancements alongside AI.",
+      "reasoning": "The article discusses investment opportunities and market trends in quantum computing, making it relevant for technology sector analysis and long-term fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tech companies give markets a scare about encryption. What investors need to know",
+      "publishedAtSgt": "2026-12-03T22:13:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    },
+    {
+      "articleId": "33f76870e44e70e426c5ff7d0795c729c14bf38ffd0e90dacc501d06ee5c3f9e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "As investor sentiment sours on chip stocks, neoclouds, and segments of the AI trade, the article highlights Warren Buffett and Berkshire Hathaway as a diversified proxy for the American economy across industrials, energy, tech, consumer staples, and financials.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy",
+        "Industrials",
+        "Consumer Staples",
+        "Financials"
+      ],
+      "investorImpact": "The article underscores the importance of portfolio diversification and broader economic exposure as investor enthusiasm for narrow segments like AI and chips fluctuates.",
+      "reasoning": "Classified as MARKET due to its focus on investor sentiment regarding the AI trade and broader market proxies. Importance is MEDIUM because it reviews general investment strategy without introducing novel market-moving data. Fund monitoring relevance is set to true as it touches on portfolio asset allocation principles.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Buffett's best advice for most individual investors",
+      "publishedAtSgt": "2026-12-03T21:46:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:20+08:00"
+    },
+    {
+      "articleId": "609250252a791bf974fa7a8f13b3f362203fddc59c2368c6c1fdfe9f22dbd70e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Warren Buffett's investment in Apple is highlighted as one of his best, with Berkshire Hathaway's stake growing significantly from an initial investment in 2016.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Demonstrates the long-term wealth creation potential of large-cap technology investments for major institutional holders.",
+      "reasoning": "Classified as MARKET due to focus on major stock holdings and investment performance. Sentiment is POSITIVE reflecting high returns on the Apple investment.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+      "publishedAtSgt": "2026-12-03T21:40:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "articleId": "0fcfdeb94705279d80aec069c70ffa8bffa3ec3974159cb7f17f37579f8adad6",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "According to a new UBS survey, billionaires plan to increase their investments in stocks and infrastructure despite concerns regarding an artificial intelligence bubble and tech stock overconcentration. Ultra-wealthy clients are maintaining large-cap equity allocations while diversifying into sectors like industrials and energy.",
+      "assetClasses": [
+        "Equities",
+        "Infrastructure"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Industrials",
+        "Energy"
+      ],
+      "investorImpact": "Indicates continued strong appetite from ultra-high-net-worth investors for equities and infrastructure, suggesting sustained capital flows into these assets despite concentration concerns.",
+      "reasoning": "Classified as MARKET because it highlights asset allocation trends and sentiment among billionaires based on a UBS survey. It is relevant for fund monitoring as it provides insight into large-scale capital deployment trends.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
+      "publishedAtSgt": "2026-12-03T18:28:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "articleId": "b34f4a05af55180f5e8962160b340e385bc1c76d793c40396807d7da2839e783",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Salesforce shares dropped over 10% in premarket trading following a weaker-than-expected quarterly guidance forecast, despite ongoing contributions to growth from artificial intelligence services, including new integration with OpenAI's AI agents.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Software"
+      ],
+      "investorImpact": "Investors holding Salesforce or broader enterprise software equities face downside pressure and valuation recalibration due to soft forward guidance, despite long-term optimism regarding AI product monetization.",
+      "reasoning": "Classified as MARKET due to the significant stock price reaction and earnings report release. The sentiment is NEGATIVE because of the weak revenue and earnings forecast that drove shares down more than 10%. It is important for monitoring tech sector equity performance and sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "publishedAtSgt": "2026-12-03T17:16:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    },
+    {
+      "articleId": "cea472a99c498f118d71efee50a24d8cb8e28f6ee38c085d5b34bc030e9dfcab",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Iran's military leader has threatened to destroy regional energy infrastructure across the Middle East, including oil terminals, if Tehran's own facilities are targeted in ongoing conflict, heightening risks for global energy supplies.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Middle East",
+        "Iran",
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil & Gas"
+      ],
+      "investorImpact": "Increased geopolitical tensions and threats to Middle Eastern energy infrastructure could cause sharp volatility in global oil prices and affect energy sector equities.",
+      "reasoning": "Classified as GEOPOLITICAL due to direct military threats affecting regional energy supply lines, with significant potential impacts on energy markets and high relevance for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+      "publishedAtSgt": "2026-12-03T13:43:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-04T02:15:21+08:00"
+    },
+    {
+      "articleId": "075a2cc7983b7bd1c945ce34bce46973dda72d9f471e8cd85e682b337d1f2169",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Nvidia's general counsel testified regarding chip sales and investigations, while the company addresses scrutiny over potential chip diversions involving servers shipped to China, alongside executive disclosures.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Regulatory and geopolitical scrutiny regarding chip sales and potential diversion to China pose significant compliance and headline risks for Nvidia and the broader semiconductor sector.",
+      "reasoning": "The article discusses high-level regulatory scrutiny and testimony involving Nvidia's semiconductor sales, which is critical for technology sector investors and fund monitoring due to potential geopolitical and regulatory impacts.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "publishedAtSgt": "2026-12-03T06:41:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    },
+    {
+      "articleId": "cc287de58bb0a88b7bf2ebe679cfdcf855d9d1df97cb6ee7c8ca7e268ef8a147",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Snowflake shares climbed 10% in extended trading following a Q3 revenue beat and strong forecast, driven by AI services adoption, despite missing profit expectations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Software"
+      ],
+      "investorImpact": "Investors reacted positively to revenue outperformance and AI-driven growth despite profit misses, boosting near-term sentiment for Snowflake and potentially related enterprise software and cloud analytics equities.",
+      "reasoning": "Classified as MARKET due to the equity price reaction and earnings report. Sentiment is MIXED because of strong revenue and guidance countering the lower-than-expected profit. Important for tech sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "publishedAtSgt": "2026-12-03T05:37:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:22+08:00"
+    },
+    {
+      "articleId": "dc6ba7bc0d6106d69fcb7204bb5aba032312d5c5f3aefbadf4b21f67045f8caa",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The NSA has urged businesses to accelerate upgrades to digital systems and encryption methods following significant AI-driven discoveries that heighten security risks and threaten existing cryptographic frameworks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Increased cybersecurity risks and the need for rapid enterprise encryption upgrades will likely drive higher corporate spending on advanced cybersecurity solutions and post-quantum cryptography.",
+      "reasoning": "The article addresses a critical national security and technological risk regarding encryption vulnerabilities exposed by AI advancements, which has widespread operational and financial implications for technology and cybersecurity sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "publishedAtSgt": "2026-12-03T05:28:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    },
+    {
+      "articleId": "291e3df1c344912a79f12c07126cfc849d0e9d665f04fbbfa2af2e30130aea3d",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Senators Elizabeth Warren and Ron Wyden have opened a congressional inquiry into Nvidia, questioning whether the chipmaker altered its accounting practices to hide sales related to suspected chip smuggling involving Singapore.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Singapore"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Increased regulatory and congressional scrutiny presents potential legal, reputational, and compliance risks for Nvidia, which could negatively impact its valuation and investor sentiment toward the broader semiconductor sector.",
+      "reasoning": "The article details significant political and regulatory pressure on a major technology bellwether regarding accounting practices and potential export control violations, making it highly relevant for tech sector and equity portfolio monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "publishedAtSgt": "2026-12-03T04:08:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-04T02:15:23+08:00"
+    }
+  ]
+}
