@@ -1,10 +1,162 @@
 {
-  "generatedAtSgt": "2026-12-16T08:43:15.609085+08:00",
+  "generatedAtSgt": "2026-12-16T20:45:08.796227+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 176,
+  "articleCount": 183,
   "analyses": [
+    {
+      "articleId": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "A coalition of four state attorneys general filed a lawsuit against leading AI companies including Anthropic, OpenAI, Meta, and SpaceX, alleging they are rushing advanced models to market without adequate safety considerations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Increased regulatory and legal scrutiny on major AI developers introduces compliance risks, potential operational hurdles, and sentiment volatility for technology equities.",
+      "reasoning": "Classified as TECHNOLOGY because it directly involves major AI firms facing legal action over safety concerns. Sentiment is NEGATIVE due to impending lawsuits, and importance is HIGH given the prominence of the defendants and the broader regulatory implications for the AI sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Four state attorneys general sue leading AI companies over safety concerns",
+      "publishedAtSgt": "2026-12-16T20:25:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 80,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "29e69d4a54eab2115a01384b4c17ea063edabaeb663f341d4621c11a7a5a0aea",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Democratic lawmakers are introducing a House bill to freeze new government funding and launch licenses for SpaceX until federal investigations into Starlink and Starshield restrictions in Ukraine are concluded.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Ukraine"
+      ],
+      "sectors": [
+        "Aerospace & Defense",
+        "Telecommunications"
+      ],
+      "investorImpact": "Potential legislative actions and funding freezes could create regulatory and operational headwinds for SpaceX, impacting its near-term launch schedule and government contract revenues if the bill gains traction.",
+      "reasoning": "The article details a legislative push to pause federal funding and regulatory licenses for a major private aerospace company based on geopolitical probes, which introduces regulatory risk and warrants fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "publishedAtSgt": "2026-12-16T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "2f2d263cb1b91a6767598bbd76f8b261f614480bbe23225346299222eeed5a6e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "The G20 summit concluded with the Doral Declaration prioritizing economic growth, energy security, and innovation while notably omitting mentions of the Ukraine war and climate change. Tensions between the U.S. administration and international allies highlighted the summit.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "Global",
+        "United States",
+        "Ukraine"
+      ],
+      "sectors": [
+        "Energy",
+        "Technology",
+        "Government"
+      ],
+      "investorImpact": "The omission of climate change and the Russia-Ukraine war in the G20 declaration signals a shifting geopolitical landscape that could impact energy policies, defense sectors, and international trade relations, presenting both risks and opportunities for global investors.",
+      "reasoning": "Classified as GEOPOLITICAL because it details international diplomacy, G20 summit declarations, and geopolitical tensions. Sentiment is MIXED as it emphasizes economic growth and innovation while highlighting fractures in global consensus regarding major conflicts and climate policies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "publishedAtSgt": "2026-12-16T18:21:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_geopolitical_economic_description",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "a2302586d9c159d83cc98a9bbee58e21c2068d6a1b79b6808a98bae6a45f99ce",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Investor fears related to inflation, hawkish monetary policy, and artificial intelligence have caused volatility, leading the Dow and Nasdaq to erase their 2026 gains, while other international markets like Japan remain focused on interest rate trajectories and AI growth.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Japan"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "The turbulence highlights heightened market volatility driven by macroeconomic and technological concerns, prompting investors to reassess risk exposure across major US and international equity indexes.",
+      "reasoning": "Classified as MARKET due to its focus on index performance, volatility, and cross-border equity trends influenced by monetary policy and AI sentiment. It is relevant for fund monitoring as it captures broad macroeconomic shifts affecting equity portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "publishedAtSgt": "2026-12-16T18:12:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "3d684c0e689b3373fb3ffd8efdeb9be61e45d5cc84b1b29ce4240f57a821b2d9",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields remained steady after declining for two consecutive sessions as investors sought safety in government bonds during a broader stock market sell-off, with the 2-year Treasury note yield holding at 4.6894% ahead of upcoming retail sales data.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Government"
+      ],
+      "investorImpact": "Investors are rotating from equities into fixed income for safety amid ongoing stock sell-offs, highlighting shifting risk sentiment ahead of key economic data releases like retail sales.",
+      "reasoning": "The article is classified under ECONOMIC and marked as relevant and fund monitoring relevant because it tracks U.S. Treasury yields, investor risk-off behavior, and bond demand responding to equity market sell-offs.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "publishedAtSgt": "2026-12-16T15:34:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-16T20:28:37+08:00"
+    },
     {
       "articleId": "afdb411d8e16a1b7642707e29f19ead0d8423a97ac39fa9477726c372e4bf4c5",
       "relevant": true,
@@ -479,6 +631,65 @@
       "collectorCategory": "MARKET",
       "collectorRelevanceScore": 95,
       "collectorRelevanceReason": "business_market_event",
+      "collectedAtSgt": "2026-12-16T08:26:54+08:00"
+    },
+    {
+      "articleId": "80dbd2a408782a817e72be8b8a6ce4dec200156ebd9e36f1b9ae7e98025bf693",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Australia's central bank sold nearly half its gold holdings, converting the proceeds into 7.2 billion Australian dollars ($4.65 billion) of foreign currency to support the Australian dollar amid U.S. dollar strength, cooling economic growth, and rising unemployment.",
+      "assetClasses": [
+        "Commodities",
+        "Currencies"
+      ],
+      "geographies": [
+        "Australia",
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The central bank's large-scale gold sale highlights currency intervention pressures and waning demand amid U.S. dollar strength, impacting gold prices and foreign exchange markets.",
+      "reasoning": "Classified as MARKET because it details a major central bank transaction impacting gold and currency reserves directly, carrying significant implications for commodities and foreign exchange markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "publishedAtSgt": "2026-12-15T20:45:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:54+08:00"
+    },
+    {
+      "articleId": "73ad3983db2f05e0c1d62c6033c428beeccadf3dcfa714c6466734090f5981d2",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Michael Santoli analyzes why the stock market failed to achieve a normal year-end rally despite de-risking, valuation compression, a significant drop in semiconductor stocks, and AI skepticism.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors should note that despite reduced exposures and compressed valuations, market momentum remains weak, signaling caution regarding potential year-end rallies.",
+      "reasoning": "The article discusses overarching stock market dynamics, valuations, and sector-specific performance, making it relevant for market monitoring and investment sentiment analysis.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "publishedAtSgt": "2026-12-15T20:24:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-16T08:26:54+08:00"
     },
     {
