@@ -1,10 +1,165 @@
 {
-  "generatedAtSgt": "2026-12-17T10:45:47.183576+08:00",
+  "generatedAtSgt": "2026-12-17T19:17:53.518602+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 177,
+  "articleCount": 183,
   "analyses": [
+    {
+      "articleId": "ecc16744d9038cb8915f1b28ad643c138dde672b8bb38038cacfbf4aee9b7c6d",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Senate Banking chair Tim Scott questions Commerce Department actions regarding advanced Nvidia chip exports reaching China via Singapore-based intermediaries, calling for stricter record preservation and independent end-user checks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China",
+        "Singapore"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Increased regulatory scrutiny and potential stricter export controls on advanced AI chips could create headwinds for semiconductor manufacturers and tech companies with exposure to Chinese markets.",
+      "reasoning": "Classified as GEOPOLITICAL due to Senate inquiries into international chip diversion and export controls, which carry high importance for the semiconductor sector and market sentiment regarding tech trade.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "publishedAtSgt": "2026-12-17T18:57:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T19:00:16+08:00"
+    },
+    {
+      "articleId": "65f87d3edef95d51c8f2358d891b62136eb8bc621b6e2ea45a11d85a6c33b74d",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields rose on Thursday morning alongside rebounding stocks and climbing oil prices, with the 10-year note yield up 5 basis points to 4.943%, as investors await the upcoming core PCE price index report.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Rising Treasury yields and changing borrowing costs impact fixed income portfolios and equity valuations as markets price in upcoming inflation data.",
+      "reasoning": "The article discusses standard macroeconomic market movements including Treasury yield fluctuations and equity rebounds, making it relevant for portfolio and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields rise as stocks recover and oil climbs",
+      "publishedAtSgt": "2026-12-17T17:59:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T19:00:17+08:00"
+    },
+    {
+      "articleId": "2439056f5e140d365bc40535dc391d7eab0b38e318475f6bf9128f66cca4af9e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Indian Prime Minister Narendra Modi finalized trade deals with the U.S., the European Union, and Canada, positioning India to significantly boost its exports, strengthen its currency, and leverage its status as the world's fastest-growing major economy.",
+      "assetClasses": [
+        "Equities",
+        "Currencies"
+      ],
+      "geographies": [
+        "India",
+        "United States",
+        "European Union",
+        "Canada"
+      ],
+      "sectors": [
+        "International Trade",
+        "Export-Import"
+      ],
+      "investorImpact": "The major trade agreements open significant growth opportunities for Indian export-oriented sectors and strengthen macroeconomic fundamentals, which can drive foreign institutional investment into Indian equities and support the local currency.",
+      "reasoning": "The article details major bilateral and multilateral trade pacts orchestrated by India with key global economies, directly impacting international trade dynamics and macroeconomic growth in the region.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "publishedAtSgt": "2026-12-17T16:56:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-17T19:00:16+08:00"
+    },
+    {
+      "articleId": "1df72f9c6f2b98eb21c9eb7f78f4e41cd7e4be417fecc27f257fb0af39be5618",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "ExxonMobil is investing $14.5 billion in the Papua LNG project as Papua New Guinea targets doubling its liquefied natural gas output to supply the Asian energy market, with the Prime Minister projecting significant economic development.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Papua New Guinea",
+        "Asia"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The massive capital investment by ExxonMobil highlights continued supply growth and strategic positioning in the Asian LNG market, offering positive implications for energy sector investments and infrastructure development in the region.",
+      "reasoning": "Classified as Geopolitical due to national energy strategy and international supply dynamics, with high economic significance for the energy sector and specific corporate capital expenditure.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "publishedAtSgt": "2026-12-17T16:01:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-17T19:00:16+08:00"
+    },
+    {
+      "articleId": "e9aec5a929d6fe73bd4c48637b1f500f4a5fec6fea86ba379fbdd8e7b155b242",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Singapore's non-oil domestic exports growth plunged sharply in November, missing economists' estimates by a wide margin, which raises concerns over the sustainability of global AI investment and tighter financial conditions affecting the city-state's trade outlook.",
+      "assetClasses": [
+        "Equities",
+        "Foreign Exchange"
+      ],
+      "geographies": [
+        "Singapore"
+      ],
+      "sectors": [
+        "Technology",
+        "Exports and Trade"
+      ],
+      "investorImpact": "Investors should monitor Singaporean trade data and regional tech exposure as a slowing export growth and risks to the global AI investment cycle could weigh on local equities and the Singapore dollar.",
+      "reasoning": "The article reports critical economic data regarding Singapore's non-oil domestic exports plunging significantly below expectations, impacting regional economic outlooks and technology-related trade.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "publishedAtSgt": "2026-12-17T11:52:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-17T19:00:17+08:00"
+    },
     {
       "articleId": "8ce98981e3b8cf61bbcf2222864fe23a03a25d1a54dbbaa634bebc45084e524b",
       "relevant": true,
@@ -66,6 +221,34 @@
       "collectorRelevanceScore": 93,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-17T10:29:50+08:00"
+    },
+    {
+      "articleId": "916e985eec692b4a2bf56c561450f4a2af80f4c672da83e67b7072b4302f2a87",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "Jim Cramer calls Starbucks a buy following a share slide, pointing to underlying business momentum, while noting broader pressures on consumer discretionary stocks amid Federal Reserve rate policies.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Consumer Discretionary"
+      ],
+      "investorImpact": "Provides individual stock commentary for consumer discretionary equities, highlighting potential buying opportunities during share price declines.",
+      "reasoning": "The article discusses individual stock sentiment and market dynamics for consumer discretionary equities, offering moderate value for portfolio equity monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+      "publishedAtSgt": "2026-12-17T06:08:35+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T19:00:17+08:00"
     },
     {
       "articleId": "66a157e66477c579f985fb3870c36d58b17dadf1dab9c533ec562715cd8b7545",
