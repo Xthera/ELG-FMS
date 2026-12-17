@@ -1,10 +1,72 @@
 {
-  "generatedAtSgt": "2026-12-17T06:03:05.639431+08:00",
+  "generatedAtSgt": "2026-12-17T10:45:47.183576+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 175,
+  "articleCount": 177,
   "analyses": [
+    {
+      "articleId": "8ce98981e3b8cf61bbcf2222864fe23a03a25d1a54dbbaa634bebc45084e524b",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Amazon and Microsoft have joined a voluntary White House AI safety pact following approval from President Donald Trump, expanding the reach of the accord previously signed by six other technology companies.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The participation of major cloud and AI providers like Microsoft and Amazon in a unified safety framework reduces near-term regulatory uncertainty and aligns industry leaders with government oversight, which is generally viewed favorably by investors monitoring tech sector governance.",
+      "reasoning": "The article details major technology corporations aligning with a government-backed AI safety pact. It falls under TECHNOLOGY, carries a positive sentiment due to successful political and corporate alignment, and has medium importance for monitoring regulatory and industry trends.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "publishedAtSgt": "2026-12-17T09:22:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 84,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-17T10:29:50+08:00"
+    },
+    {
+      "articleId": "4b1ac487ea1bfbb8e0994b7764f5f20f0ed2e994c797a40cb10617fe12284702",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Europe's major central banks, including the Bank of England and the European Central Bank, are expected to follow the Federal Reserve with interest rate hikes due to elevated energy costs keeping inflation high.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "Europe",
+        "United Kingdom",
+        "Eurozone",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Energy"
+      ],
+      "investorImpact": "Interest rate hikes by major central banks increase borrowing costs and can put downward pressure on equity valuations while impacting bond yields and currency valuations.",
+      "reasoning": "The article discusses critical monetary policy decisions by the ECB and Bank of England that impact global financial markets, making it highly relevant for economic and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "publishedAtSgt": "2026-12-17T08:01:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T10:29:50+08:00"
+    },
     {
       "articleId": "66a157e66477c579f985fb3870c36d58b17dadf1dab9c533ec562715cd8b7545",
       "relevant": true,
