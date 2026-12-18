@@ -1,10 +1,160 @@
 {
-  "generatedAtSgt": "2026-12-18T07:06:20.524669+08:00",
+  "generatedAtSgt": "2026-12-18T14:56:33.610540+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 180,
+  "articleCount": 185,
   "analyses": [
+    {
+      "articleId": "325940ea9603ca6984b57a50f70181802fe37a14ec7bf64f19217dd8703c53ea",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "South Korea's central bank faces a potential historic strike for the first time since its establishment in 1950, driven by employee backlash against a proposed relocation outside Seoul and concerns over the bank's independence and credibility.",
+      "assetClasses": [
+        "Currencies",
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "South Korea"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "A potential strike at the central bank of a major economy can create uncertainty regarding monetary policy execution, domestic financial stability, and local currency confidence.",
+      "reasoning": "Classified as ECONOMIC because it pertains directly to central bank operations and institutional stability. It is relevant for fund monitoring as central bank disruptions impact local market sentiment and currency valuation.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+      "publishedAtSgt": "2026-12-18T14:19:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:40:46+08:00"
+    },
+    {
+      "articleId": "5c62da6aa754165ba58d7b88a85f80b9ba64f98a38a94a5d7f227b85f4feb737",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5% due to rising core inflation, while noting risks from the Middle East, AI demand, and exchange rate shifts.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "Japan",
+        "Middle East"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "The rate hike to a 31-year high impacts Japanese bond yields, currency valuations, and borrowing costs, affecting multi-asset portfolios exposed to Japan.",
+      "reasoning": "The article reports a significant central bank interest rate decision and inflationary developments in a major economy, making it critical for macroeconomic fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "publishedAtSgt": "2026-12-18T11:58:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
+    },
+    {
+      "articleId": "2878e4b726be54f551ce2447a82f83c410e868a97302fc58a9336335c1276561",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Micron reported a beat-and-raise quarter, but its stock faced downward pressure due to factors such as the trade ratio, wafer manufacturing capacity requirements, advanced High Bandwidth Memory (HBM) generations, and headwinds to DRAM bit supply growth projected for calendar 2027 and 2028.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor stocks and memory manufacturers need to monitor how manufacturing constraints, wafer capacity trade ratios, and HBM transitions impact future bit supply and stock valuations despite positive earnings beats.",
+      "reasoning": "The article is classified as MARKET because it discusses Micron's earnings reaction and stock performance. It is important for sector-specific monitoring regarding memory supply trends and high bandwidth memory headwinds.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "publishedAtSgt": "2026-12-18T09:48:52+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
+    },
+    {
+      "articleId": "7b9ffce2afd308085acc94de85d44e359d46b45745783f2b0b94352e30e1b562",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Jim Cramer warns investors to steer clear of rideshare stocks like Uber and Lyft due to intensifying competition from robotaxis and potential pricing pressure from Tesla.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Consumer Discretionary",
+        "Transportation"
+      ],
+      "investorImpact": "Investors holding rideshare equities face headwinds from potential margin compression and market share loss as autonomous vehicle and robotaxi competition escalates.",
+      "reasoning": "Classified as MARKET due to its focus on equity performance and industry competition impacting stock valuations. Sentiment is NEGATIVE based on warnings to avoid the stocks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+      "publishedAtSgt": "2026-12-18T07:38:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
+    },
+    {
+      "articleId": "4dbe64d5fe306be5c186ec4466c9cfae333e4cfa1e49de5eadeb796bcb46825c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Jim Cramer noted that Wall Street's worst fears failed to materialize, leading to a stock market surge as extreme pessimism gave way to relief, particularly following a Senate hearing involving Commerce Secretary Howard Lutnick that benefited the artificial intelligence trade.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The absence of negative catalysts and the relief in sentiment can drive near-term upward momentum in equities, particularly within the technology and artificial intelligence sectors.",
+      "reasoning": "Classified as MARKET due to its focus on stock market performance and investor sentiment. Sentiment is POSITIVE as stocks soared due to fears not materializing. Importance is MEDIUM since it reflects broad market sentiment rather than a major structural economic shift.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+      "publishedAtSgt": "2026-12-18T07:15:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
+    },
     {
       "articleId": "a0eb767650e8a584f72f3b977c9cb454db7a8af582c1bf17a7b65e12c1a78e80",
       "relevant": true,
