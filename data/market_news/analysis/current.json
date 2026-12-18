@@ -1,10 +1,131 @@
 {
-  "generatedAtSgt": "2026-12-18T14:56:33.610540+08:00",
+  "generatedAtSgt": "2026-12-18T22:14:17.366863+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 185,
+  "articleCount": 189,
   "analyses": [
+    {
+      "articleId": "1dc2ed02a757c0559b97dcca124cfb9eb0e8729672599d635c27f27d73fd9ace",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Frontier algorithm company Anthropic is set to join the Nasdaq-100 index following an anticipated $18.7 billion of inflows from ETF investors, according to JPMorgan.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Index inclusion typically drives strong buying demand from ETFs and institutional funds tracking the Nasdaq-100, providing upward momentum for the stock.",
+      "reasoning": "The inclusion of a major AI company into a premier stock index like the Nasdaq-100 is a significant market event that impacts equity flows and tech sector valuations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "publishedAtSgt": "2026-12-18T21:39:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T21:57:30+08:00"
+    },
+    {
+      "articleId": "5bfb59a660fac3c013de6409ccc9e6262673f63b559badc31d8581af2f3529cf",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Brent oil prices hold near $90 per barrel, remaining on track for weekly gains of over 5% following a surge in Iranian attacks on oil tankers across the Middle East, renewing supply disruption concerns in the Persian Gulf.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "Persian Gulf",
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Transportation"
+      ],
+      "investorImpact": "Escalating geopolitical conflict in the Middle East threatening oil supply routes can lead to higher energy costs, driving inflationary pressures and impacting sectors sensitive to fuel prices.",
+      "reasoning": "Classified as GEOPOLITICAL due to military strikes on oil tankers in the Middle East, and HIGH importance given the direct impact on global energy supplies and crude oil prices staying near $90.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "publishedAtSgt": "2026-12-18T20:56:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-18T21:57:30+08:00"
+    },
+    {
+      "articleId": "fbaca095393c0ffe91c729b6d9a09b0a66229df0162d957d64d307ca26955f0c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Airlines are increasing their focus on premium cabins like business class and premium economy to drive profits, moving away from free upgrades. Meanwhile, carriers face challenges from rising fares up nearly 30% year over year and soaring fuel costs linked to geopolitical tensions.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Airlines",
+        "Travel",
+        "Transportation"
+      ],
+      "investorImpact": "Investors should monitor airline sector margins, as shifts toward premium seating strategies help offset rising fuel and operational costs, though broader economic and geopolitical pressures remain a factor.",
+      "reasoning": "The article discusses sector-wide structural shifts in airline revenue generation and pricing dynamics, making it relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "publishedAtSgt": "2026-12-18T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T21:57:29+08:00"
+    },
+    {
+      "articleId": "1b5cdd59e723967b21fffd1fb589e2de668a955fb6c3184cb79052b7ba38421b",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Renewed optimism on AI-exposed stocks has driven the Philly semiconductor index up 15.16% over two sessions, marking its best two-day run since 2002. Upcoming Micron earnings will test this tech-fueled market rally amidst strong customer demand for AI infrastructure.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors monitoring the technology sector and broader stock market rally should watch Micron's earnings as a key indicator of continued AI infrastructure spending and sustainability of semiconductor demand.",
+      "reasoning": "Classified as MARKET and TECHNOLOGY because it discusses a major tech-fueled stock market rally and semiconductor index movement tied to AI earnings. It is highly important for tracking equity sentiment and sector momentum.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Micron earnings test tech-fueled stock market rally",
+      "publishedAtSgt": "2026-12-18T19:14:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T21:57:30+08:00"
+    },
     {
       "articleId": "325940ea9603ca6984b57a50f70181802fe37a14ec7bf64f19217dd8703c53ea",
       "relevant": true,
