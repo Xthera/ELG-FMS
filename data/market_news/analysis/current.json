@@ -1,10 +1,40 @@
 {
-  "generatedAtSgt": "2026-12-19T23:45:10.557122+08:00",
+  "generatedAtSgt": "2026-12-20T04:07:25.329473+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 188,
+  "articleCount": 183,
   "analyses": [
+    {
+      "articleId": "a96fd054c22d04c16c48db86b5ac4ebec1ded062362ba542bf4a080b59f7468c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Stocks staged a dramatic comeback as investors bought beaten-down technology shares after a volatile week driven by inflation data and monetary policy fears.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials",
+        "Consumer Discretionary"
+      ],
+      "investorImpact": "Investors experienced heightened volatility with fears of aggressive monetary tightening offset by bargain-hunting in technology shares.",
+      "reasoning": "The article captures a notable weekly market rotation and volatility driven by inflation data and tech stock movements, making it relevant for market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "publishedAtSgt": "2026-12-20T02:19:58+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-20T03:51:47+08:00"
+    },
     {
       "articleId": "7657b6387202109698b7a0c3e950eeb110583ee5940474c35a2d4e816280ac40",
       "relevant": true,
@@ -5487,180 +5517,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-07T02:45:22+08:00"
-    },
-    {
-      "articleId": "8bdd936d0af341e6ba6fed539def220f355afb30ba860b06d11c28006d7833ce",
-      "relevant": false,
-      "category": "REJECT",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "An article offering parenting advice on how to avoid placing excessive academic pressure on children and the importance of rest for learning.",
-      "assetClasses": [],
-      "geographies": [],
-      "sectors": [],
-      "investorImpact": "This article has no direct impact on financial markets, asset classes, or corporate earnings, as it focuses entirely on lifestyle and parenting.",
-      "reasoning": "Despite passing initial collection filters, the content is purely lifestyle and parenting advice rather than financial, economic, or market news, making it irrelevant for investment fund monitoring.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
-      "publishedAtSgt": "2026-12-06T22:59:59+08:00",
-      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-07T02:45:25+08:00"
-    },
-    {
-      "articleId": "276e6bf6d750d8da8a09234a317bf521ef77b51c79f52d4d47cf67dc19fc6a2d",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "U.S. stock exchanges have launched 23/5 trading, shifting closer to continuous equity markets driven by global demand, crypto normalization, and the need to react to breaking news and earnings around the clock.",
-      "assetClasses": [
-        "Equities",
-        "Futures"
-      ],
-      "geographies": [
-        "United States",
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Trading Venues",
-        "Exchanges"
-      ],
-      "investorImpact": "Investors gain greater flexibility to react immediately to breaking news, earnings, and geopolitical developments outside of traditional trading hours, potentially increasing liquidity and trading volume.",
-      "reasoning": "The expansion of trading hours to 23/5 by major U.S. stock exchanges represents a structural shift in market operations, impacting market liquidity, risk management, and trading strategies for institutional and retail investors.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-      "publishedAtSgt": "2026-12-06T22:19:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-07T02:45:24+08:00"
-    },
-    {
-      "articleId": "da8eecd665c90b9ceadf4e15ebd0ed2d17f24dd0b1f7830b61ec256ccc737e0a",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "A permanent successor to the temporary Opportunity Zone tax break begins on Jan. 1, offering investors a 39% tax credit over seven years for investing in businesses located in low-income communities.",
-      "assetClasses": [
-        "Real Estate",
-        "Private Equity"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Real Estate",
-        "Financials"
-      ],
-      "investorImpact": "Wealthy investors and fund managers can leverage the new permanent tax credit structure to plan long-term capital deployment into low-income communities starting in 2027.",
-      "reasoning": "The article discusses changes to tax rules affecting investment incentives in distressed communities, which is relevant for market participants and fund strategies involving tax-advantaged vehicles.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
-      "publishedAtSgt": "2026-12-06T21:50:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-07T02:45:24+08:00"
-    },
-    {
-      "articleId": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia's delayed 10-Q filing has increased investor anxiety, compounding concerns following CEO Jensen Huang's reinstatement after a brief resignation and contentious congressional hearings. These developments weigh heavily on Nvidia and the broader global artificial intelligence trade.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The combination of reporting delays, executive governance concerns, and bipartisan political scrutiny heightens volatility and downside risk for Nvidia shares and could weigh on the broader artificial intelligence sector.",
-      "reasoning": "Classified as MARKET due to the direct impact of corporate governance issues and regulatory scrutiny on investor sentiment for a major market pillar. Sentiment is negative given the anxiety caused by filing delays and political tensions, and it is highly relevant for fund monitoring as Nvidia is a bellwether for the AI trade.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-      "publishedAtSgt": "2026-12-06T05:18:36+08:00",
-      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-06T06:43:29+08:00"
-    },
-    {
-      "articleId": "c1ff3c2c3f632b1dc99c205d8017fd2e291e70b100f4c26930d5c5a454b7d4cd",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Cybersecurity stocks surged due to urgent AI encryption needs, while Nvidia dropped and Salesforce fell short, coinciding with a weaker-than-expected November jobs report showing a loss of 6,000 nonfarm payrolls.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Cybersecurity",
-        "Software"
-      ],
-      "investorImpact": "Investors face conflicting signals with strong momentum in cybersecurity offset by weakness in major tech names like Nvidia and Salesforce, alongside a concerning contraction in the labor market.",
-      "reasoning": "The article captures significant cross-currents in the market, including tech sector divergence, cybersecurity trends, and critical economic data regarding nonfarm payrolls, making it highly relevant for portfolio and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "publishedAtSgt": "2026-12-06T03:16:29+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-06T06:43:29+08:00"
-    },
-    {
-      "articleId": "1b684c194c4beb325a886cc7bdc17e1d51803351d2e77636d9eb3a24d059fcc6",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "President Trump has signed a new law, BAAJA, aimed at speeding up energy projects by cutting through the permitting red tape that has historically delayed or canceled energy infrastructure developments.",
-      "assetClasses": [
-        "Equities",
-        "Infrastructure",
-        "Commodities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Energy",
-        "Utilities"
-      ],
-      "investorImpact": "The legislation is expected to unleash significant investment across the energy value chain, benefiting businesses and energy infrastructure projects by reducing compliance timelines and expenses.",
-      "reasoning": "Classified as Geopolitical because it covers a newly signed federal law impacting the energy sector, offering broad pro-energy regulatory changes that affect market investments and infrastructure development.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "publishedAtSgt": "2026-12-06T00:58:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-06T06:43:29+08:00"
     }
   ]
 }
