@@ -1,10 +1,69 @@
 {
-  "generatedAtSgt": "2026-12-20T21:41:52.215977+08:00",
+  "generatedAtSgt": "2026-12-21T04:24:02.472375+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 184,
+  "articleCount": 179,
   "analyses": [
+    {
+      "articleId": "216a6ab703b441844bc8f820460c09026f0dd3888582dc9ef14c0ac4b5e6d823",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The U.S. Senate unanimously passed chip export control bills aimed at restricting China's access to advanced American AI compute, driven by concerns surrounding an Nvidia scandal that has heightened fears over the weakening of U.S. AI technological advantages.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Increased export controls and regulatory scrutiny on advanced AI chips create downside risks and regulatory headwinds for semiconductor firms and technology companies dependent on international markets, particularly sales to China.",
+      "reasoning": "The article is classified under TECHNOLOGY and GEOPOLITICAL intersections, evaluated as HIGH importance because it details legislative actions restricting advanced semiconductor exports directly impacting major tech firms like Nvidia amid an ongoing political scandal.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "publishedAtSgt": "2026-12-21T04:06:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-21T04:08:04+08:00"
+    },
+    {
+      "articleId": "8b2ed501f72ae050b65df047c363d969a1f3b1798bf53fe30adb4d181523fcf2",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Anthropic announced it will block its Claude AI model from being used to pretrain new artificial intelligence models, citing risks such as misuse by individuals or nation states, economic disruption, and losing control of AI systems. The article also notes Anthropic's recent IPO and Nvidia's acquisition of Hugging Face.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors in AI technologies and semiconductor manufacturers should monitor how safety guardrails and restrictions on AI pretraining affect the broader tech sector, market competition, and AI development workflows.",
+      "reasoning": "Classified under TECHNOLOGY because it directly addresses artificial intelligence model governance and safety policies by a major AI firm. It is important for monitoring regulatory and operational trends in the tech sector, making fundMonitoringRelevant true.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "publishedAtSgt": "2026-12-21T03:30:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-21T04:08:04+08:00"
+    },
     {
       "articleId": "b8612542db0ed7404f9d3d4414af775c81c3cb2708e45b118f38b0dd075c8854",
       "relevant": true,
@@ -5336,216 +5395,6 @@
       "collectorRelevanceScore": 95,
       "collectorRelevanceReason": "business_market_event",
       "collectedAtSgt": "2026-12-08T07:51:59+08:00"
-    },
-    {
-      "articleId": "dd73caba46be68611047cfeb5b559785ca93aa2df610ae42e24bc5ebbefbdc4e",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Stock trading is expanding toward 24/7 hours, driven by retail demand to react instantly to breaking news and events occurring outside of traditional trading hours.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Fintech"
-      ],
-      "investorImpact": "The shift toward extended or 24/7 trading hours provides retail investors with the ability to react immediately to off-hours news and market catalysts, though it introduces specific market risks.",
-      "reasoning": "The article addresses structural changes in market access and trading hours, which directly impacts market mechanics and retail investor execution strategies.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-      "publishedAtSgt": "2026-12-07T22:51:53+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-08T07:52:03+08:00"
-    },
-    {
-      "articleId": "21d3bfca186e032016f054d7bcffc79921262e4fdf57098d378692091f231a4c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Stock futures are mixed with Nasdaq futures lagging as the pullback in AI-related stocks continues. Notable trading activity was observed in Nvidia, Anthropic, and Strategy, while bitcoin bounced after nearing a three-year low.",
-      "assetClasses": [
-        "Equities",
-        "Cryptocurrency"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors holding positions in tech, AI-related equities, or cryptocurrencies should note the ongoing volatility and potential downside pressure following recent pullbacks and low trading levels.",
-      "reasoning": "The article discusses recent market volatility affecting tech and AI-related stocks like Nvidia, alongside cryptocurrency movements. It is classified under MARKET due to its focus on stock futures, trading volumes, and asset price reactions, impacting risk sentiment.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
-      "publishedAtSgt": "2026-12-07T19:38:17+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-08T07:52:03+08:00"
-    },
-    {
-      "articleId": "6ab859e3559bf27b20c99519a7b277ac7c4ee90b1e556164bcc25418f5dbc1b8",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "A surprise nonfarm payrolls miss, with the economy shedding 6,000 jobs in November against expectations of an 86,000 rise, challenges the assumption that the Federal Reserve will continue rate hikes, potentially upending heavy asset manager bets on the U.S. dollar.",
-      "assetClasses": [
-        "Currencies",
-        "Fixed Income",
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors heavily positioned in the U.S. dollar face potential reversal risks if the weaker jobs report alters Federal Reserve monetary policy expectations, impacting forex, fixed income, and equity valuations.",
-      "reasoning": "The article highlights significant macroeconomic data that directly threatens prevailing market positioning on the U.S. dollar and Federal Reserve policy, making it highly relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-      "publishedAtSgt": "2026-12-07T19:01:00+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-08T07:52:03+08:00"
-    },
-    {
-      "articleId": "8e90d5a098c97a108201d6855828e1cf2dc79bb7cd7aa47646e8ba01db349a78",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Stock exchanges are extending their trading hours to 23/5, increasing accessibility across time zones, pressuring rival exchanges in Asia, and encouraging more frequent retail trading by emulating cryptocurrency markets.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Asia"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Extended trading hours provide greater flexibility and access across time zones for global investors, while potentially increasing trading frequency and competition among global exchanges.",
-      "reasoning": "The article discusses structural changes in major stock exchanges moving towards 23/5 trading, impacting market structure, global exchange competition, and investor behavior.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-      "publishedAtSgt": "2026-12-07T12:36:05+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-07T17:53:18+08:00"
-    },
-    {
-      "articleId": "c71d30353583308aa47ca15450fdffa09bdfb1b7bd047a55bbf625ee991e244c",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The U.S. disabled a tanker attempting to run an Iranian blockade amid stalled talks over the Strait of Hormuz. CENTCOM reports that the naval blockade has prevented Iran from exporting over $35 billion in crude oil this year, escalating tensions in the crucial energy chokepoint.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "United States",
-        "Iran",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas",
-        "Transportation"
-      ],
-      "investorImpact": "Escalating geopolitical tensions and naval actions in the Strait of Hormuz heighten supply risks for global energy markets, potentially triggering volatility in crude oil prices and related energy sectors.",
-      "reasoning": "Classified as GEOPOLITICAL due to military enforcement of naval blockades and stalled diplomatic talks in a critical energy chokepoint. Important for monitoring supply disruptions in global crude oil markets.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-      "publishedAtSgt": "2026-12-07T10:47:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-07T17:53:18+08:00"
-    },
-    {
-      "articleId": "ec970f2950eeb265a2f54496422009672c605a4dac689718d13869d563b72556",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Elon Musk announced that the first SpaceX shares could be distributed to Trump Accounts within about a week, ahead of the expiration of the company's 180-day IPO lock-up period.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Aerospace & Defense"
-      ],
-      "investorImpact": "The distribution of SpaceX shares and the upcoming expiration of the IPO lock-up period may introduce significant trading volume and liquidity shifts for the stock.",
-      "reasoning": "Classified as MARKET because it discusses stock distribution timelines and IPO lock-up expiration for a major company, holding relevance for equity markets and retail account distributions.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-      "publishedAtSgt": "2026-12-07T10:20:00+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-07T17:53:18+08:00"
-    },
-    {
-      "articleId": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "The article outlines key market events for the upcoming week, including investor days for drugmakers, upcoming earnings, a Federal Reserve decision, inflation data, and conference presentations.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Financials"
-      ],
-      "investorImpact": "Investors should monitor upcoming macro releases such as inflation data and the Fed decision, alongside corporate updates and drugmaker investor days, as these will guide near-term market sentiment and valuations.",
-      "reasoning": "Classified as MARKET because it highlights scheduled stock market events, economic data, and central bank decisions for the week ahead, which are pertinent for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "5 big things we're watching in the stock market in the week ahead",
-      "publishedAtSgt": "2026-12-07T00:09:14+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-07T02:45:22+08:00"
     }
   ]
 }
