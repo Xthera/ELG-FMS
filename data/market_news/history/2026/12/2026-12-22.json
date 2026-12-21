@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "8286e08560cdee33e51d841a28cf71933d90d66764812edef3f1852dffa2e978",
+      "source": "CNBC",
+      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "publishedAtSgt": "2026-12-22T03:17:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields were higher again on Monday, with the 10-year Treasury note yield moving back above 5%, as investors looked ahead to a key inflation reading on Wednesday amid a holiday-shortened trading week that ends at 2 p.m. Gains in technology stocks have spurred rebound in equities, which extended into a fourth day on Monday.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:54+08:00"
+    },
+    {
+      "id": "6bfe0f5223706f910ad19848365845696a2efa184d36baf47c938b4b868d5912",
+      "source": "CNBC",
+      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "publishedAtSgt": "2026-12-22T03:15:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "The House on Monday is expected to vote on a package of export control proposals aimed at limiting China's access to advanced artificial intelligence chips, as part of a bipartisan effort that gained momentum in the wake of a scandal involving Nvidia CEO Jensen Huang. \"We look forward to voting on the package on Monday and sending it to President Trump to sign into law, ensuring America wins the Super Intelligence Arms Race against the Chinese Communist Party,\" House Foreign Affairs Committee...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:53+08:00"
+    },
+    {
+      "id": "0ac2221e513a93bf4e5dd81ab916917056ea58a32a742d84a19bccc06b796baa",
+      "source": "CNBC",
+      "title": "How wealthy investors use stock market volatility to save on taxes",
+      "publishedAtSgt": "2026-12-22T03:09:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills, advisors told CNBC. \"If you're worried about the AI trade, there's nothing wrong with investing in companies that have a very long track record of earnings.\" Selling a position during a dip can be a hard sell for clients, but it is actually the best time to diversify, Paulus said.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:56+08:00"
+    },
+    {
+      "id": "e4a033f1678746538c6f6b30884853f5918260059f50f347a4d8c5280e95de94",
+      "source": "CNBC",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "publishedAtSgt": "2026-12-22T02:50:52+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Tricky indicator As an economic indicator, Christmas trees can be a bit tricky. imports of artificial Christmas trees have increased over the months, totaling to 13.1 million from January through October 2026, up 0.5% from the same period in 2025, per data from the United States International Trade Commission.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:54+08:00"
+    },
+    {
+      "id": "195abaca2f70150e4f8b277e18d02455b4dc8a7656e1a6038fed1ada76dca0f9",
+      "source": "CNBC",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "publishedAtSgt": "2026-12-22T02:37:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "This is the first widespread donation of stock into the new investment accounts for kids. Shares of donated stock must be held until the earlier of five years or Dec. Stock donations can be particularly appealing to wealthy founders and shareholders because the strategy allows them to avoid the capital gains taxes that would otherwise be triggered by selling appreciated shares and donating the proceeds, experts say.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:54+08:00"
+    },
+    {
+      "id": "13531599b990ef0ac3476d2c96eb93343e6e6f37da563776c980316262a218de",
+      "source": "CNBC",
+      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "publishedAtSgt": "2026-12-22T02:27:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "This week, it's not one big thing, but three things you need to know: oil and gas capital spending plans for next year, how a change in Congress may change the fortunes of some solar investors, and a surprising stat on coal. The big takeaway for investors should be that 2027 is likely to be a year when budgets — and maybe oil prices — remain stagnant. That said, investors haven't loved coal stocks.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:54+08:00"
+    },
+    {
+      "id": "af1a18f69dc4b2c93e1faec0a9d6dcf932cf44ce3829148b041bf01a9a7f0a92",
+      "source": "CNBC",
+      "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
+      "publishedAtSgt": "2026-12-22T00:41:33+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The AI chip export bill moves to the House after passing the Senate overnight. See here for a full list of the stocks.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:55+08:00"
+    },
+    {
+      "id": "164aafd8adcdc99b77b680d90db77c6764094eccb93b014b748c606ef107114a",
+      "source": "CNBC",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "publishedAtSgt": "2026-12-22T00:36:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million. \"Bringing our two businesses together will generate new growth opportunities, expand our customer and dealer franchises, deepen our dealer relationships, and create meaningful long-term value for shareholders,\" Capital One CEO Richard Fairbank said in a press release. Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "feeds": [
+        "latest",
+        "business",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-22T03:50:55+08:00"
+    }
+  ],
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-22T03:50:56+08:00"
+}
