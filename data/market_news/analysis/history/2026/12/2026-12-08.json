@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 18,
+  "analyses": [
+    {
+      "articleId": "df1823ce46775f842ad0bb205f033e2c034dcf63834cd82c44748c9e7c36169a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Swiss commodities trader Trafigura is distributing $8 billion to 1,400 traders and executives after reporting a record annual profit of $8.3 billion, driven by energy flow disruptions from the U.S.-Iran war.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "Switzerland",
+        "USA",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Commodities Trading"
+      ],
+      "investorImpact": "Highlights massive profit windfalls within the private commodities trading sector resulting from geopolitical disruptions in energy markets, showcasing strong cash generation for firms positioned in volatile energy flows.",
+      "reasoning": "Classified as MARKET due to record corporate earnings and massive payouts driven by market volatility and geopolitical conflict. It is relevant for monitoring commodity trading houses and energy sector performance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "publishedAtSgt": "2026-12-08T23:27:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-09T08:08:33+08:00"
+    },
+    {
+      "articleId": "5c5e6e81a39db463d7193a63c1abd611de2988b9031e4f83204fa6bfa7473484",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "A Federal Reserve survey indicates that following a December rate hike, persistent inflation worries point toward another potential rate increase by the spring. While some respondents feel the economy needs to be slowed, others raise concerns about hiking due to declining oil prices, stock market anxieties, and AI investment outlooks affected by a Nvidia scandal.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology",
+        "Energy"
+      ],
+      "investorImpact": "Investors must price in the probability of multiple rate hikes amid competing economic signals, impacting equity valuations and fixed income yields.",
+      "reasoning": "The article is classified as ECONOMIC because it discusses Federal Reserve survey results on inflation and rate hikes, carrying high importance due to its broad implications for monetary policy and macroeconomic conditions.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "publishedAtSgt": "2026-12-08T22:32:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-09T08:08:33+08:00"
+    },
+    {
+      "articleId": "1937e55c9326c1c7d20b072a7a62cce88c21e852d5148d476cc445081b4c242a",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Sellers of Nvidia artificial intelligence chips are prioritizing U.S. data center deals due to China export curbs and compliance burdens, shifting distribution patterns for chip resellers and neoclouds.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Highlights how geopolitical restrictions and compliance burdens are reshaping supply and demand dynamics for AI chip sellers, potentially benefiting U.S.-based data center buyers while restricting access for other regions.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on Nvidia chip distribution and data center deals. The geopolitical restrictions on China are altering market behaviors among chip sellers and resellers, making it relevant for technology sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "publishedAtSgt": "2026-12-08T19:59:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-09T08:08:33+08:00"
+    },
+    {
+      "articleId": "48f443238ef90a73ab00a00195cd9973f315b1b5f0b5e0b357fb90e1c0b918c7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Nvidia experiences a bounce while stock futures point upward, lifting the Nasdaq despite broader tech sector pressures. Concurrently, IBM shares rally following a positive valuation by Bank of America citing cybersecurity capitalize opportunities.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors see short-term relief in beaten-up tech stocks and Nvidia, though ongoing market divergence and selective outperformance like IBM highlight continued volatility and stock-picking importance in the technology sector.",
+      "reasoning": "The article discusses stock market movements concerning major technology equities such as Nvidia and IBM, directly impacting tech sector sentiment and equity portfolios, making it relevant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+      "publishedAtSgt": "2026-12-08T19:52:24+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T08:08:33+08:00"
+    },
+    {
+      "articleId": "6d52b56640cfd8f9a534c6e1deffcae8e5992e7cf9cd5ce36ba8ee57a556bd0c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields remained relatively unchanged on Tuesday, with longer-maturity notes seeing slight downward movement as investors waited for the Federal Reserve's final interest rate decision of the year.",
+      "assetClasses": [
+        "Fixed Income",
+        "Treasurys"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors are in a holding pattern ahead of the Federal Reserve's rate decision, resulting in stable Treasury yields with limited near-term volatility.",
+      "reasoning": "The article reports on treasury yields holding steady ahead of a major central bank meeting, which is directly relevant to market conditions and fixed income assets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields are little changed ahead of Fed’s December meeting",
+      "publishedAtSgt": "2026-12-08T19:20:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T19:54:01+08:00"
+    },
+    {
+      "articleId": "70402af490a2ea072d9d5c5c9195f8cd2d88742e3cb0535802832af4a5b389cc",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "An outbound liquefied natural gas tanker caught fire after being struck in the Strait of Hormuz by an unknown projectile, escalating tensions in a critical energy chokepoint. Meanwhile, Vice President JD Vance stated the U.S. is not eyeing major combat operations against Iran and remains confident in ensuring the free flow of energy from the Gulf.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "United States",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Transportation"
+      ],
+      "investorImpact": "Attacks on energy tankers in the Strait of Hormuz pose immediate upside risks to global energy prices, particularly LNG and crude oil, while increasing geopolitical risk premiums for shipping and energy equities.",
+      "reasoning": "The article details a kinetic military event disrupting global energy transit in the Strait of Hormuz, directly impacting commodities and geopolitical risk assessment, making it highly relevant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+      "publishedAtSgt": "2026-12-08T15:53:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-08T19:54:01+08:00"
+    },
+    {
+      "articleId": "d554c2cd5451704952300eb0ae14887bf619c65a6cf3c820c26477317140b7de",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Indian budget carrier SpiceJet experienced auditor resignation and flight groundings due to pressures from the Iran war and soaring fuel costs, while other carriers like Norse Atlantic have previously filed for bankruptcy from similar stress.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "India",
+        "Iran"
+      ],
+      "sectors": [
+        "Airlines",
+        "Transportation"
+      ],
+      "investorImpact": "Investors should note the severe operational and financial stress facing the aviation sector due to geopolitical conflict and elevated fuel costs, which could impact airline equities and lessor portfolios.",
+      "reasoning": "The article is classified under MARKET as it highlights corporate distress and operational disruptions in the airline industry caused by geopolitical conflict and fuel price pressures.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "publishedAtSgt": "2026-12-08T12:48:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-08T19:54:01+08:00"
+    },
+    {
+      "articleId": "4e7af85ff1c03a51c2df5831c9d00be4645cb2877f83ad1f9236acf9aaa1b18b",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "China's November import growth reached a five-year high, outpacing exports for the second consecutive month as policymakers seek to rebalance the trade surplus-reliant economy. Meanwhile, export growth missed forecasts and may face further deceleration next year.",
+      "assetClasses": [
+        "Equities",
+        "Commodities",
+        "Foreign Exchange"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "International Trade",
+        "Manufacturing",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Stronger domestic import demand in China could support global commodity prices and trading partners, while slowing export growth may impact Chinese manufacturing sectors and tech-related supply chains.",
+      "reasoning": "The article details key macroeconomic data from the world's second-largest economy regarding trade balances, imports, and exports, which are vital for tracking global economic health and sector-specific demand.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+      "publishedAtSgt": "2026-12-08T12:22:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 102,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-08T19:54:01+08:00"
+    },
+    {
+      "articleId": "f253cf5bb8896491668901c6e0c5d1ca1b967ee2a53797e7971a3c0a4212d536",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "LOW",
+      "summary": "A U.S. State Department payment system handling overseas payments for diplomats was shut down following a cyber breach two weeks ago, marking another incident in recent cyberattacks on federal networks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity",
+        "Government"
+      ],
+      "investorImpact": "The breach highlights ongoing vulnerabilities in federal cybersecurity infrastructure, potentially underscoring heightened spending needs for cybersecurity solutions, though direct material impact on broader markets remains limited.",
+      "reasoning": "Classified under technology due to the cyberattack on a government system. Sentiment is negative reflecting a security breach, but importance is low for broad financial markets as it does not present systemic economic risk.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "publishedAtSgt": "2026-12-08T10:33:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T19:54:01+08:00"
+    },
+    {
+      "articleId": "559fe3e44f24f28c82f817d362766b3f39557aeaf5759358802b4b50f75445be",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia's lawyer testified that the earliest concern within Nvidia regarding possible chip diversion to China likely involved Supermicro, contributing to a drop in Supermicro's share price.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors should monitor regulatory scrutiny and compliance risks regarding chip diversion to China, as such issues directly impact the stock prices and business relationships of key hardware suppliers like Supermicro and major semiconductor designers like Nvidia.",
+      "reasoning": "The article highlights regulatory compliance risks and potential chip diversion issues involving major tech hardware firms, which directly affects sector sentiment and company valuations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "publishedAtSgt": "2026-12-08T10:17:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-08T19:54:01+08:00"
+    },
+    {
+      "articleId": "74cf31a94eb3553310a6f2cbc938340057129ea2f794edaf86ba909f72167347",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Tesla and SpaceX have announced an end to their merger talks, placing pressure on Tesla to find new growth drivers as its core automotive business faces slowing growth and flatlined stock performance over the past five years.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Automotive",
+        "Technology"
+      ],
+      "investorImpact": "The breakdown of merger talks removes a potential near-term catalyst for Tesla, forcing investors to re-evaluate the company's standalone growth prospects amidst a prolonged period of flat stock performance.",
+      "reasoning": "Classified as MARKET due to its direct impact on Tesla's equity valuation and investor sentiment following the termination of merger discussions with SpaceX. Importance is HIGH given Tesla's market capitalization and high investor interest in its strategic direction.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "publishedAtSgt": "2026-12-08T07:36:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:51:59+08:00"
+    },
+    {
+      "articleId": "970699f0e863a591d177bacb3d61d34429153e7104dc40d0be29e5c8f8a1382c",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Vance called for strengthening export controls through legislation like the NDAA following scrutiny over the diversion of Nvidia's advanced AI chips to China.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Potential tighter export controls and legislative measures can create regulatory headwinds for semiconductor companies and technology firms operating internationally or exporting advanced AI chips.",
+      "reasoning": "The article discusses potential legislative actions and export controls involving advanced technology and international trade, which directly impacts geopolitical and technology sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "publishedAtSgt": "2026-12-08T07:29:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-08T07:51:59+08:00"
+    },
+    {
+      "articleId": "b4e97b2172c71e6744ae6146a1df98bd2f66640720b3b38050e757b1db549681",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "SpaceX and Tesla have terminated merger discussions following a disagreement over valuation and terms, causing Tesla shares to drop 10.36% in regular trading.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Automotive",
+        "Aerospace",
+        "Technology"
+      ],
+      "investorImpact": "The breakdown of merger talks and subsequent significant drop in Tesla shares creates immediate volatility and repricing risk for holders of Tesla stock and related tech equities.",
+      "reasoning": "Classified as MARKET due to direct stock price impact and corporate transaction developments involving major publicly traded equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "publishedAtSgt": "2026-12-08T05:44:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:51:58+08:00"
+    },
+    {
+      "articleId": "d6cb0b5ac3394e3cdcd3347ee0456355fdb5e67765e4df1243939400370e3add",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "With inflation remaining above the Federal Reserve's 2% target, markets anticipate additional interest rate hikes and ongoing economic challenges characterized by growth without job creation, as well as questions regarding the Fed's influence amid technology-driven investment.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Real Estate"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Real Estate",
+        "Technology"
+      ],
+      "investorImpact": "Investors should prepare for continued monetary tightening, elevated borrowing costs impacting the housing sector, and potential market volatility as the Federal Reserve navigates sticky inflation and changing economic drivers.",
+      "reasoning": "The article is classified under ECONOMIC because it discusses macroeconomic policy, inflation targets, and Federal Reserve interest rate expectations, which have a broad, high-importance impact across multiple asset classes and sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "publishedAtSgt": "2026-12-08T04:42:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:51:57+08:00"
+    },
+    {
+      "articleId": "836f55df5ce4cbf234b73339f865faea90121d52f76b9864119cda4bf3bb6303",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Eli Lilly presented its strategy for future growth, highlighting continued potential in obesity treatments alongside expanding pipelines in other disease categories to drive returns for investors, amid broader market rotation and cyclical concerns hitting artificial intelligence stocks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "United States"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "investorImpact": "Investors gain insight into Eli Lilly's diversification strategy beyond its core obesity treatments, providing confidence in long-term earnings potential and growth visibility within the healthcare sector.",
+      "reasoning": "Classified as MARKET due to its focus on corporate strategy, growth catalysts, and investor returns for a major pharmaceutical company set against broader market trends.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "publishedAtSgt": "2026-12-08T03:47:37+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:51:58+08:00"
+    },
+    {
+      "articleId": "7346c0b6dd84d550cdafe87c2b64751cd15fa8ea1d3d2e36d4bfe479e25b132e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Elon Musk's SpaceX and Tesla ended talks regarding a potential merger after failing to reach an agreement, causing prediction market odds on platforms like Kalshi for a deal to plummet.",
+      "assetClasses": [
+        "Equities",
+        "Alternative Investments"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Automotive",
+        "Technology",
+        "Aerospace"
+      ],
+      "investorImpact": "The breakdown of merger talks eliminates a potential corporate restructuring event that would have significantly impacted Tesla and SpaceX shares and related speculative positions on prediction markets.",
+      "reasoning": "The article is classified as MARKET due to the direct impact on corporate deal talks and prediction market outcomes for major companies like Tesla and SpaceX, making it relevant for market sentiment monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+      "publishedAtSgt": "2026-12-08T03:34:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:51:58+08:00"
+    },
+    {
+      "articleId": "8c3b719aa2869b5eb4e620855e96412d6faea6e9e9e863bfa88b480e7ad085e5",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Federal Reserve is widely expected to raise interest rates to combat accelerating core inflation, impacting borrowing costs.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Higher benchmark interest rates increase borrowing costs for consumers and businesses, which can weigh on equity valuations and consumer discretionary spending while altering fixed income yields.",
+      "reasoning": "The article discusses imminent monetary policy shifts by the Federal Reserve in response to inflation data, which is a key macroeconomic driver for financial markets and fund portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "publishedAtSgt": "2026-12-08T02:39:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:51:58+08:00"
+    },
+    {
+      "articleId": "66c41431b7e07ca361f580f7d1d5339524232f9b2c34f33b8d296dbd28cdb97a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Jeff Bezos' Blue Origin has closed its first external funding round of over $10 billion, bringing its valuation to roughly $140 billion to accelerate New Glenn launches, satellite internet deployment, and orbital data centers.",
+      "assetClasses": [
+        "Private Equity",
+        "Venture Capital"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Aerospace",
+        "Defense",
+        "Technology",
+        "Telecommunications"
+      ],
+      "investorImpact": "The massive $140 billion valuation and $10+ billion funding round highlights strong investor appetite and capital deployment in the private space economy, specifically for infrastructure like satellite internet and orbital data centers.",
+      "reasoning": "Classified as MARKET due to a major private market funding round and valuation event for a high-profile aerospace company, carrying strong significance for private equity and space sector investments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "publishedAtSgt": "2026-12-08T01:25:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 95,
+      "collectorRelevanceReason": "business_market_event",
+      "collectedAtSgt": "2026-12-08T07:51:59+08:00"
+    }
+  ]
+}
