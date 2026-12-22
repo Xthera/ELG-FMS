@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-22T03:51:00+08:00",
+  "generatedAtSgt": "2026-12-22T11:21:43+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,71 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "b9568adc33008f5699ffd784197a720b4c2469e34bb8c6c46e17383080ba56a1",
+      "source": "CNBC",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "publishedAtSgt": "2026-12-22T10:48:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Investors are increasingly pricing an extended period of subdued nominal growth, low inflation and accommodative monetary conditions,\" said Rushabh Amin, senior portfolio manager at Allspring Global Investments. China's bond market underscores a growing imbalance in its economy: while its export machine and advanced manufacturing industries have demonstrated resilience, that strength has yet to generate sufficient employment and income growth to revive domestic consumption.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T11:21:42+08:00"
+    },
+    {
+      "id": "6bc02dd4bbbafcba994f863ecc9ffaa50ca45f4f9984741bdf317c3760f0d980",
+      "source": "CNBC",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "publishedAtSgt": "2026-12-22T09:14:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Relatively muted insured losses from natural disasters, higher investment income and reserve releases have helped sustain profitability among non-life insurers in 2026, according to Anna Ziswiler, Swiss Re's head of property and casualty reinsurance for Southeast Asia, India, Hong Kong, Taiwan and South Korea. Economic growth, infrastructure investment and wider use of insurance are expected to support demand across Asia, even as competition keeps rates under pressure, Ziswiler said.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T11:21:42+08:00"
+    },
+    {
+      "id": "bca1752e5c9cab957c2b211a9510db116c4779907d7797c45b35bcfc16c24ab9",
+      "source": "CNBC",
+      "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+      "publishedAtSgt": "2026-12-22T08:12:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "CNBC's Jim Cramer said Monday that two compelling cybersecurity plays on Wall Street may not be traditional cybersecurity stocks at all: Cisco Systems and Arista Networks. Shares of Cisco and Arista have surged roughly 71% and 76% this year, respectively. While the data center buildout has helped fuel rallies in both stocks, Cramer said that growing threats to computer systems in the age of AI are creating another significant growth opportunity.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-22T11:21:43+08:00"
+    },
+    {
+      "id": "f898f26e103ac3f9dd79f5c8620b57bc3341582b0b898d2739969bd49f262c61",
+      "source": "CNBC",
+      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "publishedAtSgt": "2026-12-22T03:52:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "With shares trading near $105, the medical device and diagnostics maker trades at less than 18 times forward earnings. Consensus expectations point to topline expansion exceeding 7% in 2027, supported by a forecast 4.5% FCF/EV yield and a dividend yield approaching 2.5%. For moderately bullish investors, a buy write — buying the underlying shares while simultaneously selling out-of-the-money calls — offers a structured way to express the thesis.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T11:21:43+08:00"
+    },
     {
       "id": "8286e08560cdee33e51d841a28cf71933d90d66764812edef3f1852dffa2e978",
       "source": "CNBC",
@@ -1522,71 +1587,6 @@
         "latest",
         "business",
         "finance"
-      ],
-      "collectedAtSgt": "2026-12-15T11:43:27+08:00"
-    },
-    {
-      "id": "b9a1eb9e17e00d6d66812307498c67f0ce8e0222bf9b4b44360574b9a7614b3b",
-      "source": "CNBC",
-      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-      "publishedAtSgt": "2026-12-14T22:32:45+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 82,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "legislation called the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, which is intended to slow China's development of AI chips. Those machines are crucial to TSMC's manufacturing of Nvidia's AI chips. \"The MATCH Act would stop the flow of advanced semiconductor manufacturing equipment that China desperately needs to build up their own chip industry,\" Democratic Leader Chuck Schumer, co-sponsor of the legislation, said in April.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:43:26+08:00"
-    },
-    {
-      "id": "88af9587b1d3baab60bf9e687a49c73557f6323a0b909a057a44ca6529187850",
-      "source": "CNBC",
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "publishedAtSgt": "2026-12-14T22:31:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Louis Fed President Alberto Musalem said Monday he expects additional interest rate hikes will be necessary to get inflation back down to the central bank's goal. It was the second such move since September for a central bank that has missed its 2% inflation target for more than 5½ years running.",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-15T11:43:27+08:00"
-    },
-    {
-      "id": "64e1fa9d1828f016291472a70efef568de29b8fb2d24b50134204a5d74ce90a8",
-      "source": "CNBC",
-      "title": "Oracle and Anthropic divide the tech trade",
-      "publishedAtSgt": "2026-12-14T19:49:05+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Here are the latest developments: - On the agenda: The White House said the summit will see President Trump urge G20 leaders to adopt \"pro-growth principles and spark economic prosperity in their own countries.\" - China: The Mar-a-Lago event will mark the fourth meeting this year between President Trump and Xi Jinping.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:43:27+08:00"
-    },
-    {
-      "id": "d4e1b2ee53ce07c8737f3e13e4f45f51faa981f3225a36fd9c5cbf38950f81d5",
-      "source": "CNBC",
-      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-      "publishedAtSgt": "2026-12-14T19:07:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "India's retail inflation rose to 6.17% in November from 6.09% in October, just days after the country's central bank raised benchmark interest rates by a higher-than-expected 50 basis points to curb inflation. The central bank earlier this month revised its headline inflation estimates, forecasting it to \"remain above or close to 6% over the next three quarters.\" It expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter.",
-      "feeds": [
-        "economy",
-        "world"
       ],
       "collectedAtSgt": "2026-12-15T11:43:27+08:00"
     }
