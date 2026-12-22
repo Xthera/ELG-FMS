@@ -1,10 +1,101 @@
 {
-  "generatedAtSgt": "2026-12-22T11:37:38.936931+08:00",
+  "generatedAtSgt": "2026-12-22T19:57:46.672888+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 177,
+  "articleCount": 180,
   "analyses": [
+    {
+      "articleId": "ceb90017c8d2042c8ffd2b5246578c6f3e315f8e0be232cbb1fcc9a448c32e63",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "President Trump is set to review export control proposals restricting China's access to advanced AI chips, triggering market sell-offs in European and Asian chip stocks including ASML, ASM International, BE Semiconductor Industries, Samsung Electronics, SK Hynix, and Hanmi Semiconductor.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "China",
+        "Asia",
+        "Europe"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in the semiconductor sector face heightened volatility and downside risk as stricter geopolitical export controls threaten supply chains and sales to China.",
+      "reasoning": "Classified as GEOPOLITICAL due to export controls and diplomatic pushback impacting the semiconductor market globally, creating high relevance and negative sentiment for tech equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+      "publishedAtSgt": "2026-12-22T19:13:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T19:41:49+08:00"
+    },
+    {
+      "articleId": "170dd7e1225ca34208752231c0da030af4f5cda691c3dd11e8f301ce707cd9da",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Chip stocks fell in extended trading after the U.S. House passed a bill tightening AI export controls, including the MATCH Act, aimed at slowing China's development of AI chips. Dutch semiconductor equipment maker ASML saw its shares drop 3.1% in early trade.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China",
+        "Netherlands"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Tightened export controls and the MATCH Act create regulatory headwinds for semiconductor manufacturers and equipment suppliers dependent on international markets, leading to immediate downward pressure on stock prices.",
+      "reasoning": "Classified under GEOPOLITICAL due to new U.S. export controls and legislation targeting China's AI capabilities, which directly impact market sentiment and valuations for semiconductor companies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "publishedAtSgt": "2026-12-22T19:09:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T19:41:49+08:00"
+    },
+    {
+      "articleId": "9a7bd42962a338c0702cc8cec2dd0d8341af2c4effad4b5e69ef3318cb170d4b",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Treasury yields remained little changed with the 10-year yield holding above 5% as investors awaited the consumer confidence report and the Federal Reserve's preferred inflation gauge, the personal consumption expenditures index.",
+      "assetClasses": [
+        "Fixed Income",
+        "Treasuries"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The persistence of the 10-year Treasury yield above 5% alongside incoming inflation data directly impacts fixed income pricing, borrowing costs, and valuation benchmarks across asset classes, making it critical for portfolio positioning.",
+      "reasoning": "The article discusses key macroeconomic indicators, specifically Treasury yields and upcoming inflation gauges like the PCE index, which are vital for monetary policy expectations and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "publishedAtSgt": "2026-12-22T16:42:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-22T19:41:49+08:00"
+    },
     {
       "articleId": "b9568adc33008f5699ffd784197a720b4c2469e34bb8c6c46e17383080ba56a1",
       "relevant": true,
