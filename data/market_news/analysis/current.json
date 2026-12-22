@@ -1,10 +1,134 @@
 {
-  "generatedAtSgt": "2026-12-22T04:07:49.484357+08:00",
+  "generatedAtSgt": "2026-12-22T11:37:38.936931+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 173,
+  "articleCount": 177,
   "analyses": [
+    {
+      "articleId": "b9568adc33008f5699ffd784197a720b4c2469e34bb8c6c46e17383080ba56a1",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China's bond yields have dropped to record lows as investors price in extended subdued nominal growth, low inflation, and loose monetary conditions, highlighting domestic consumption weakness despite a resilient export and manufacturing sector.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "China",
+        "Japan"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Exports",
+        "Financials"
+      ],
+      "investorImpact": "Investors face structural concerns over China's economic trajectory resembling Japan-style stagnation, impacting bond yield expectations, monetary policy outlooks, and asset allocation strategies in the region.",
+      "reasoning": "Classified as ECONOMIC because it discusses macroeconomic trends, bond yields, inflation, and structural imbalances in China. It is highly relevant for fund monitoring due to implications for fixed income and broader Asian market sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "publishedAtSgt": "2026-12-22T10:48:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T11:21:42+08:00"
+    },
+    {
+      "articleId": "6bc02dd4bbbafcba994f863ecc9ffaa50ca45f4f9984741bdf317c3760f0d980",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Non-life insurers in 2026 maintained profitability driven by muted natural disaster insured losses, higher investment income, and reserve releases. For 2027, economic growth, infrastructure investment, and broader insurance adoption are projected to drive demand across Asia despite competitive pressure on rates.",
+      "assetClasses": [
+        "Equities",
+        "Insurance-linked securities"
+      ],
+      "geographies": [
+        "Southeast Asia",
+        "India",
+        "Hong Kong",
+        "Taiwan",
+        "South Korea"
+      ],
+      "sectors": [
+        "Insurance",
+        "Financials"
+      ],
+      "investorImpact": "The outlook highlights stable profitability and sustained demand drivers for the insurance sector in Asia, offering positive implications for financial sector investors and reinsurers despite ongoing rate competition.",
+      "reasoning": "The article is classified as MARKET as it details sector-specific outlooks, profitability drivers, and demand trends for insurers. Sentiment is POSITIVE due to sustained profitability and favorable growth drivers, and it is relevant for fund monitoring as it provides direct insight into the Asian insurance landscape.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "publishedAtSgt": "2026-12-22T09:14:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T11:21:42+08:00"
+    },
+    {
+      "articleId": "bca1752e5c9cab957c2b211a9510db116c4779907d7797c45b35bcfc16c24ab9",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "CNBC's Jim Cramer highlighted Cisco Systems and Arista Networks as dual networking and cybersecurity plays benefiting from data center buildouts and increasing AI-related cyber threats.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "investorImpact": "Investors in networking and cybersecurity sectors may find growth opportunities in companies like Cisco Systems and Arista Networks as they capture both data center expansion and AI security demand.",
+      "reasoning": "The article discusses stock market performance and investment thesis for specific networking and cybersecurity equities, making it relevant for market monitoring and equity portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+      "publishedAtSgt": "2026-12-22T08:12:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T11:21:43+08:00"
+    },
+    {
+      "articleId": "f898f26e103ac3f9dd79f5c8620b57bc3341582b0b898d2739969bd49f262c61",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "A medical device and diagnostics maker trading near $105 exhibits attractive valuation at under 18 times forward earnings, with consensus expecting over 7% topline growth in 2027, a 4.5% FCF/EV yield, and a nearly 2.5% dividend yield, making a buy-write strategy appealing for moderately bullish investors.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "investorImpact": "Provides investors with a specific equity trading and valuation idea in the medical device sector, highlighting valuation metrics and a structured options strategy.",
+      "reasoning": "Classified as MARKET due to its focus on stock valuation, trading strategy, and forward earnings for a medical device company. It is relevant for equity monitoring in the healthcare sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "publishedAtSgt": "2026-12-22T03:52:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T11:21:43+08:00"
+    },
     {
       "articleId": "8286e08560cdee33e51d841a28cf71933d90d66764812edef3f1852dffa2e978",
       "relevant": true,
