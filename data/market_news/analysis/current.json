@@ -1,10 +1,96 @@
 {
-  "generatedAtSgt": "2026-12-23T04:15:47.234479+08:00",
+  "generatedAtSgt": "2026-12-23T10:43:40.250094+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 168,
+  "articleCount": 171,
   "analyses": [
+    {
+      "articleId": "641a1386c1039d457f88923edad7729b06b077b21882f5a64b60ba8adda8488f",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "Jim Cramer recommended pairing an S&P 500 index fund with five individual stocks—SpaceX, Anthropic, Eli Lilly, Amazon, and Apple—as long-term investments and Christmas gifts for children.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Healthcare",
+        "Consumer Discretionary"
+      ],
+      "investorImpact": "The article offers retail-focused commentary on long-term stock selection and index funds rather than actionable institutional insights, resulting in minimal market impact.",
+      "reasoning": "Classified as MARKET due to discussion of specific stock recommendations, but given a LOW importance and false fundMonitoringRelevant rating because it is lifestyle and retail commentary rather than critical market-moving data.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "publishedAtSgt": "2026-12-23T07:56:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-23T10:27:50+08:00"
+    },
+    {
+      "articleId": "f1385635b6a8f5fe60545edadbf72a0583e41536ae71a861f81fbdc63e73d815",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "LOW",
+      "summary": "CNBC's Jim Cramer identified five stock market segments or no-fly zones that investors should avoid due to challenges such as weakening demand, intense competition, and regulatory uncertainty.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Broad Market"
+      ],
+      "investorImpact": "Investors may use this commentary to reassess risk and avoid specific hazardous stock segments highlighted by market analysts, though individual due diligence remains necessary.",
+      "reasoning": "Classified as MARKET due to its focus on stock market segments and investor strategy. Sentiment is NEGATIVE as it highlights hazardous sectors to avoid. Importance is LOW because it reflects individual television commentary rather than macro-economic shifts.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+      "publishedAtSgt": "2026-12-23T07:12:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-23T10:27:51+08:00"
+    },
+    {
+      "articleId": "97d982c7f2426541f3fcb7e6e13a01dcf439c2fc2b5a2ecbb3379640052f27b4",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "LOW",
+      "summary": "An analysis of the S&P 500's biggest winner this year, highlighting a high-performing stock outside of the AI and technology sectors that experienced extreme volatility.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Broad Market"
+      ],
+      "investorImpact": "Provides perspective on outperforming non-tech assets in the broader equity market, though lacks actionable specifics for portfolio adjustment without naming the security.",
+      "reasoning": "Classified under MARKET as it discusses stock performance and trading strategies within the S&P 500, but deemed of low importance and limited fund monitoring relevance due to the lack of specific company details or macro drivers in the provided text.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "publishedAtSgt": "2026-12-23T04:17:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-23T10:27:51+08:00"
+    },
     {
       "articleId": "d1b144f37189f2fe2e566d671bb1a159c119f797efd62e9cda67c912535a3066",
       "relevant": true,
