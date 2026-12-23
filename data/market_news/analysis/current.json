@@ -1,10 +1,188 @@
 {
-  "generatedAtSgt": "2026-12-23T19:49:26.208716+08:00",
+  "generatedAtSgt": "2026-12-24T03:54:28.096947+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 174,
+  "articleCount": 163,
   "analyses": [
+    {
+      "articleId": "14a98f3c1738a9b046c9f91c55ce88d4bf65c1211e60e40632ecb0bf6d56f29c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Altimeter Capital's Brad Gerstner stated that his firm has resumed buying Nvidia and CoreWeave after valuations dropped to levels deemed 'too cheap to ignore,' despite broader economic concerns for the upcoming year.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors can note that high-profile tech-focused funds are re-entering leading AI-related equities following valuation pullbacks, signaling potential entry points despite macroeconomic caution.",
+      "reasoning": "The article highlights institutional sentiment and buying activity in major AI infrastructure stocks like Nvidia and CoreWeave, making it relevant for market monitoring and equity sentiment analysis.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "publishedAtSgt": "2026-12-24T02:50:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-24T03:37:32+08:00"
+    },
+    {
+      "articleId": "c3c7dbb77fa1e96d8daa4e110d751822ea1976cefa6d34b23d3f5daa1253d3e2",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Bitcoin's four-year cycle faces significant hurdles in 2027, including potential rate hikes, quantum computing concerns, and questions surrounding the sustainability of institutional demand.",
+      "assetClasses": [
+        "Cryptocurrency",
+        "Digital Assets"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financial Services",
+        "Technology"
+      ],
+      "investorImpact": "Investors should monitor shifting institutional demand and macro headwinds such as rate hikes and technological risks when allocating to digital assets.",
+      "reasoning": "The article discusses critical market dynamics, macroeconomic factors, and technological concerns affecting Bitcoin's valuation cycle, making it relevant for crypto asset monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "publishedAtSgt": "2026-12-24T01:48:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-24T03:37:31+08:00"
+    },
+    {
+      "articleId": "82265ee6656fbdee070ef94bdcd2d11397df4faf7df509d65c5eb27247800690",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "ASML plans a lobbying push against a U.S. AI chip bill that targeted Nvidia, as lawmakers passed legislation putting ASML at the center of a clampdown on artificial intelligence chip exports to China. ASML shares fell 3% on Tuesday, bringing fourth-quarter losses to 21% amidst a broader selloff in AI infrastructure. The Dutch government and European trade bodies continue to oppose the legislation.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China",
+        "Netherlands",
+        "Europe"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The proposed U.S. bill and associated regulatory friction present ongoing headwinds for major semiconductor equipment makers like ASML and chip design firms like Nvidia, creating negative pressure and heightened volatility for AI infrastructure asset classes.",
+      "reasoning": "The article is classified under TECHNOLOGY and GEOPOLITICAL intersections, given the legislative actions affecting global semiconductor supply chains and international trade relations. Sentiment is NEGATIVE due to falling share prices, regulatory uncertainty, and political clashes over AI export controls. Importance is HIGH because ASML is a critical equipment provider central to the global semiconductor ecosystem.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "publishedAtSgt": "2026-12-24T01:10:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-24T03:37:32+08:00"
+    },
+    {
+      "articleId": "cc7d54dccaa270bea2aafe25b0ff958c4425ac075c2086a8ab6e57e17cfd820a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "As savings account interest rates rise, financial planners discuss when it makes sense for savers to switch banks to capture higher yields, even for minor rate increases.",
+      "assetClasses": [
+        "Cash",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Provides personal finance guidance on high-yield savings accounts but has minimal direct impact on broader institutional asset management or portfolio strategies.",
+      "reasoning": "Categorized as MARKET because it discusses interest rates and savings accounts, but given its focus on retail consumer banking decisions rather than systemic market movements, it has low importance and is not relevant for institutional fund monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "publishedAtSgt": "2026-12-24T00:30:04+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-24T03:37:32+08:00"
+    },
+    {
+      "articleId": "086b3f32a45694388b1502e76f769e431307fae205c18b009fd549763e945f00",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "A consumer stock experienced a dramatic momentum shift, rallying over 28% on high volume and clearing its 200-day moving average, highlighting momentum as a key factor alongside valuation metrics.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Consumer Discretionary"
+      ],
+      "investorImpact": "Highlights how technical momentum shifts and volume surges can signal potential outperformance for specific consumer equities.",
+      "reasoning": "Classified as MARKET due to focus on stock price action, volume, and technical indicators. Importance is LOW as it discusses a generic consumer stock trade setup rather than macro market drivers.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "publishedAtSgt": "2026-12-24T00:22:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-24T03:37:32+08:00"
+    },
+    {
+      "articleId": "065d8123be545ccf022082e8b349dbc9e9e5a724ed657492d9c7fa3e9389251f",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Core inflation accelerated to a three-year high in November, keeping pressure on the Federal Reserve regarding future interest rate hikes while economic growth remained strong.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Broad Economy"
+      ],
+      "investorImpact": "The acceleration of core inflation increases concerns regarding potential further interest rate hikes by the Federal Reserve, which could weigh on equity valuations and bond yields.",
+      "reasoning": "The article reports critical macroeconomic inflation data directly impacting monetary policy expectations and broader market sentiment, making it highly relevant for economic and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "publishedAtSgt": "2026-12-23T23:16:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-24T03:37:35+08:00"
+    },
     {
       "articleId": "7b96de3d65fb626136591901c43cec74c33c4501511498c9a015c68ccc1e7f03",
       "relevant": true,
@@ -4715,515 +4893,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-11T03:46:34+08:00"
-    },
-    {
-      "articleId": "fdd7875d23deef6c24f8cbcb2395c71fff7af6c0c3d75f4b4ecc85b58f9ed2f6",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "As bitcoin prices plunge, recent selling and ETF outflows are largely attributed by BlackRock's head of digital assets to hedge funds engaging in price arbitrage.",
-      "assetClasses": [
-        "Cryptocurrency",
-        "ETFs"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Digital Assets"
-      ],
-      "investorImpact": "Highlights how hedge fund arbitrage and changing sentiment in bitcoin ETFs impact crypto volatility during price drops.",
-      "reasoning": "Classified as MARKET due to focus on bitcoin price drops and ETF outflows. Sentiment is NEGATIVE reflecting investor pain and plunging prices. Importance is MEDIUM as it provides insights into institutional behavior in crypto ETFs.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-      "publishedAtSgt": "2026-12-10T22:47:26+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T03:46:40+08:00"
-    },
-    {
-      "articleId": "6e4a10f92cb7d2ccae98995cb8febe08cc3af2933123f7d21f52bcf922e38f92",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Retail spending growth hit an 18-month low in November with a 3.4% year-over-year increase, marking the weakest rate since June 2025, though holiday shopping activity remained active.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Retail"
-      ],
-      "investorImpact": "The slowdown in retail sales growth indicates cooling consumer momentum which could impact retail sector earnings and broader macroeconomic forecasts, though holiday spending provides a stabilizing factor.",
-      "reasoning": "Classified as ECONOMIC because it reports on retail sales data and consumer spending trends. Sentiment is MIXED as overall growth hit an 18-month low while holiday shopping remains active.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "publishedAtSgt": "2026-12-10T20:52:50+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-11T03:46:40+08:00"
-    },
-    {
-      "articleId": "3d03e2a19725923edddbef7305d68097e86675eed92d1f6eb07bf9307600711d",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "The Federal Reserve enacted a rate hike with signals of further tightening to come, while markets await a key CPI inflation reading to gauge the future rate path.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Investors must navigate tighter monetary policy and potential stress in vulnerable economic sectors while awaiting crucial inflation data.",
-      "reasoning": "The article discusses central bank monetary policy actions and inflation data, which are core macroeconomic drivers impacting multi-asset portfolios and market sentiment.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "The Fed hiked — now all eyes are on CPI",
-      "publishedAtSgt": "2026-12-10T19:43:44+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-11T03:46:40+08:00"
-    },
-    {
-      "articleId": "c3895fa2af9456f1f6156ed044a74a666b27c2c94fb8f8a6f8a40748ec4bc308",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "A former Supermicro sales director has filed a lawsuit alleging he was wrongfully terminated after raising concerns about a China-related deal involving Nvidia hardware destined for the University of Science and Technology of China.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The lawsuit adds to existing market scrutiny surrounding artificial intelligence infrastructure spending sustainability and potential regulatory compliance risks involving semiconductor sales to China.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on Nvidia hardware and Supermicro, and NEGATIVE sentiment given the legal allegations and timing regarding AI spending sustainability. It is relevant for fund monitoring as it touches upon regulatory and corporate governance risks in the tech sector.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-      "publishedAtSgt": "2026-12-10T15:18:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-12-11T03:46:40+08:00"
-    },
-    {
-      "articleId": "0bc5c173c9558456d0e7b1c37899173e174b0f9495302ac2f6ae09bd1b8dd5ea",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Hedge fund returns declined for the third consecutive month in November, experiencing their longest losing streak since April 2025 due to an artificial intelligence-related sell-off impacting technology bets and macro funds.",
-      "assetClasses": [
-        "Equities",
-        "Commodities",
-        "Currencies",
-        "Rates"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Hedge Funds",
-        "Financial Services"
-      ],
-      "investorImpact": "Investors in hedge funds face mounting losses due to recent market volatility in AI-related tech bets, raising questions about ongoing capital allocation and risk management strategies.",
-      "reasoning": "Classified as MARKET because it details hedge fund performance declines driven by sector-specific volatility. It is relevant to fund monitoring as it highlights systemic impacts on macro and tech-focused funds.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-      "publishedAtSgt": "2026-12-10T14:34:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T19:35:57+08:00"
-    },
-    {
-      "articleId": "5038d27937110d1b89b8b520849a786ae1a4a256ca06b0542b2cd53bcc697e92",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "President Donald Trump's trade policies and tariffs are prompting allies to rethink reliance on Washington, with India leveraging the environment to secure trade deals. India, noted as the fastest-growing major economy, is working with partners like Canada to reset ties, expand trade, and attract investment.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "India",
-        "United States",
-        "Canada"
-      ],
-      "sectors": [
-        "International Trade"
-      ],
-      "investorImpact": "Investors with exposure to Indian markets should monitor evolving trade agreements and Modi's strategy to turn U.S. trade policies into favorable international deals, which could boost foreign investment and economic growth.",
-      "reasoning": "The article is categorized as GEOPOLITICAL because it covers international trade diplomacy involving India, the U.S., and Canada. It is relevant to fund monitoring due to its potential impact on foreign investment and trade dynamics in emerging markets.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-      "publishedAtSgt": "2026-12-10T08:25:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "articleId": "7b48e82caa9ef1139843ab1fd87a989748df801b46061a16f88cfe34e2324062",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The Senate failed to clear a procedural hurdle to advance a bill extending government funding, as a potential government shutdown looms following the House passing its own pared-down funding patch.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Government"
-      ],
-      "investorImpact": "A potential government shutdown creates short-term macroeconomic uncertainty, weighing on equity market sentiment and potentially causing volatility in U.S. Treasury markets.",
-      "reasoning": "Classified as Geopolitical due to legislative deadlock and government shutdown risks, carrying negative sentiment and high importance for broad market portfolios.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Senate stumbles on funding proposal, as shutdown looms",
-      "publishedAtSgt": "2026-12-10T08:08:43+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:14+08:00"
-    },
-    {
-      "articleId": "9dca778b03a8241f752a1b02ccf368f3b952cee7cd68fc008ba3107e4fe8c96c",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "CNBC's Jim Cramer argued that the short-term pain of the Federal Reserve's interest rate hikes is necessary to control inflation and protect the long-term purchasing power of consumer wealth, citing factors such as elevated oil prices and tariffs.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors should consider the ongoing impacts of interest rate policies on inflation and purchasing power, which affect equity valuations and fixed income yields.",
-      "reasoning": "Classified as ECONOMIC because it discusses Federal Reserve interest rate hikes and inflation control. It is of medium importance as it reflects market commentary on macroeconomic policy rather than a direct policy announcement.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
-      "publishedAtSgt": "2026-12-10T07:17:22+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "articleId": "bf3de8478929edf92326f0e5e8da0c53ded34673ef839cd599e6e6ed292d9d9a",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Broadcom reported strong Q4 earnings and issued robust guidance, driven by a 245% surge in AI chip sales and projected AI chip revenue reaching $26 billion in Q1 2027, alleviating near-term market concerns over the AI buildout trade.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The strong earnings and guidance provide positive momentum for the semiconductor sector and validate ongoing demand for artificial intelligence hardware, potentially boosting investor confidence in the broader AI buildout.",
-      "reasoning": "The article details significant financial results and future guidance from a major technology company, impacting market sentiment and sector performance, making it highly relevant for investment and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "publishedAtSgt": "2026-12-10T07:12:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "articleId": "50e4fb77c79406a00d4d7acfb8b94c5fe34b89d72caea538c6f5717b441e4f4b",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "The article discusses investor expectations regarding the Federal Reserve, the concept of the Fed put, and reports of White House pressure on Fed governors ahead of a central bank meeting.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors should monitor central bank independence and interest rate expectations, as political pressure and shifting perceptions of the Fed put can introduce volatility into equity and fixed income markets.",
-      "reasoning": "Classified as ECONOMIC because it deals with Federal Reserve policy expectations and central bank governance. It is relevant for fund monitoring as shifts in monetary policy and Fed independence directly impact broader market sentiment and asset valuations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-      "publishedAtSgt": "2026-12-10T06:59:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "articleId": "950913e6ac7ae72ccb287d5d5e5ad773409f118eebed564d0ec7ec119254d127",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "DoubleLine's Jeffrey Gundlach warns of classic signs of credit deterioration, highlighting a remarkable widening in bank loan spreads. His comments follow a hawkish interest rate hike by the Federal Reserve.",
-      "assetClasses": [
-        "Fixed Income",
-        "Credit",
-        "Loans"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "Investors should monitor credit risk and widening loan spreads closely as further Fed rate hikes increase debt servicing pressures.",
-      "reasoning": "The article discusses macroeconomic interest rate policy and market credit conditions which directly impact fixed income and loan portfolios, making it highly relevant for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "publishedAtSgt": "2026-12-10T06:31:06+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "articleId": "c2138d85c91e9fe73c0d06e7b3bbdf245b8c5cc7d0f33b6f6f21e6cf0abe41d2",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "The upcoming CPI inflation report is set to be released on Thursday, with investors closely watching for insights on the Federal Reserve's next steps on monetary policy.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "The inflation report will directly influence market expectations regarding Federal Reserve interest rate policy, impacting both bond yields and equity valuations.",
-      "reasoning": "Classified as ECONOMIC and HIGH importance because the CPI report is a key indicator for macroeconomic health and central bank policy decisions.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "publishedAtSgt": "2026-12-10T05:38:45+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 102,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "articleId": "ce7bd8138376dd9e23fea3a61a56cb9efc0e85219168b3abe73a92ec907dbf20",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Stocks fluctuated in the first half of the session with the VIX slipping below 21. Options market activity highlights significant anticipated moves following earnings reports for key tech names, including Nvidia and Broadcom.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors monitoring options and tech equities should note the heightened implied volatility and expected post-earnings moves, which impact hedging strategies and risk management.",
-      "reasoning": "The article discusses stock market fluctuations, volatility index levels, and options positioning around major tech earnings, categorizing it as MARKET sentiment NEUTRAL with medium importance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-      "publishedAtSgt": "2026-12-10T04:29:48+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:16+08:00"
-    },
-    {
-      "articleId": "56ad4c6865b27b1cd8f309bfdb50904ac59d84588690d0ff4a044c7760ba30ed",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Trump aide Natalie Harp emailed Federal Reserve board members to demand interest rate cuts ahead of a Fed meeting, highlighting political pressure on the central bank's independence amid persistent inflation above the 2% target.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Political pressure on the Federal Reserve threatens central bank independence, which can increase market volatility, impact bond yields, and complicate monetary policy forecasting for investors.",
-      "reasoning": "The article is classified under ECONOMIC because it directly concerns Federal Reserve monetary policy and interest rates. It is important due to the unprecedented nature of direct political lobbying of Fed board members by White House staff, posing risks to central bank credibility and market stability.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "publishedAtSgt": "2026-12-10T04:11:16+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:15+08:00"
-    },
-    {
-      "articleId": "26d632bf9f78d4fc28e86e7ea18ce6d873e1637f1792fb6554d8f7a1cbee9e5e",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The Federal Reserve has raised interest rates, affecting the federal funds rate and subsequently influencing borrowing costs such as credit cards, mortgages, car loans, and savings yields. Longer-term rates and mortgages may also climb due to bond yields reflecting inflation expectations and broader economic conditions.",
-      "assetClasses": [
-        "Fixed Income",
-        "Cash Equivalents",
-        "Real Estate"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "Higher interest rates increase borrowing costs for consumers and businesses, potentially slowing economic growth while offering higher yields for savers and fixed-income investors.",
-      "reasoning": "Classified as ECONOMIC because the article details a Federal Reserve rate hike and its macroeconomic impacts on consumer loans and savings. It is highly important for fund monitoring as interest rate decisions directly affect broad market conditions, asset valuations, and borrowing costs.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-      "publishedAtSgt": "2026-12-10T03:41:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:16+08:00"
-    },
-    {
-      "articleId": "61d7a4adfb84b8dcbc440f180ea8bb80277eef0bcd3b6c324271e5d21b5bf1c3",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Bitcoin and cryptocurrency-related equities rallied after Google published a report easing market fears regarding the vulnerability of Bitcoin to quantum computing. Bitcoin reclaimed the $50,000 level while crypto stocks such as Coinbase, Circle, and Galaxy saw significant gains.",
-      "assetClasses": [
-        "Cryptocurrency",
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials",
-        "Cryptocurrency"
-      ],
-      "investorImpact": "The relief rally offers positive momentum for crypto asset prices and crypto treasury stocks following recent downward pressure caused by technological fears.",
-      "reasoning": "Classified as MARKET due to direct price action and equity movements in crypto assets following the dissipation of quantum computing fears, which is highly significant for fund monitoring in digital assets.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "publishedAtSgt": "2026-12-10T02:34:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:14:16+08:00"
-    },
-    {
-      "articleId": "8fe3495b3694e051ec18b65a1a3cdf4cd670952c54e02f3f91f93de8f61a8bd9",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Google is rolling out its Gemini agent globally and introducing specialized AI co-workers called \"minis\" to help businesses automate ongoing tasks and workflows.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Software"
-      ],
-      "investorImpact": "Highlights continued enterprise monetization efforts in artificial intelligence by Alphabet, potentially driving software adoption and productivity gains.",
-      "reasoning": "The article discusses a major tech product rollout by Alphabet in enterprise AI, which is relevant for monitoring technology sector trends and software innovation.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-      "publishedAtSgt": "2026-12-10T01:40:51+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 54,
-      "collectorRelevanceReason": "supporting_technology_description",
-      "collectedAtSgt": "2026-12-10T12:14:16+08:00"
     }
   ]
 }
