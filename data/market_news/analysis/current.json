@@ -1,10 +1,93 @@
 {
-  "generatedAtSgt": "2026-12-24T19:50:42.333247+08:00",
+  "generatedAtSgt": "2026-12-25T03:48:31.657646+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 168,
+  "articleCount": 153,
   "analyses": [
+    {
+      "articleId": "4630a87ed18200de47730988b44360557c03ecfa9a8fb381f4b6c4116ded376f",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "A Christmas Eve market rally boosted portfolio stocks, while commentary addressed a setback regarding Meta's glasses and highlighted excitement around its new personal AI agent, Muse.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Provides general portfolio commentary and highlights growth potential in AI initiatives like Meta's Muse, though it offers limited actionable market-moving data.",
+      "reasoning": "The article discusses a holiday market rally and portfolio-specific views on Meta's AI agent Muse. It is relevant to market sentiment and technology sectors, though of low systemic importance for broader fund monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "publishedAtSgt": "2026-12-25T00:44:04+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-25T03:32:48+08:00"
+    },
+    {
+      "articleId": "2ec54a7f73634f52d11c65de8ee4a0c5fafdf156c37e7814513f10bee962cd81",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "FirstMark Capital founder Rick Heitzmann identifies cybersecurity as his top investment play for 2027, driven by the increasing affordability and sophistication of weaponized AI used in cyberattacks.",
+      "assetClasses": [
+        "Equities",
+        "Private Equity",
+        "Venture Capital"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Highlights rising structural demand for cybersecurity solutions as artificial intelligence lowers the barrier to entry for cybercriminals, signaling strong growth potential for companies in the cybersecurity sector.",
+      "reasoning": "Classified as TECHNOLOGY because the article centers on artificial intelligence advancements and cybersecurity threats. Sentiment is positive for the cybersecurity investment theme. Fund monitoring relevance is true as it highlights sector-specific investment trends.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "publishedAtSgt": "2026-12-25T00:34:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-25T03:32:47+08:00"
+    },
+    {
+      "articleId": "8b198000952d7917d769242f0430ce03c1d54195579275616624cb5496b58e30",
+      "relevant": false,
+      "category": "REJECT",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "An opinion or lifestyle piece exploring insurance coverage and long-term disability gaps through the lens of injuries sustained in popular Christmas movies.",
+      "assetClasses": [],
+      "geographies": [],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The article is a lighthearted holiday piece and has no material impact on financial markets, asset classes, or institutional investments.",
+      "reasoning": "Classified as REJECT because it is a novelty holiday entertainment piece rather than actionable financial or market intelligence.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+      "publishedAtSgt": "2026-12-24T21:15:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-25T03:32:51+08:00"
+    },
     {
       "articleId": "acd0966147a3430a0f4363bfd68abeed4368382e98b67ab8d07963582a8cd117",
       "relevant": true,
@@ -4500,550 +4583,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-12T14:35:28+08:00"
-    },
-    {
-      "articleId": "38cbc7c7b27e0893b0ae8352e19fc44bed8b0d1d2f17e1364730e547a70a1b2e",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Private credit faces a significant refinancing test with $107 billion looming as interest rates climb. While higher rates provide better yields for investors through floating-rate structures, borrowers face increased pressures from rising operating costs and interest bills.",
-      "assetClasses": [
-        "Private Credit",
-        "Debt"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors face potential default risks in private credit portfolios as borrowers struggle with refinancing under higher interest rates, despite the benefit of higher yields.",
-      "reasoning": "Classified as MARKET due to its focus on private credit refinancing risks and interest rate impacts. Sentiment is negative reflecting default risks and borrower pressures.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-      "publishedAtSgt": "2026-12-11T20:03:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-12T14:35:32+08:00"
-    },
-    {
-      "articleId": "b8ec3c3cd7e6e94f2a653c22e462a5a2c5c9835a838689c2da80fd1d1bb0c39a",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Global stocks fell due to a tech sell-off driven by concerns over the AI trade and a hawkish Federal Reserve, while oil prices plunged to multi-month lows with forecasts pointing to a market surplus in 2027.",
-      "assetClasses": [
-        "Equities",
-        "Commodities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Energy"
-      ],
-      "investorImpact": "Investors face heightened volatility across global equities and commodities, particularly within the technology and energy sectors, as shifting Fed expectations and AI trade concerns pressure asset valuations.",
-      "reasoning": "Classified as MARKET due to broad declines in global stocks and oil prices driven by sentiment shifts around tech and macroeconomic conditions. High importance and fund relevance are justified by systemic impact on multi-asset portfolios.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
-      "publishedAtSgt": "2026-12-11T19:51:30+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-12T14:35:32+08:00"
-    },
-    {
-      "articleId": "f3a66bd010694248f23a55890f1dee8ae1ce69ccac0547f1a9a53a4cb3457500",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Bill Gates warns that cyberattacks will occur weekly as hackers leverage AI, potentially causing businesses to lose data or shut down, and calls for increased government regulation of artificial intelligence.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Cybersecurity"
-      ],
-      "investorImpact": "Increased frequency of AI-driven cyberattacks highlights systemic operational risks for businesses, potentially driving higher spending on cybersecurity solutions while posing shutdown risks for poorly protected enterprises.",
-      "reasoning": "The article is classified under TECHNOLOGY due to its focus on AI proliferation and cybersecurity risks. Sentiment is negative based on the warning of frequent attacks and potential business shutdowns. Importance is medium as it addresses broader macroeconomic and operational risks across industries without detailing a specific imminent market crash.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "publishedAtSgt": "2026-12-11T19:34:51+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 52,
-      "collectorRelevanceReason": "supporting_technology_description",
-      "collectedAtSgt": "2026-12-11T19:35:57+08:00"
-    },
-    {
-      "articleId": "a47a3a45602f3a3212f2bf7bbd5b478879a1291a8e16535339150f4ddfd3c1a4",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "LOW",
-      "summary": "A U.S. researcher discovered border cybersecurity flaws that exposed passport scans, biometric data, and travel records of high-profile figures including Sam Altman and Bill Gates, highlighting rising cyber vulnerabilities accelerated by AI.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "United Kingdom"
-      ],
-      "sectors": [
-        "Technology",
-        "Cybersecurity"
-      ],
-      "investorImpact": "The breach highlights ongoing enterprise and national security risks related to cybersecurity vulnerabilities, though it does not carry direct material financial impact for major public markets outside of general sector awareness.",
-      "reasoning": "The article discusses significant cybersecurity vulnerabilities affecting high-profile individuals and highlights broader concerns regarding AI-accelerated cyberattacks. It is classified under TECHNOLOGY with a NEGATIVE sentiment due to the security flaw exposure, but holds LOW importance and false fund monitoring relevance as it lacks direct actionable financial market catalysts.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "publishedAtSgt": "2026-12-11T18:58:42+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-12-11T19:35:57+08:00"
-    },
-    {
-      "articleId": "b3b211bdcfb495e8b90a6c793f68a7b6a301b7a9c48be99caa97d32707ffe213",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Oil prices fell sharply by 4% as political shifts in the U.S. and Israel raised hopes of potential Iran war de-escalation. Investment analysis cited strong global tanker capacity growth and improving shipping efficiency, indicating limited supply constraint risks.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "U.S.",
-        "Israel",
-        "Iran"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas",
-        "Shipping"
-      ],
-      "investorImpact": "The decline in oil prices and expectations of de-escalation can lower input costs for energy-dependent sectors while negatively impacting energy producers and oil-focused portfolios.",
-      "reasoning": "The article discusses significant price movements in global oil markets driven by geopolitical developments and supply chain outlooks, making it important for energy and commodity market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "publishedAtSgt": "2026-12-11T18:43:59+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T19:35:57+08:00"
-    },
-    {
-      "articleId": "257e1f789ff202fe03d14787ef8bdbea8ec4092682bea449417ea8962bd72a2e",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The IEA has reduced its global oil supply forecast for 2027 by 1.3 million barrels per day to 106.9 million bpd due to rising security risks, tanker attacks, and a lack of production targets from OPEC and allies, dimming hopes for an oil supply rebound.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "The downward revision of the global oil supply forecast and ongoing security risks imply tighter oil markets and potential upward pressure on energy prices, impacting energy sector equities and broader inflationary expectations.",
-      "reasoning": "Classified as GEOPOLITICAL due to the focus on tanker attacks, security risks, and OPEC production targets affecting global oil supply. It is highly relevant for fund monitoring as it directly alters the fundamental outlook for the energy asset class.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-      "publishedAtSgt": "2026-12-11T18:32:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-11T19:35:57+08:00"
-    },
-    {
-      "articleId": "84410866f78c90d056aabdfc974d7b5a463c8b645f700520228efcbb774a8751",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Indian institutional and retail investors sold over $10 billion in domestic stocks last month, contrasting sharply with a record $16.6 billion inflow from foreign portfolio investors that helped lift the market.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "India"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Highlights a major shift in market dynamics as record foreign inflows offset heavy domestic selling, presenting opportunities and risks for cross-border equity investors.",
-      "reasoning": "The article is classified as MARKET because it details significant capital flows and shifts in investor behavior within the Indian stock market. It is important due to the record-breaking foreign investment figures.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
-      "publishedAtSgt": "2026-12-11T15:02:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T19:35:57+08:00"
-    },
-    {
-      "articleId": "213f04356ffdc6c30c32942171a583ca1c33733f53ebd7e6e6f5e13c444d0ea5",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "LOW",
-      "summary": "AI-assisted cyberattacks have disrupted state unemployment systems across the United States, hindering jobless workers' access to critical state benefits.",
-      "assetClasses": [],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Government",
-        "Technology"
-      ],
-      "investorImpact": "The cyberattacks pose localized administrative challenges for state governments and delay benefit distributions, but they have no direct material impact on broader financial markets or institutional portfolio holdings.",
-      "reasoning": "Classified as ECONOMIC due to its focus on unemployment benefits, but categorized as LOW importance and not relevant for fund monitoring because the operational disruptions are limited to state government welfare portals rather than systemic economic indicators or investable assets.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-      "publishedAtSgt": "2026-12-11T03:35:59+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-11T03:46:34+08:00"
-    },
-    {
-      "articleId": "39652156af97bacece8fa71c790ef5162bd8675b34ab448ed6d349c3e44d0d31",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Nasdaq and Cboe are accelerating Wall Street's push into tokenized securities, with Cboe exploring bringing its listed ETFs and stocks on chain in collaboration with Ondo Finance to expand international investor access and distribution.",
-      "assetClasses": [
-        "Equities",
-        "Digital Assets",
-        "ETFs"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "The tokenization of traditional securities like ETFs and stocks by major exchanges like Nasdaq and Cboe opens up new distribution channels and enhances liquidity, particularly for international and offshore investors, signaling a growing institutional integration of blockchain technology.",
-      "reasoning": "Classified as MARKET because it details major traditional exchanges expanding into tokenized securities and blockchain infrastructure. The significance is HIGH as it represents a structural shift in how equities and ETFs may be accessed and traded globally.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-      "publishedAtSgt": "2026-12-11T03:09:39+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 100,
-      "collectorRelevanceReason": "financial_market_legal_story",
-      "collectedAtSgt": "2026-12-11T03:46:34+08:00"
-    },
-    {
-      "articleId": "f19edc61ea0c28244a2530f5868577cec092d788bf9b76badd89f07ed235b3f8",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Inflation fell in November 2026 driven by declining energy and gasoline prices, though consumers experienced fast-rising costs in categories such as food. Economists note that structural factors like artificial intelligence will maintain upward pressure on inflation moving forward.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Commodities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Energy",
-        "Consumer Staples",
-        "Technology"
-      ],
-      "investorImpact": "The November 2026 inflation data provides crucial signals for monetary policy expectations, bond yields, and sector-specific equity valuations, highlighting mixed cost pressures across energy, food, and emerging technology drivers.",
-      "reasoning": "Classified as ECONOMIC because it details official inflation metrics and economic drivers like energy prices and AI impact. Marked HIGH importance and fund monitoring relevant due to its broad implications for macroeconomic policy and multi-asset investing.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Here's the inflation breakdown for November 2026 — in one chart",
-      "publishedAtSgt": "2026-12-11T03:05:08+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-11T03:46:33+08:00"
-    },
-    {
-      "articleId": "7b988eb9af27d47dc753a64de417e6640f009ec100c7ba9d604979194df9dea9",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia CEO Jensen Huang appeared before Congress regarding his relationship with a suspected Chinese spy and the alleged diversion of advanced AI chips to China, while also introducing a new Nvidia program to retain ownership of AI systems used by smaller cloud providers.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The regulatory scrutiny and potential changes to chip sales and ownership models could introduce compliance burdens, operational changes, and sentiment headwinds for Nvidia and the broader semiconductor sector.",
-      "reasoning": "Classified under TECHNOLOGY due to its direct focus on Nvidia's advanced AI chips, sales practices, and congressional scrutiny over export compliance and geopolitical security.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-      "publishedAtSgt": "2026-12-11T02:59:09+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-12-11T03:46:36+08:00"
-    },
-    {
-      "articleId": "c94dfd87773eb6b1aedf01d9f891b1750527743946db82170c8a5888aec12df5",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Affirm has received FDIC approval to establish its own bank, a move aimed at supporting its lending business alongside its existing bank partners and roughly 200 capital markets investors.",
-      "assetClasses": [
-        "Equity",
-        "Credit"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology",
-        "Fintech"
-      ],
-      "investorImpact": "The approval allows Affirm to build its own banking infrastructure, potentially reducing reliance on third-party bank partners and optimizing funding costs for its lending operations over the long term.",
-      "reasoning": "The article details a major structural development for a prominent fintech company (Affirm securing FDIC approval for its own bank), which directly impacts its market positioning, funding model, and investor relationships.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "publishedAtSgt": "2026-12-11T02:22:39+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T03:46:35+08:00"
-    },
-    {
-      "articleId": "99880773f7d3d23de62d8b5a23ba3c76338cc215678ca785970bd5e5894b00e0",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Analysis discusses power-related stocks positioned to benefit from the ongoing AI infrastructure buildout, alongside commentary on global oil supplies offsetting geopolitical disruptions.",
-      "assetClasses": [
-        "Equities",
-        "Commodities"
-      ],
-      "geographies": [
-        "Global",
-        "Saudi Arabia",
-        "Yemen"
-      ],
-      "sectors": [
-        "Technology",
-        "Utilities",
-        "Energy"
-      ],
-      "investorImpact": "Investors can assess opportunities in power and energy sectors tied to AI infrastructure growth and energy market dynamics.",
-      "reasoning": "The article highlights specific market sectors benefiting from AI power demands and discusses oil supply balances amidst geopolitical conflicts.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-      "publishedAtSgt": "2026-12-11T01:43:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T03:46:34+08:00"
-    },
-    {
-      "articleId": "3acec6658acb09a06ae46226b77a3f6f272bda466f163e69d2ac2d546bb50601",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "An investigation into Nvidia's AI chip distribution involving a Singapore chip buyer, an alleged Chinese spy, and political turmoil in Washington and Beijing creates market and tech industry shocks.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "China",
-        "Singapore",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The issues highlight regulatory, geopolitical, and compliance risks surrounding semiconductor supply chains and exports to Asian markets, potentially impacting Nvidia and related tech valuations.",
-      "reasoning": "Classified as Geopolitical and Technology due to regulatory and international trade complexities affecting semiconductor companies. Important for fund monitoring due to potential sector-wide fallout.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia’s China problem: A map through the indictments",
-      "publishedAtSgt": "2026-12-11T01:31:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 52,
-      "collectorRelevanceReason": "supporting_technology_description",
-      "collectedAtSgt": "2026-12-11T03:46:33+08:00"
-    },
-    {
-      "articleId": "1074d90ea97233b506cc65fb5fd154854fcd765522ffd2f8e289e5b19e31d055",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "IBM projects $30 billion in annual quantum revenue potential within a decade during its Quantum Day event, outlining its roadmap toward fault-tolerant quantum computing and post-quantum cryptography standards.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Information Technology"
-      ],
-      "investorImpact": "Provides long-term revenue visibility and highlights growth potential in emerging quantum computing markets for IBM and the broader technology sector.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on quantum computing advancements and corporate revenue projections by IBM. It is relevant for fund monitoring as it addresses long-term structural growth themes in enterprise tech.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-      "publishedAtSgt": "2026-12-11T01:01:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T03:46:35+08:00"
-    },
-    {
-      "articleId": "e8e24b1592f70417a383ecc6e99b7bb133a258fbf5a39bbc36b92b7c22ba0c93",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Congress is attempting to incorporate chip export control legislation aimed at restricting advanced AI chips from reaching China into the annual defense authorization bill amid year-end legislative logjams.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Potential passage of tighter chip export controls could impact revenue streams for semiconductor and AI hardware companies with exposure to the Chinese market.",
-      "reasoning": "The article details legislative efforts regarding trade and export restrictions on critical technology sectors, carrying geopolitical and direct market implications for semiconductor firms.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Congress tries to squeeze chip export controls through year-end logjam",
-      "publishedAtSgt": "2026-12-11T00:53:07+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-11T03:46:34+08:00"
-    },
-    {
-      "articleId": "8d7496a4fd9ab2a6c24ad1d10c7e2ec3dbe867278fdff7cafc49e30bdbdfabd1",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "U.S. consumer prices dipped in November, but the annual inflation rate remained at 3.7%, following the Federal Reserve's approval of a quarter percentage point interest rate increase to address inflation.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "The data highlights persistent inflation and central bank tightening, which influences monetary policy expectations and impacts both equity valuations and bond yields.",
-      "reasoning": "Classified as ECONOMIC because it reports on key inflation metrics and central bank actions, which are fundamental drivers for macroeconomic monitoring and market sentiment.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "publishedAtSgt": "2026-12-11T00:34:49+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 62,
-      "collectorRelevanceReason": "supporting_economic_description",
-      "collectedAtSgt": "2026-12-11T03:46:35+08:00"
-    },
-    {
-      "articleId": "277cccf79e2b64d96a5d3a21e259e9eb9415c27c6499a9aaae3dd84ebfa6fd62",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "The Swiss National Bank announced it is holding its key interest rate at 0%, making it the lowest benchmark interest rate in the world compared to other major central banks like the ECB, Federal Reserve, and Bank of England.",
-      "assetClasses": [
-        "Currencies",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "Switzerland",
-        "United States",
-        "Europe",
-        "United Kingdom"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors monitoring global monetary policy divergence can observe Switzerland maintaining the lowest benchmark rate globally at 0%, providing context for foreign exchange and global fixed income strategies.",
-      "reasoning": "Classified as ECONOMIC because it deals with central bank interest rate decisions and monetary policy globally. It is relevant for fund monitoring due to international interest rate comparisons.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-      "publishedAtSgt": "2026-12-11T00:11:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-11T03:46:34+08:00"
     }
   ]
 }
