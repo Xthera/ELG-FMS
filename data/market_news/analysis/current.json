@@ -1,10 +1,41 @@
 {
-  "generatedAtSgt": "2026-12-24T10:57:49.893912+08:00",
+  "generatedAtSgt": "2026-12-24T19:50:42.333247+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 167,
+  "articleCount": 168,
   "analyses": [
+    {
+      "articleId": "acd0966147a3430a0f4363bfd68abeed4368382e98b67ab8d07963582a8cd117",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "The controversial Rosebank oil field approval in Britain highlights global energy tensions, pitting climate concerns against energy security, job creation, and tax income arguments, while analysts note that fossil fuel demand persists regardless of individual project approvals.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United Kingdom",
+        "Europe"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The debate highlights regulatory and political risks facing energy investments in Europe, balancing fossil fuel production against climate activism and energy transition pressures.",
+      "reasoning": "Classified as GEOPOLITICAL due to the policy and regulatory tensions surrounding the Rosebank oil field approval in the UK. It is relevant to fund monitoring as it touches on energy sector policies, ESG considerations, and traditional energy investments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "publishedAtSgt": "2026-12-24T14:07:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-24T19:34:44+08:00"
+    },
     {
       "articleId": "56ad7382e8b04df14a9c8afa9d6ec18f091e29e276674ba5be97a619441f0741",
       "relevant": true,
