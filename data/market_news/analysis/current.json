@@ -1,10 +1,130 @@
 {
-  "generatedAtSgt": "2026-12-24T03:54:28.096947+08:00",
+  "generatedAtSgt": "2026-12-24T10:57:49.893912+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 163,
+  "articleCount": 167,
   "analyses": [
+    {
+      "articleId": "56ad7382e8b04df14a9c8afa9d6ec18f091e29e276674ba5be97a619441f0741",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Tom Lee defended a $188 million pay package at Bitmine amid steep declines in the company's shares and the broader crypto market, including ether, which is facing its longest bear market on record.",
+      "assetClasses": [
+        "Cryptocurrency",
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financial Services"
+      ],
+      "investorImpact": "The article highlights ongoing corporate governance scrutiny regarding executive compensation during severe market drawdowns, which could impact investor sentiment and governance standards across digital asset-linked equities.",
+      "reasoning": "Classified as MARKET due to its focus on executive compensation, stock performance, and crypto market dynamics. Sentiment is negative given the steep losses in shares and ether. It is relevant for fund monitoring due to corporate governance and digital asset market risk factors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "publishedAtSgt": "2026-12-24T08:40:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-24T10:42:03+08:00"
+    },
+    {
+      "articleId": "60285849ebeab7147aa8399b87a230987b8e5292e76eb6abce837784c4a7a8f3",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "A stake in the Golden State Warriors parent company, Golden State Group, is being sold at an approximate valuation of $11 billion, which sources note may represent a discount compared to recent NBA expansion fees.",
+      "assetClasses": [
+        "Private Equity",
+        "Alternative Investments"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Sports",
+        "Entertainment"
+      ],
+      "investorImpact": "Provides valuation benchmarks for sports franchise investments and private equity stakes in sports teams, though direct impact on broader financial portfolios is minimal.",
+      "reasoning": "Classified as MARKET because it details a high-profile corporate valuation and secondary stake sale within the sports franchise sector. Importance is LOW as it is a niche transaction with limited systemic portfolio impact.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "publishedAtSgt": "2026-12-24T08:27:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-24T10:42:03+08:00"
+    },
+    {
+      "articleId": "42ca32995332e480af57ae3dadbf50b0981f0a515cfa39993e0c3770a885210b",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "The U.S. and China have extended their trade truce by six months as President Trump weighs an AI chip export bill that could limit advanced semiconductor sales to China and potentially spark a trade war.",
+      "assetClasses": [
+        "Equities",
+        "Semiconductors"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in technology and semiconductor sectors face ongoing regulatory uncertainty as export controls and potential trade retaliation loom over global supply chains.",
+      "reasoning": "The article addresses major geopolitical developments between the U.S. and China involving trade truces and critical semiconductor legislation, which has direct economic and market consequences.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "publishedAtSgt": "2026-12-24T06:12:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-24T10:42:03+08:00"
+    },
+    {
+      "articleId": "307489c8fae03aed0b40f200a3bd629325e7213253bf49c28c423208a135dba6",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Goldman Sachs stock has cooled off significantly, falling nearly 30% from its mid-July high due to earnings sustainability fears, concerns over AI infrastructure spending, potential Federal Reserve rate hikes, and cybersecurity threats weighing on bank stocks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Investors in financial sector equities should note the headwinds facing major investment banks, including macroeconomic monetary policy pressures and sector-specific sentiment shifts regarding AI spending and cybersecurity.",
+      "reasoning": "The article discusses factors weighing on bank stocks, specifically Goldman Sachs, including broader market concerns like Fed rate hikes and AI spending sustainability. It is relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+      "publishedAtSgt": "2026-12-24T04:23:56+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-24T10:42:03+08:00"
+    },
     {
       "articleId": "14a98f3c1738a9b046c9f91c55ce88d4bf65c1211e60e40632ecb0bf6d56f29c",
       "relevant": true,
