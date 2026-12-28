@@ -1,10 +1,39 @@
 {
-  "generatedAtSgt": "2026-12-28T10:27:29.817008+08:00",
+  "generatedAtSgt": "2026-12-28T21:30:29.171307+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 131,
+  "articleCount": 132,
   "analyses": [
+    {
+      "articleId": "c525aa80252fc4edd81e861008e010c245fc68f8496a361dc7dac62da250d10a",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "President Trump stated that tariffs on Canadian vehicles and auto parts could be hiked to 50% on January 1 following a lack of progress in trade talks, though delays remain possible depending on ongoing negotiations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Canada"
+      ],
+      "sectors": [
+        "Automotive"
+      ],
+      "investorImpact": "Potential 50% tariffs on Canadian vehicles and auto parts would significantly increase supply chain costs for automotive companies operating in North America, negatively impacting profit margins and share prices in the sector.",
+      "reasoning": "The article discusses major geopolitical trade actions directly affecting cross-border commerce and the automotive industry, making it highly relevant for economic and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "publishedAtSgt": "2026-12-28T21:00:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-28T21:14:27+08:00"
+    },
     {
       "articleId": "42163878484cd9b4244176de421eefdbda2975a95c2e0447f33c26c9baa95b4f",
       "relevant": true,
