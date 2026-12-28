@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-28T10:11:39+08:00",
+  "generatedAtSgt": "2026-12-28T21:14:27+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,21 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "c525aa80252fc4edd81e861008e010c245fc68f8496a361dc7dac62da250d10a",
+      "source": "CNBC",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "publishedAtSgt": "2026-12-28T21:00:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries. Ambassador to Canada Pete Hoekstra earlier this month said the tariff increase could be delayed depending on how the talks progress. He did not address the potential tariff increase in the video.",
+      "feeds": [
+        "business"
+      ],
+      "collectedAtSgt": "2026-12-28T21:14:27+08:00"
+    },
     {
       "id": "42163878484cd9b4244176de421eefdbda2975a95c2e0447f33c26c9baa95b4f",
       "source": "CNBC",
@@ -1582,21 +1597,6 @@
       "feeds": [
         "latest",
         "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
-    },
-    {
-      "id": "a2302586d9c159d83cc98a9bbee58e21c2068d6a1b79b6808a98bae6a45f99ce",
-      "source": "CNBC",
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "publishedAtSgt": "2026-12-16T18:12:03+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Investor fears around inflation, hawkish monetary policy and artificial intelligence have driven volatility in financial markets, with turbulence in American indexes becoming more pronounced at the tail end of 2026. \"Japan equities' trajectory will likely be shaped by higher-for-longer interest rates and the market's AI growth outlook,\" Nicholas Gwee, a portfolio strategist at the Royal Bank of Canada, said in a note.",
-      "feeds": [
         "world"
       ],
       "collectedAtSgt": "2026-12-16T20:28:36+08:00"
