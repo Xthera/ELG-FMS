@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 19,
+  "analyses": [
+    {
+      "articleId": "d460a71979c7083c755d450c0fe8913519f0585f3edac17e2c56a7e1b48303e9",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Samsung is increasing its investment in Texas to $133 billion and will construct three additional chip fabrication plants to provide advanced semiconductor manufacturing alternatives.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Taiwan"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The massive capital expenditure by Samsung impacts semiconductor equipment makers, foundry market dynamics, and provides alternative manufacturing capacity for major AI chip designers like Nvidia and AMD.",
+      "reasoning": "Classified as TECHNOLOGY due to semiconductor manufacturing expansion. High importance given the massive $133 billion investment scale and implications for global chip supply chains.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "publishedAtSgt": "2026-12-16T23:57:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T05:47:05+08:00"
+    },
+    {
+      "articleId": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "A coalition of four state attorneys general filed a lawsuit against leading AI companies including Anthropic, OpenAI, Meta, and SpaceX, alleging they are rushing advanced models to market without adequate safety considerations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Increased regulatory and legal scrutiny on major AI developers introduces compliance risks, potential operational hurdles, and sentiment volatility for technology equities.",
+      "reasoning": "Classified as TECHNOLOGY because it directly involves major AI firms facing legal action over safety concerns. Sentiment is NEGATIVE due to impending lawsuits, and importance is HIGH given the prominence of the defendants and the broader regulatory implications for the AI sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Four state attorneys general sue leading AI companies over safety concerns",
+      "publishedAtSgt": "2026-12-16T20:25:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 80,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "29e69d4a54eab2115a01384b4c17ea063edabaeb663f341d4621c11a7a5a0aea",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Democratic lawmakers are introducing a House bill to freeze new government funding and launch licenses for SpaceX until federal investigations into Starlink and Starshield restrictions in Ukraine are concluded.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Ukraine"
+      ],
+      "sectors": [
+        "Aerospace & Defense",
+        "Telecommunications"
+      ],
+      "investorImpact": "Potential legislative actions and funding freezes could create regulatory and operational headwinds for SpaceX, impacting its near-term launch schedule and government contract revenues if the bill gains traction.",
+      "reasoning": "The article details a legislative push to pause federal funding and regulatory licenses for a major private aerospace company based on geopolitical probes, which introduces regulatory risk and warrants fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "publishedAtSgt": "2026-12-16T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "2f2d263cb1b91a6767598bbd76f8b261f614480bbe23225346299222eeed5a6e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "The G20 summit concluded with the Doral Declaration prioritizing economic growth, energy security, and innovation while notably omitting mentions of the Ukraine war and climate change. Tensions between the U.S. administration and international allies highlighted the summit.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "Global",
+        "United States",
+        "Ukraine"
+      ],
+      "sectors": [
+        "Energy",
+        "Technology",
+        "Government"
+      ],
+      "investorImpact": "The omission of climate change and the Russia-Ukraine war in the G20 declaration signals a shifting geopolitical landscape that could impact energy policies, defense sectors, and international trade relations, presenting both risks and opportunities for global investors.",
+      "reasoning": "Classified as GEOPOLITICAL because it details international diplomacy, G20 summit declarations, and geopolitical tensions. Sentiment is MIXED as it emphasizes economic growth and innovation while highlighting fractures in global consensus regarding major conflicts and climate policies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "publishedAtSgt": "2026-12-16T18:21:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_geopolitical_economic_description",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "a2302586d9c159d83cc98a9bbee58e21c2068d6a1b79b6808a98bae6a45f99ce",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Investor fears related to inflation, hawkish monetary policy, and artificial intelligence have caused volatility, leading the Dow and Nasdaq to erase their 2026 gains, while other international markets like Japan remain focused on interest rate trajectories and AI growth.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Japan"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "The turbulence highlights heightened market volatility driven by macroeconomic and technological concerns, prompting investors to reassess risk exposure across major US and international equity indexes.",
+      "reasoning": "Classified as MARKET due to its focus on index performance, volatility, and cross-border equity trends influenced by monetary policy and AI sentiment. It is relevant for fund monitoring as it captures broad macroeconomic shifts affecting equity portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "publishedAtSgt": "2026-12-16T18:12:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-16T20:28:36+08:00"
+    },
+    {
+      "articleId": "3d684c0e689b3373fb3ffd8efdeb9be61e45d5cc84b1b29ce4240f57a821b2d9",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields remained steady after declining for two consecutive sessions as investors sought safety in government bonds during a broader stock market sell-off, with the 2-year Treasury note yield holding at 4.6894% ahead of upcoming retail sales data.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Government"
+      ],
+      "investorImpact": "Investors are rotating from equities into fixed income for safety amid ongoing stock sell-offs, highlighting shifting risk sentiment ahead of key economic data releases like retail sales.",
+      "reasoning": "The article is classified under ECONOMIC and marked as relevant and fund monitoring relevant because it tracks U.S. Treasury yields, investor risk-off behavior, and bond demand responding to equity market sell-offs.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "publishedAtSgt": "2026-12-16T15:34:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-16T20:28:37+08:00"
+    },
+    {
+      "articleId": "afdb411d8e16a1b7642707e29f19ead0d8423a97ac39fa9477726c372e4bf4c5",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Japan's November exports grew 11.5%, missing market expectations and marking the slowest pace since February, while imports surged 27.5%, exceeding forecasts. Semiconductor shipments tied to the AI boom continue to support exports.",
+      "assetClasses": [
+        "Equities",
+        "Currencies"
+      ],
+      "geographies": [
+        "Japan"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Trade"
+      ],
+      "investorImpact": "The trade data signals a widening trade deficit and slowing export momentum in Japan despite AI-driven semiconductor demand, which may impact Japanese yen valuations and equities in export-heavy sectors.",
+      "reasoning": "The article details macroeconomic trade data for Japan, which is relevant for economic monitoring and impacts regional equities and currency markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "publishedAtSgt": "2026-12-16T08:06:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 102,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-16T08:26:48+08:00"
+    },
+    {
+      "articleId": "af1e86e1b0681a86de1b7418341535bc614d50e9c8ab5a48e0d3ef4a8181cd80",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman met with U.S. lawmakers and administration officials in Washington to advocate for artificial intelligence regulation, proposing mandatory safety standards and a potential new federal agency for AI.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Regulatory developments in AI could create compliance costs or structural barriers for smaller competitors while potentially solidifying the market position of leading firms like OpenAI, impacting valuations across the tech sector.",
+      "reasoning": "The article discusses high-level lobbying and policy proposals by key industry leaders regarding federal AI regulation, which is significant for technology sector monitoring and regulatory risk assessment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "publishedAtSgt": "2026-12-16T07:41:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-16T08:26:48+08:00"
+    },
+    {
+      "articleId": "f00f7c9364a816a791cd146906029be7d2a62c627e1722f6659a92f9a0f459ed",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Jim Cramer advises investors to avoid being overly bold in a punishing stock market characterized by evaporating early gains, pressure on bank and tech stocks, AI infrastructure financing concerns, and worries about future Federal Reserve rate hikes.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors should exercise caution and avoid excessive boldness in equity allocations given ongoing pressures on bank and tech sectors, alongside macro headwinds from AI infrastructure costs and anticipated Federal Reserve rate hikes.",
+      "reasoning": "Classified as MARKET due to its focus on current stock market conditions and broad sentiment drivers such as Fed rate hikes and sector pressures. It is relevant for fund monitoring as it provides sentiment context regarding equity market volatility.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer shares three rules for navigating this brutal stock market",
+      "publishedAtSgt": "2026-12-16T07:28:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/jim-cramer-shares-three-rules-for-navigating-this-brutal-stock-market.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:49+08:00"
+    },
+    {
+      "articleId": "643991a83991f511366169157bed469f7e65c8752064f80ccbe47d5b86314585",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia shares fell 3.6% to close at $119.18, marking the lowest close since May 2025, as the initial boost from CEO Jensen Huang's return faded and lawmakers raised questions regarding export-controlled AI chips reaching China.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors holding Nvidia or heavy tech exposure should monitor potential downside momentum and regulatory scrutiny concerning export controls, which could create sector-wide headwinds.",
+      "reasoning": "The article details significant market movement in a major technology stock and regulatory pressure, making it highly relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "publishedAtSgt": "2026-12-16T07:16:22+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:49+08:00"
+    },
+    {
+      "articleId": "e86e191ed8498cf35b847c559fa2d129c84c1d650751422c75891959838f16a8",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "An opinion and analysis piece discussing lessons from the Uncle Nearest case regarding venture capital communication, emphasizing the importance for founders to maintain transparent and proactive communication with investors even during difficult times.",
+      "assetClasses": [
+        "Private Equity",
+        "Venture Capital"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Startups"
+      ],
+      "investorImpact": "Serves as a qualitative reminder for venture capital and private equity investors regarding portfolio company governance, transparency, and founder communication practices, though it lacks direct quantitative impact on markets.",
+      "reasoning": "Classified under MARKET as it addresses investor-founder relations and venture capital communication norms, but deemed LOW importance and false for fund monitoring as it is an advisory opinion piece rather than a material financial market event.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+      "publishedAtSgt": "2026-12-16T07:05:19+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:45+08:00"
+    },
+    {
+      "articleId": "bef76a76264da742d40373fbcca320d46fe6ef87fdb47b2e8264b989caf4fb2e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "WisdomTree received a no-action letter from the SEC's Division of Investment Management allowing the firm to proceed with the tokenization of a core stock market index ETF to trade similarly to a traditional ETF share class.",
+      "assetClasses": [
+        "Equities",
+        "ETFs",
+        "Digital Assets"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Fintech"
+      ],
+      "investorImpact": "This regulatory approval paves the way for greater integration of blockchain technology and traditional financial instruments, potentially improving liquidity, settlement efficiency, and accessibility for tokenized fund shares.",
+      "reasoning": "The SEC no-action letter represents a significant regulatory milestone for tokenized traditional financial products, impacting market structure and digital asset integration within mainstream asset management.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "publishedAtSgt": "2026-12-16T06:12:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:46+08:00"
+    },
+    {
+      "articleId": "1763a55311c123927156d9247d62c4f1ffb84a8cac06e474d69be31a55c49998",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "The 10-year Treasury yield slid and the 2-year yield dropped over 5 basis points as traders sought safety following an equity sell-off that impacted bank and tech stocks, despite earlier economic reports showing elevated core wholesale inflation.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors experienced a flight to safety into government bonds amidst an equity sell-off in bank and tech sectors, reflecting shifting risk sentiment alongside persistent core wholesale inflation concerns.",
+      "reasoning": "Classified under MARKET because it details Treasury yield movements driven by equity market sell-offs and sector rotations. It is relevant for fund monitoring as it highlights shifting fixed income yields and market risk sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+      "publishedAtSgt": "2026-12-16T05:02:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:49+08:00"
+    },
+    {
+      "articleId": "7554e151003d4470650ff88284248068c099edf6c2a91a0bb19e2a692a2d55d7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Oracle shares rose nearly 10% following strong earnings results and bullish analyst commentary regarding its positioning in artificial intelligence infrastructure demand, alleviating investor concerns over heavy single-customer dependence.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Software"
+      ],
+      "investorImpact": "The positive earnings momentum and diversified client base (Alphabet, Meta) reinforce confidence in enterprise AI infrastructure spending, driving near-term stock outperformance for Oracle and positively impacting broader tech sector sentiment.",
+      "reasoning": "The article details a significant 10% stock price move driven by earnings and AI infrastructure performance, which is highly relevant for market and equity fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oracle pops 10% as analysts applaud earnings momentum",
+      "publishedAtSgt": "2026-12-16T05:01:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:48+08:00"
+    },
+    {
+      "articleId": "8b34eb4a208a91790aa7684bd2125ea66be94fe8795971ecef1bdf06c6755626",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "New York Fed President John Williams indicated that the central bank may need to continue raising interest rates despite expectations that inflation will drift lower, projecting stable economic growth, falling unemployment, and inflation returning to the 2% target by 2029.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Expectations of further interest rate hikes can create headwinds for equity valuations and push bond yields higher, prompting investors to reevaluate risk assets.",
+      "reasoning": "Classified as ECONOMIC because it discusses Federal Reserve monetary policy, interest rates, and inflation targets. It is highly important due to its direct implications for macroeconomic conditions and market pricing.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "publishedAtSgt": "2026-12-16T04:34:26+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:45+08:00"
+    },
+    {
+      "articleId": "b8187b5ce128166aa3d0253b5a690b00869c79fdfd713029201b37371947ee14",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Apple shares have stayed somewhat distanced from the broader AI trade, sitting out the AI rally due to a more prudent approach to AI buildout, while its options continue to capture realized volatility amid shifting market uncertainty.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors can assess unusual options behavior and realized volatility in Apple as a way to navigate broader market uncertainty and cracks in the AI trade.",
+      "reasoning": "Classified as MARKET because it discusses stock and options behavior, market volatility, and trading strategies related to Apple amidst broader technology sector shifts.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "publishedAtSgt": "2026-12-16T04:10:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-16T08:26:46+08:00"
+    },
+    {
+      "articleId": "b5dc64dbe95b47ed2a43da49ca7a60e5844f68d81761e441e4770a6a394f5c49",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Falling oil prices and subsequent lower gas prices can ease inflationary pressures, potentially taking pressure off the Federal Reserve and providing support for stocks, prompting a portfolio move toward defensive non-AI stocks like Constellation Brands.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Consumer Staples"
+      ],
+      "investorImpact": "Investors can benefit from understanding how declining energy costs may influence Federal Reserve policy and support broader equity markets, especially defensive sectors.",
+      "reasoning": "The article discusses the macroeconomic relationship between falling oil prices, inflation, Fed policy, and stock market performance, making it useful for market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "How falling oil prices can take pressure off the Fed and help stocks",
+      "publishedAtSgt": "2026-12-16T03:55:58+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:46+08:00"
+    },
+    {
+      "articleId": "abb3bca3a28c02e6eb8fa7981c7a341ab1e53b0c95f742afbea22db9d3c6da02",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Harvard economist Jason Furman discusses adjusting his Vanguard portfolio strategy, transitioning from the Total World Stock ETF (VT) to include international equities like VXUS to potentially save on taxes through foreign tax credits in taxable accounts.",
+      "assetClasses": [
+        "Equities",
+        "ETFs"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Provides individual retail investors with a perspective on portfolio tax-efficiency regarding international equity holdings and foreign tax credits in taxable accounts.",
+      "reasoning": "Classified as MARKET because it discusses personal portfolio strategy and tax-efficiency involving Vanguard ETFs. Importance is LOW as it is a personal finance strategy profile rather than a systemic market mover. Fund monitoring relevance is set to false as it pertains to individual retail tax planning rather than institutional fund management or macroeconomic events.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+      "publishedAtSgt": "2026-12-16T03:09:55+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T08:26:48+08:00"
+    },
+    {
+      "articleId": "7d35a912408552bde3559b0f1023500f312b0ff2243df9bd7c5825c33492166a",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "A startup has raised $41 million to deploy mini data centers inside existing commercial real estate like office buildings, hotels, and warehouses, addressing traditional data center barriers such as regulatory hurdles and energy capacity limits.",
+      "assetClasses": [
+        "Real Estate",
+        "Private Equity",
+        "Venture Capital"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Real Estate"
+      ],
+      "investorImpact": "Highlights emerging investment opportunities at the intersection of real estate and technology, offering a potential solution to data center capacity constraints that interests venture capitalists and real estate investors.",
+      "reasoning": "Classified under TECHNOLOGY due to the focus on data center deployment solutions, with strong relevance to real estate and private markets looking for innovative ways to bypass traditional data center expansion barriers.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "publishedAtSgt": "2026-12-16T00:17:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 95,
+      "collectorRelevanceReason": "business_market_event",
+      "collectedAtSgt": "2026-12-16T08:26:48+08:00"
+    }
+  ]
+}
