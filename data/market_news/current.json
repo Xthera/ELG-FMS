@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-30T15:58:26+08:00",
+  "generatedAtSgt": "2026-12-31T01:41:58+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,37 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "76484c67b81a340e31233e3feb657dc1ee9d5157516dd49de8baa424904dd047",
+      "source": "CNBC",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "publishedAtSgt": "2026-12-30T21:48:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Vance champions the economic populism and professed foreign policy restraint of the Trump-era right, while Rubio's roots lie in the GOP's more traditional blend of free market economics and hawkish foreign policy. In March 2025, he became the first sitting vice president to chair the Republican National Committee's finance operation, a role he's used to expand his donor network beyond the Silicon Valley investors who helped launch his political career.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T01:41:57+08:00"
+    },
+    {
+      "id": "b0d0d0fbe810ea96ac2411e229200dccd31521163f447cc63ebb1f537ff0c95f",
+      "source": "CNBC",
+      "title": "Wall Street looks for clues on next rate hike",
+      "publishedAtSgt": "2026-12-30T19:43:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A report about the company that is providing funding for Oracle's chips provides an insight into the world of AI vendor financing. Happening now: Fed minutes Investors are eagerly anticipating the Federal Reserve's release of the minutes from its December policy meeting, where the central bank unanimously decided to raise its main policy rate by 25 basis points to 4%-4.25%.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T01:41:58+08:00"
+    },
     {
       "id": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
       "source": "CNBC",
@@ -1565,36 +1596,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-18T02:28:36+08:00"
-    },
-    {
-      "id": "29847e901e228a325edd85795ad79aa3d75189bf3c6b867fc721edad32a40895",
-      "source": "CNBC",
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "publishedAtSgt": "2026-12-17T21:51:23+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Up-and-coming cybersecurity companies may gain an edge fighting artificial intelligence-driven attacks. \"We're going to see the new CrowdStrikes, the new Palo Altos come up down the line.\" Ramzan has more than 20 years of experience in the cybersecurity space — serving as chief technology officer at several firms including RSA Security. \"As technology proliferates, we'll see a world in which those niche areas become the more prominent critical security problems,\" Ramzan said.",
-      "feeds": [
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-18T02:28:38+08:00"
-    },
-    {
-      "id": "3dc192166d343cf972b0abb0b2757958ffc73c70e5c42e6f2f536ca21cea331b",
-      "source": "CNBC",
-      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-      "publishedAtSgt": "2026-12-17T20:43:19+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Micron Technology led chip stocks higher on Wednesday, rising nearly 8% after Apple announced an $8.5 billion deal with the chipmaker to boost development of memory chips in the U.S. Global chip stocks also rallied with Be Semiconductor, ASM International, and STMicroelectronics all up over 4% in early European trade. Bank stocks ended Wednesday's trading session slightly higher after a 12-day losing streak.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-18T02:28:38+08:00"
     }
   ]
 }
