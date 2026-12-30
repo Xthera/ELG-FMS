@@ -1,10 +1,101 @@
 {
-  "generatedAtSgt": "2026-12-30T09:01:00.292299+08:00",
+  "generatedAtSgt": "2026-12-30T16:14:39.744800+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 109,
+  "articleCount": 112,
   "analyses": [
+    {
+      "articleId": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Asian bank cyberattacks resulted in $20 million in unauthorized transfers and longer customer wait times. Industry experts and executives highlight the growing threat of AI-powered cyberattacks targeting payment and banking systems, increasing both attack frequency and operational risks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Asia",
+        "Switzerland"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors in financial institutions should monitor cybersecurity preparedness and potential operational risks, as rising cyberattack frequencies and potential system disruptions can impact bank profitability and customer trust.",
+      "reasoning": "The article details cyberattacks on Asian banks resulting in financial loss and potential operational delays, alongside industry warnings regarding AI-driven threats. It is classified under TECHNOLOGY and reflects negative sentiment concerning cybersecurity risks in the financial sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "publishedAtSgt": "2026-12-30T15:50:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T15:58:26+08:00"
+    },
+    {
+      "articleId": "fbc45e00c934ca0b55ce0350132097122c96bb92d0c8c9512099a127360d1095",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields edged higher as investors awaited minutes from the Federal Reserve's December meeting to gauge potential rate hike decisions for January and beyond.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Government"
+      ],
+      "investorImpact": "Investors are closely watching Fed minutes for clues on interest rate trajectories, which directly affect bond pricing and yields across fixed income portfolios.",
+      "reasoning": "Classified as MARKET due to direct reporting on Treasury yields and Federal Reserve meeting expectations. Important for rate-sensitive fixed income monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "publishedAtSgt": "2026-12-30T15:49:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T15:58:26+08:00"
+    },
+    {
+      "articleId": "229b6156f037a4b1b361ea9399d62f203af68f9a307d3510618df598fc694634",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "LOW",
+      "summary": "Luxury investments such as diamonds and wine are currently experiencing a downturn, yet intangible emotional yields, private enjoyment, and social signaling continue to drive interest. Meanwhile, younger investors are supporting growth in collectible prints and entry-level paintings priced below $50,000 despite difficult conditions in the broader art market.",
+      "assetClasses": [
+        "Alternative Investments",
+        "Collectibles",
+        "Art"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Luxury Goods"
+      ],
+      "investorImpact": "While traditional luxury collectibles face a downturn, alternative asset investors should note the resilience of entry-level art segments and the psychological drivers supporting niche valuations, though the broader impact on institutional portfolios remains minimal.",
+      "reasoning": "The article is classified under MARKET with a MIXED sentiment because luxury collectibles face financial downturns balanced by non-financial emotional dividends and niche growth among younger demographics. It is of LOW importance and limited fund monitoring relevance for standard multi-asset institutional funds.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "publishedAtSgt": "2026-12-30T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T15:58:26+08:00"
+    },
     {
       "articleId": "17ce8a208aaab465251b6d762ca2e497c0d4a8aa0e4911f35a0434ba26d8b1a1",
       "relevant": true,
