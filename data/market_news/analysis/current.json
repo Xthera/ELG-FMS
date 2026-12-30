@@ -1,10 +1,39 @@
 {
-  "generatedAtSgt": "2026-12-30T02:22:18.138964+08:00",
+  "generatedAtSgt": "2026-12-30T09:01:00.292299+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 108,
+  "articleCount": 109,
   "analyses": [
+    {
+      "articleId": "17ce8a208aaab465251b6d762ca2e497c0d4a8aa0e4911f35a0434ba26d8b1a1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China's stock market is heading toward its worst year since 2022 amid a two-speed economy and a deepening economic imbalance reliant on exports, while strong long-term AI growth prospects fail to translate into attractive company-level investment opportunities.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors with exposure to Chinese equities face ongoing volatility and poor stock performance, as structural economic imbalances and weak individual company-level returns offset long-term sectoral growth trends like AI.",
+      "reasoning": "Classified as MARKET due to its direct coverage of China's stock market performance and economic imbalances. Sentiment is NEGATIVE reflecting the worst year since 2022. Importance is HIGH given the size of the Chinese market and relevance to global portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "publishedAtSgt": "2026-12-30T07:59:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T08:45:17+08:00"
+    },
     {
       "articleId": "c38506d81afff72e4d43733636b4f31bbb186cc2a25d14733580318502ee81ce",
       "relevant": true,
