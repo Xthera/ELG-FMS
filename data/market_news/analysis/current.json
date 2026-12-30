@@ -1,10 +1,69 @@
 {
-  "generatedAtSgt": "2026-12-30T16:14:39.744800+08:00",
+  "generatedAtSgt": "2026-12-31T01:57:35.649908+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 112,
+  "articleCount": 114,
   "analyses": [
+    {
+      "articleId": "76484c67b81a340e31233e3feb657dc1ee9d5157516dd49de8baa424904dd047",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The article discusses the political dynamics and differing ideologies of figures like Vance and Rubio within the Republican party regarding economic populism versus traditional free market policies, alongside fundraising efforts involving donor networks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Cuba"
+      ],
+      "sectors": [
+        "Government",
+        "Politics"
+      ],
+      "investorImpact": "Potential policy shifts and political realignments could influence future regulatory, fiscal, and foreign policies affecting broader equity markets.",
+      "reasoning": "Classified as Geopolitical due to its focus on foreign policy stances and political dynamics involving U.S. leadership, which carries medium importance for monitoring potential administration shifts.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "publishedAtSgt": "2026-12-30T21:48:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-31T01:41:57+08:00"
+    },
+    {
+      "articleId": "b0d0d0fbe810ea96ac2411e229200dccd31521163f447cc63ebb1f537ff0c95f",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Investors await the Federal Reserve's release of the minutes from its December policy meeting, where the central bank raised its main policy rate by 25 basis points to 4%-4.25%.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The release of Fed minutes provides critical clues regarding future interest rate hikes and monetary policy direction, which heavily influences valuations across equities and fixed income assets.",
+      "reasoning": "Classified as ECONOMIC because it deals directly with central bank policy and interest rates. It is important for fund monitoring as it impacts broad macroeconomic conditions and asset pricing.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Wall Street looks for clues on next rate hike",
+      "publishedAtSgt": "2026-12-30T19:43:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-31T01:41:58+08:00"
+    },
     {
       "articleId": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
       "relevant": true,
