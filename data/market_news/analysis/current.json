@@ -1,10 +1,165 @@
 {
-  "generatedAtSgt": "2026-12-31T16:14:50.398680+08:00",
+  "generatedAtSgt": "2027-01-01T02:12:57.897876+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 100,
+  "articleCount": 87,
   "analyses": [
+    {
+      "articleId": "c10d844a243710e9933911b1c8658599f5c70f687558eceea1db759e9a81b7ce",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The 10-year Treasury yield surged above 5.1% and oil prices rallied following reports that the White House is considering fresh strikes on Iran, compounding pressure from expectations of further Federal Reserve interest rate hikes in 2027.",
+      "assetClasses": [
+        "Fixed Income",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Financials"
+      ],
+      "investorImpact": "Rising Treasury yields and surging oil prices driven by geopolitical tensions create negative headwinds for equity valuations, increase borrowing costs, and heighten volatility across asset classes.",
+      "reasoning": "The article is classified as MARKET due to the direct impact on Treasury yields and oil prices, carrying high importance and negative sentiment because it combines geopolitical escalation in the Middle East with tightening monetary policy expectations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "publishedAtSgt": "2027-01-01T01:19:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2027-01-01T01:56:12+08:00"
+    },
+    {
+      "articleId": "001b53a59e13e0859d99152249ba34b8d6379fbbce38b95713405eff3f6951f9",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Copper prices spiked following the White House announcement of a 15% tariff on refined imports of the metal, aimed at boosting domestic production while prompting buyers to rush for existing stock.",
+      "assetClasses": [
+        "Commodities",
+        "Metals"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Mining",
+        "Manufacturing",
+        "Materials"
+      ],
+      "investorImpact": "The tariff increases short-term copper prices and buying activity, but raises manufacturing costs, impacting industrial sectors and commodity investors.",
+      "reasoning": "Classified as Geopolitical due to the executive tariff action, with direct market impacts on commodity prices and supply chain costs for manufacturers.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "publishedAtSgt": "2027-01-01T01:08:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2027-01-01T01:56:11+08:00"
+    },
+    {
+      "articleId": "24de6896e53ebad75c22d79786e9915461c3c4a84ce979225632d7985089fb30",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The article outlines four key themes for energy investing in 2027, focusing on geopolitical risks such as situations involving Iran, the Strait of Hormuz, and Houthi attacks, alongside monitoring the refined products market and renewable and new energy stocks.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Middle East",
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Renewables"
+      ],
+      "investorImpact": "Energy investors must monitor geopolitical tensions in key shipping lanes like the Strait of Hormuz and developments in refined products and renewable energy stocks to navigate oil price volatility and identify upside potential in 2027.",
+      "reasoning": "Classified as GEOPOLITICAL because it emphasizes the impact of conflicts and regional security issues on oil prices and energy infrastructure, which directly influence market sentiment and sector performance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "publishedAtSgt": "2027-01-01T01:02:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2027-01-01T01:56:11+08:00"
+    },
+    {
+      "articleId": "a0945ebd9cec00a9b499afd16a19148805548269b44ca43b94b04ce3400820e0",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Oil prices jumped approximately 6% following a report that President Donald Trump is considering major new military strikes on Iran, heading toward their biggest annual gain in five years.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "Iran",
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The sudden spike in oil prices directly impacts energy sector equities and inflation expectations, creating heightened volatility for commodities and risk assets.",
+      "reasoning": "Classified as GEOPOLITICAL and MARKET due to the direct impact of military strike rumors on global oil benchmarks and commodity markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "publishedAtSgt": "2027-01-01T00:52:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2027-01-01T01:56:11+08:00"
+    },
+    {
+      "articleId": "ece2cfba5c276b481ade2096eceb03b53a6d98b8fcfe0a4e25540b5376e92cab",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Stocks dropped on the final day of 2026, benefiting energy stocks while negatively impacting travel-and-leisure and other consumer-oriented stocks, alongside discussions on potential portfolio changes for 2027.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Consumer Discretionary",
+        "Travel and Leisure"
+      ],
+      "investorImpact": "Investors should monitor year-end sector rotation dynamics and potential portfolio adjustments going into 2027, particularly the divergence between energy and consumer-oriented stocks.",
+      "reasoning": "The article is classified as MARKET because it discusses stock market performance at year-end with sector-specific impacts. Sentiment is NEGATIVE due to the drop in stocks, and it is relevant for fund monitoring as it highlights sector rotation trends heading into the new year.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+      "publishedAtSgt": "2027-01-01T00:15:11+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2027-01-01T01:56:11+08:00"
+    },
     {
       "articleId": "393519c655853921cd781cf3c2b0dec545dddf93477ea4779faa52c52b8efd75",
       "relevant": true,
@@ -93,6 +248,36 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-31T08:29:17+08:00"
+    },
+    {
+      "articleId": "bea986e160214c893ec0ddad75a8dd5c99a7b1112ea08840d7dece680af1a3ef",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Forecasts for 2027 commercial real estate suggest opportunities in REITs driven by potential public-private valuation gap narrowing, strong balance sheets, and historical rebounds following interest rate hikes, alongside continued economic expansion and AI-related investment growth.",
+      "assetClasses": [
+        "Real Estate",
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Technology"
+      ],
+      "investorImpact": "Investors can look to REITs and commercial real estate as potential opportunities in 2027, particularly as valuation gaps narrow and strong operating performance supports historical rebound patterns following rate hikes.",
+      "reasoning": "The article discusses sector-specific market conditions, valuation adjustments, and investment opportunities for commercial real estate and REITs looking toward 2027, making it relevant for market monitoring and investment strategies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "publishedAtSgt": "2026-12-31T00:02:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2027-01-01T01:56:16+08:00"
     },
     {
       "articleId": "76484c67b81a340e31233e3feb657dc1ee9d5157516dd49de8baa424904dd047",
@@ -2421,571 +2606,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-19T04:34:08+08:00"
-    },
-    {
-      "articleId": "56ce3c0dd5fb92bbb788eb67cd8dfb13d6eaee4cd1308a03c5f46c960814c1b4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "According to a Botoff Consulting report, 45% of family offices intend to add staff in 2027 amid a talent war, contrasting with traditional finance firms cutting jobs due to artificial intelligence.",
-      "assetClasses": [
-        "Private Equity",
-        "Alternative Investments"
-      ],
-      "geographies": [],
-      "sectors": [
-        "Financials",
-        "Wealth Management"
-      ],
-      "investorImpact": "Highlights hiring trends and talent costs within the family office segment, which may impact operational expenses for private wealth structures.",
-      "reasoning": "Categorized as MARKET because it discusses hiring trends and compensation within family offices. Importance is LOW as it is a broad industry trend rather than a systemic market mover.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Family offices butt heads as they try to boost headcount",
-      "publishedAtSgt": "2026-12-18T23:54:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-19T04:34:13+08:00"
-    },
-    {
-      "articleId": "a344c614d57cfc3b8b54d51c66b64dec105ed502d669b55e4fd9a9530d56254d",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Copper faces strong headwinds heading into 2027 due to potential AI buildout stalls and chip export controls, though many investors maintain a bullish long-term outlook.",
-      "assetClasses": [
-        "Commodities",
-        "ETFs",
-        "Equities"
-      ],
-      "geographies": [],
-      "sectors": [
-        "Metals and Mining",
-        "Technology"
-      ],
-      "investorImpact": "Investors with exposure to copper futures, related mining equities, or commodity ETFs should monitor the shifting sentiment around AI infrastructure buildout and export controls.",
-      "reasoning": "Classified as MARKET because it discusses copper price forecasts, sentiment shifts, and trading exposures. Sentiment is MIXED due to near-term headwinds paired with long-term bullishness.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-      "publishedAtSgt": "2026-12-18T22:32:46+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-19T04:34:13+08:00"
-    },
-    {
-      "articleId": "1dc2ed02a757c0559b97dcca124cfb9eb0e8729672599d635c27f27d73fd9ace",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Frontier algorithm company Anthropic is set to join the Nasdaq-100 index following an anticipated $18.7 billion of inflows from ETF investors, according to JPMorgan.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Index inclusion typically drives strong buying demand from ETFs and institutional funds tracking the Nasdaq-100, providing upward momentum for the stock.",
-      "reasoning": "The inclusion of a major AI company into a premier stock index like the Nasdaq-100 is a significant market event that impacts equity flows and tech sector valuations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-      "publishedAtSgt": "2026-12-18T21:39:23+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T21:57:30+08:00"
-    },
-    {
-      "articleId": "5bfb59a660fac3c013de6409ccc9e6262673f63b559badc31d8581af2f3529cf",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Brent oil prices hold near $90 per barrel, remaining on track for weekly gains of over 5% following a surge in Iranian attacks on oil tankers across the Middle East, renewing supply disruption concerns in the Persian Gulf.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "Middle East",
-        "Persian Gulf",
-        "Global"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas",
-        "Transportation"
-      ],
-      "investorImpact": "Escalating geopolitical conflict in the Middle East threatening oil supply routes can lead to higher energy costs, driving inflationary pressures and impacting sectors sensitive to fuel prices.",
-      "reasoning": "Classified as GEOPOLITICAL due to military strikes on oil tankers in the Middle East, and HIGH importance given the direct impact on global energy supplies and crude oil prices staying near $90.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "publishedAtSgt": "2026-12-18T20:56:43+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-18T21:57:30+08:00"
-    },
-    {
-      "articleId": "fbaca095393c0ffe91c729b6d9a09b0a66229df0162d957d64d307ca26955f0c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Airlines are increasing their focus on premium cabins like business class and premium economy to drive profits, moving away from free upgrades. Meanwhile, carriers face challenges from rising fares up nearly 30% year over year and soaring fuel costs linked to geopolitical tensions.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Airlines",
-        "Travel",
-        "Transportation"
-      ],
-      "investorImpact": "Investors should monitor airline sector margins, as shifts toward premium seating strategies help offset rising fuel and operational costs, though broader economic and geopolitical pressures remain a factor.",
-      "reasoning": "The article discusses sector-wide structural shifts in airline revenue generation and pricing dynamics, making it relevant for market and sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "publishedAtSgt": "2026-12-18T20:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T21:57:29+08:00"
-    },
-    {
-      "articleId": "1b5cdd59e723967b21fffd1fb589e2de668a955fb6c3184cb79052b7ba38421b",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Renewed optimism on AI-exposed stocks has driven the Philly semiconductor index up 15.16% over two sessions, marking its best two-day run since 2002. Upcoming Micron earnings will test this tech-fueled market rally amidst strong customer demand for AI infrastructure.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors monitoring the technology sector and broader stock market rally should watch Micron's earnings as a key indicator of continued AI infrastructure spending and sustainability of semiconductor demand.",
-      "reasoning": "Classified as MARKET and TECHNOLOGY because it discusses a major tech-fueled stock market rally and semiconductor index movement tied to AI earnings. It is highly important for tracking equity sentiment and sector momentum.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Micron earnings test tech-fueled stock market rally",
-      "publishedAtSgt": "2026-12-18T19:14:04+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T21:57:30+08:00"
-    },
-    {
-      "articleId": "325940ea9603ca6984b57a50f70181802fe37a14ec7bf64f19217dd8703c53ea",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "South Korea's central bank faces a potential historic strike for the first time since its establishment in 1950, driven by employee backlash against a proposed relocation outside Seoul and concerns over the bank's independence and credibility.",
-      "assetClasses": [
-        "Currencies",
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "South Korea"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "A potential strike at the central bank of a major economy can create uncertainty regarding monetary policy execution, domestic financial stability, and local currency confidence.",
-      "reasoning": "Classified as ECONOMIC because it pertains directly to central bank operations and institutional stability. It is relevant for fund monitoring as central bank disruptions impact local market sentiment and currency valuation.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-      "publishedAtSgt": "2026-12-18T14:19:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T14:40:46+08:00"
-    },
-    {
-      "articleId": "5c62da6aa754165ba58d7b88a85f80b9ba64f98a38a94a5d7f227b85f4feb737",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5% due to rising core inflation, while noting risks from the Middle East, AI demand, and exchange rate shifts.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "Japan",
-        "Middle East"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "The rate hike to a 31-year high impacts Japanese bond yields, currency valuations, and borrowing costs, affecting multi-asset portfolios exposed to Japan.",
-      "reasoning": "The article reports a significant central bank interest rate decision and inflationary developments in a major economy, making it critical for macroeconomic fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "publishedAtSgt": "2026-12-18T11:58:03+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
-    },
-    {
-      "articleId": "2878e4b726be54f551ce2447a82f83c410e868a97302fc58a9336335c1276561",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Micron reported a beat-and-raise quarter, but its stock faced downward pressure due to factors such as the trade ratio, wafer manufacturing capacity requirements, advanced High Bandwidth Memory (HBM) generations, and headwinds to DRAM bit supply growth projected for calendar 2027 and 2028.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors in semiconductor stocks and memory manufacturers need to monitor how manufacturing constraints, wafer capacity trade ratios, and HBM transitions impact future bit supply and stock valuations despite positive earnings beats.",
-      "reasoning": "The article is classified as MARKET because it discusses Micron's earnings reaction and stock performance. It is important for sector-specific monitoring regarding memory supply trends and high bandwidth memory headwinds.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-      "publishedAtSgt": "2026-12-18T09:48:52+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
-    },
-    {
-      "articleId": "7b9ffce2afd308085acc94de85d44e359d46b45745783f2b0b94352e30e1b562",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Jim Cramer warns investors to steer clear of rideshare stocks like Uber and Lyft due to intensifying competition from robotaxis and potential pricing pressure from Tesla.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Consumer Discretionary",
-        "Transportation"
-      ],
-      "investorImpact": "Investors holding rideshare equities face headwinds from potential margin compression and market share loss as autonomous vehicle and robotaxi competition escalates.",
-      "reasoning": "Classified as MARKET due to its focus on equity performance and industry competition impacting stock valuations. Sentiment is NEGATIVE based on warnings to avoid the stocks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
-      "publishedAtSgt": "2026-12-18T07:38:41+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
-    },
-    {
-      "articleId": "4dbe64d5fe306be5c186ec4466c9cfae333e4cfa1e49de5eadeb796bcb46825c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Jim Cramer noted that Wall Street's worst fears failed to materialize, leading to a stock market surge as extreme pessimism gave way to relief, particularly following a Senate hearing involving Commerce Secretary Howard Lutnick that benefited the artificial intelligence trade.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The absence of negative catalysts and the relief in sentiment can drive near-term upward momentum in equities, particularly within the technology and artificial intelligence sectors.",
-      "reasoning": "Classified as MARKET due to its focus on stock market performance and investor sentiment. Sentiment is POSITIVE as stocks soared due to fears not materializing. Importance is MEDIUM since it reflects broad market sentiment rather than a major structural economic shift.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-      "publishedAtSgt": "2026-12-18T07:15:50+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T14:40:47+08:00"
-    },
-    {
-      "articleId": "a0eb767650e8a584f72f3b977c9cb454db7a8af582c1bf17a7b65e12c1a78e80",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Micron reported earnings that beat expectations and saw its revenue more than quadruple, driven by the artificial intelligence boom, yet its stock dropped more than 5% in extended trading following significant gains earlier in the year.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Despite strong fundamental performance and massive revenue growth fueled by artificial intelligence demand, the stock drop highlights potential valuation sensitivity and profit-taking risks for high-flying tech equities.",
-      "reasoning": "Classified as MARKET due to the direct focus on corporate earnings performance and subsequent stock price reaction for a major technology company, which is significant for portfolio and equity market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "publishedAtSgt": "2026-12-18T06:01:34+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T06:50:44+08:00"
-    },
-    {
-      "articleId": "59b04b920a1d8574815be2505339ac2af2f51611c95677886b3f46bfc7a5e15b",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "LOW",
-      "summary": "Recent cyberattacks have disrupted state unemployment insurance systems, causing delays for workers trying to file claims or receive temporary cash payments.",
-      "assetClasses": [],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Government",
-        "Technology"
-      ],
-      "investorImpact": "The disruptions are localized to state unemployment insurance systems and temporary, offering negligible broader impact on overall market trends or major asset classes.",
-      "reasoning": "While the article covers an economic topic regarding unemployment benefits, the operational disruptions caused by cyberattacks are primarily administrative and localized, having limited macro-financial or fund-monitoring significance.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-      "publishedAtSgt": "2026-12-18T05:14:42+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-18T06:50:44+08:00"
-    },
-    {
-      "articleId": "d2cfac21e7f08f0f96ade367e868523ff50072efd300f8b7f37ec0d318e1f5e4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "OpenAI is hiring a dedicated retail investor relations role, signaling active preparation for a future initial public offering and shaping public communication strategies for retail shareholders.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The potential IPO of a major artificial intelligence leader like OpenAI represents a monumental upcoming liquidity and market event that will heavily impact technology allocations and broader equity markets.",
-      "reasoning": "Classified as MARKET due to direct ties to an expected IPO and corporate investor relations strategy. Significance is HIGH given OpenAI's central role in the AI sector and capital markets interest.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "publishedAtSgt": "2026-12-18T02:13:56+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T02:28:30+08:00"
-    },
-    {
-      "articleId": "d128aeb009ce3b6f2484f3abab4120a419d87ed24ac2014194584d7e69eacf49",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Stellantis shares rebounded after the automaker firmly denied market rumors and press reports regarding a potential capital raise and payment deferrals to suppliers. The company stated it is not considering a capital increase, following all-time low share prices driven by waning investor confidence.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Automotive"
-      ],
-      "investorImpact": "The strong denial of a capital raise provides temporary relief and a stock rebound, easing immediate dilution fears for equity investors, though underlying concerns regarding execution and declining share prices persist.",
-      "reasoning": "The article is classified under MARKET because it directly concerns stock price movements, corporate communications regarding capital structure, and investor sentiment for a major automotive company. It is relevant for fund monitoring due to its impact on equity holdings in the automotive sector.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-      "publishedAtSgt": "2026-12-18T01:08:07+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T02:28:30+08:00"
-    },
-    {
-      "articleId": "f7e5d8a1936517caddbcc274807d2f835b6db8e940152ad6b09f9b0967867a37",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Nike is preparing to report its fiscal second-quarter earnings, focusing on its business turnaround strategy known as Pace, which includes opening a new global campus in India for growth.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "India"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Retail"
-      ],
-      "investorImpact": "Investors will monitor Nike's earnings report and turnaround strategy execution to gauge the effectiveness of its restructuring efforts and international growth plans.",
-      "reasoning": "The article is classified under MARKET because it previews upcoming earnings for a major publicly traded corporation. It is important for monitoring consumer discretionary sector performance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nike is set to report earnings after the bell. Here's what to expect",
-      "publishedAtSgt": "2026-12-18T01:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T02:28:29+08:00"
-    },
-    {
-      "articleId": "630eb07c61ba053554341bfa2fe9a28b2cdc565ebab7a1525ac367009cb9e138",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Chicago Fed President Austan Goolsbee warned that inflationary pressures from artificial intelligence, specifically driven by the AI data center buildout, are posing a dangerous demand-driven inflation threat to the U.S. economy.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Energy",
-        "Real Estate"
-      ],
-      "investorImpact": "Fed warnings about demand-driven inflation from AI infrastructure investments signal a higher risk of prolonged higher interest rates, impacting equity valuations and bond yields.",
-      "reasoning": "The article discusses critical monetary policy and macroeconomic inflation risks stemming from technological infrastructure buildout, making it highly relevant for economic and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "publishedAtSgt": "2026-12-18T00:27:31+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-18T02:28:29+08:00"
-    },
-    {
-      "articleId": "cc755d0b245e7c170d8f5e04929e3f1aa2351dcb0ef31cbf54b6a42a29c81b6d",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Charles Schwab's Thinkorswim trading platform suffered a multi-day outage attributed to suspicious activity discovered during a cybersecurity review, highlighting growing operational and cybersecurity vulnerabilities in the financial services sector.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Investors utilizing the Thinkorswim platform faced trading disruptions, while broader financial sector participants must contend with rising operational and cybersecurity risks amid escalating industry-wide outages.",
-      "reasoning": "The article is classified under TECHNOLOGY due to the platform outage and cybersecurity review context. It is relevant to fund monitoring because operational and cyber resilience issues directly impact financial institutions and market access.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "publishedAtSgt": "2026-12-18T00:17:21+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-12-18T02:28:29+08:00"
-    },
-    {
-      "articleId": "8d2781fb31411ce0911e96a448c2260eaa818a2f6197bd51c08473e73b5bffe3",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Crude oil prices surged by 3% following an escalation of attacks by Iran on Middle East tankers within the Persian Gulf and Strait of Hormuz over a 24-hour period.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "Middle East",
-        "Iran",
-        "Persian Gulf",
-        "Strait of Hormuz"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas",
-        "Shipping"
-      ],
-      "investorImpact": "The escalation in the Middle East and attacks on tankers directly threaten global oil supply chains, driving up oil prices and increasing volatility in energy and shipping sectors.",
-      "reasoning": "Classified as GEOPOLITICAL due to state-backed military actions disrupting shipping lanes, with significant implications for global commodity markets and energy sector pricing.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-      "publishedAtSgt": "2026-12-18T00:04:38+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-18T02:28:30+08:00"
     }
   ]
 }
