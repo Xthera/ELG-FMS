@@ -52,8 +52,23 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-31T08:29:17+08:00"
+    },
+    {
+      "id": "bea986e160214c893ec0ddad75a8dd5c99a7b1112ea08840d7dece680af1a3ef",
+      "source": "CNBC",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "publishedAtSgt": "2026-12-31T00:02:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Further repricing of tech and AI stocks and a narrowing of the public-private real estate valuation gap could favor REITs next year, particularly given their strong operating performance and balance sheets,\" according to the forecast, which notes that REITs have historically rebounded following sharp increases in interest rates. \"We expect the economy to continue expanding in 2027, with AI-related investment providing an important source of growth.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2027-01-01T01:56:16+08:00"
     }
   ],
-  "articleCount": 3,
-  "updatedAtSgt": "2026-12-31T15:59:09+08:00"
+  "articleCount": 4,
+  "updatedAtSgt": "2027-01-01T01:56:16+08:00"
 }
