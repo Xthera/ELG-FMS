@@ -1,10 +1,40 @@
 {
-  "generatedAtSgt": "2026-12-31T08:45:27.168034+08:00",
+  "generatedAtSgt": "2026-12-31T16:14:50.398680+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 99,
+  "articleCount": 100,
   "analyses": [
+    {
+      "articleId": "393519c655853921cd781cf3c2b0dec545dddf93477ea4779faa52c52b8efd75",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Pharmaceutical stocks face a testing year in 2027 due to cheaper GLP-1 drugs, upcoming cancer trials, and patent cliffs, leading analysts to expect more selective investor behavior after a crowded 2026.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "Europe"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "investorImpact": "Investors in pharmaceutical equities must exercise greater selectivity due to slowing earnings growth, valuation pressures, and upcoming product and patent challenges, though defensive appeal remains in certain regions like Europe.",
+      "reasoning": "The article discusses market trends and valuation pressures for pharmaceutical stocks heading into 2027, making it relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "publishedAtSgt": "2026-12-31T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-31T15:59:09+08:00"
+    },
     {
       "articleId": "94cc7feaeca3310a3c2fc475b47aa5cab9659f516d7503a58111f2c9a1b026bf",
       "relevant": true,
