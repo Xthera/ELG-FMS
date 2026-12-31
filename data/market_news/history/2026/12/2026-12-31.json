@@ -5,6 +5,22 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "393519c655853921cd781cf3c2b0dec545dddf93477ea4779faa52c52b8efd75",
+      "source": "CNBC",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "publishedAtSgt": "2026-12-31T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Now, investors are looking to two of the industry's biggest markets for signs of where the next wave of growth will come from. Where analysts are placing bets Analysts expect investors to become increasingly selective in 2027, as valuations rose and the trade became more crowded in 2026. Citi sees continued appetite for defensive stocks supporting European drugmakers even as earnings growth slows, with its price targets implying a total return of around 20% over 12 months.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T15:59:09+08:00"
+    },
+    {
       "id": "94cc7feaeca3310a3c2fc475b47aa5cab9659f516d7503a58111f2c9a1b026bf",
       "source": "CNBC",
       "title": "Prediction market traders are split on rate outlook for 2027",
@@ -38,6 +54,6 @@
       "collectedAtSgt": "2026-12-31T08:29:17+08:00"
     }
   ],
-  "articleCount": 2,
-  "updatedAtSgt": "2026-12-31T08:29:17+08:00"
+  "articleCount": 3,
+  "updatedAtSgt": "2026-12-31T15:59:09+08:00"
 }

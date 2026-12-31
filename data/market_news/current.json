@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-31T08:29:21+08:00",
+  "generatedAtSgt": "2026-12-31T15:59:09+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,22 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "393519c655853921cd781cf3c2b0dec545dddf93477ea4779faa52c52b8efd75",
+      "source": "CNBC",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "publishedAtSgt": "2026-12-31T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Now, investors are looking to two of the industry's biggest markets for signs of where the next wave of growth will come from. Where analysts are placing bets Analysts expect investors to become increasingly selective in 2027, as valuations rose and the trade became more crowded in 2026. Citi sees continued appetite for defensive stocks supporting European drugmakers even as earnings growth slows, with its price targets implying a total return of around 20% over 12 months.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T15:59:09+08:00"
+    },
     {
       "id": "94cc7feaeca3310a3c2fc475b47aa5cab9659f516d7503a58111f2c9a1b026bf",
       "source": "CNBC",
@@ -1582,23 +1598,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-18T02:28:30+08:00"
-    },
-    {
-      "id": "4c58bb213f80519e46b9741639e2ed7edfbe0bd2c720e81304e62c4b535fe1e1",
-      "source": "CNBC",
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "publishedAtSgt": "2026-12-17T23:09:51+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.\" The ECB's staff projections estimated economic growth at 1.1% in 2026, followed by a rate of 1.4% for each of the next three...",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:28:37+08:00"
     }
   ]
 }
