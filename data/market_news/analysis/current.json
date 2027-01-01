@@ -1,10 +1,40 @@
 {
-  "generatedAtSgt": "2027-01-01T16:43:40.246706+08:00",
+  "generatedAtSgt": "2027-01-02T02:32:27.117686+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 89,
+  "articleCount": 84,
   "analyses": [
+    {
+      "articleId": "b13e0da14bb2429a47de0669440a51aecd80644bca9263d85c32b0e7c7a6215e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "New York State's Responsible AI Safety and Education (RAISE) Act goes into effect, imposing stringent AI safety incident reporting requirements within 72 hours for major AI model developers.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "New York"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Major AI developers such as OpenAI, Anthropic, Google, and Meta face stricter regulatory compliance and potential operational friction in New York, which may impact development timelines and legal overhead.",
+      "reasoning": "The article details a new state-level AI regulation taking effect that directly impacts major tech companies, making it relevant for technology sector monitoring and regulatory compliance tracking.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "publishedAtSgt": "2027-01-02T01:22:10+08:00",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2027-01-02T02:16:43+08:00"
+    },
     {
       "articleId": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
       "relevant": true,
@@ -2499,178 +2529,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-20T03:51:47+08:00"
-    },
-    {
-      "articleId": "7657b6387202109698b7a0c3e950eeb110583ee5940474c35a2d4e816280ac40",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "Jim Cramer shares two general investing lessons, advising investors to look past headline numbers and wait for the full story before reacting to market moves.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "The article offers general educational advice for individual investors rather than actionable market-moving data or specific portfolio catalysts.",
-      "reasoning": "Classified as MARKET because it provides commentary on stock trading and investor psychology. It has low importance and fund monitoring relevance is false because it contains no specific fundamental data or macroeconomic events affecting institutional fund portfolios.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "publishedAtSgt": "2026-12-19T07:14:06+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-19T09:21:47+08:00"
-    },
-    {
-      "articleId": "98691bb18d9804ed250e8b363861778506c3cbf9b671d642cf7c8ddcd4df739f",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "New York Fed President John Williams stated that AI-driven economic demand is pushing up prices, which will likely require higher interest rates, contrasting with National Economic Council Director Kevin Hassett's view that Fed officials may be misinterpreting traditional economic models like the Phillips curve.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Higher interest rate expectations driven by AI-related inflationary pressures could increase borrowing costs and create valuation headwinds for equities, particularly growth and technology sectors, while impacting fixed income yields.",
-      "reasoning": "The article discusses critical monetary policy implications regarding inflation and interest rates driven by technological shifts, making it highly relevant for economic and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "publishedAtSgt": "2026-12-19T03:54:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-19T04:34:09+08:00"
-    },
-    {
-      "articleId": "670a505c7862a8cba481c79c53953ad50ed98bd246ae73e5aa795d52d47d39c7",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "An upcoming Nasdaq 100 inclusion for a new IPO and Micron Technology's progress in the artificial intelligence sector are highlighted, alongside portfolio adjustments involving Bank of New York shares within an investing club context.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Index inclusions and advancements in AI supply chains can create short-term price momentum and increased institutional demand for the affected equities.",
-      "reasoning": "The article discusses index rebalancing and company-specific advancements in AI which directly impact equity markets and portfolio positioning.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "publishedAtSgt": "2026-12-19T03:31:31+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-19T04:34:09+08:00"
-    },
-    {
-      "articleId": "097d8d4a716acf48bb1e41bd0e2ce029ec7d8630927e5ff47920fa192a9afaed",
-      "relevant": false,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "A federal lawsuit has been filed to overturn President Donald Trump's executive order that renamed Lake Ontario to Lake America amid trade tensions with Canada.",
-      "assetClasses": [],
-      "geographies": [
-        "United States",
-        "Canada"
-      ],
-      "sectors": [],
-      "investorImpact": "The lawsuit represents a localized legal challenge regarding executive authority and naming conventions, carrying no direct material impact on financial markets, asset classes, or corporate earnings.",
-      "reasoning": "While the article touches upon geopolitical tensions between the US and Canada, the core subject is a domestic legal challenge over a geographic renaming rather than a substantive economic or trade policy shift. Therefore, it is not meaningful for fund monitoring.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "publishedAtSgt": "2026-12-19T03:01:45+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 52,
-      "collectorRelevanceReason": "supporting_geopolitical_economic_description",
-      "collectedAtSgt": "2026-12-19T04:34:09+08:00"
-    },
-    {
-      "articleId": "1c14c822ae22981891d02389b904dd316522e2c437dc0bef3a807ed79f6d855a",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Bank stocks appear to be pricing in a recession, with valuation compression and credit anxiety already reflected in share prices despite ongoing concerns over inflation, rising rates, and heavy debt loads, potentially creating a lucrative trade.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "Investors may find potential buying opportunities in bank stocks as current share prices already factor in recession risks, limiting further downside.",
-      "reasoning": "The article discusses valuation trends and investment opportunities in the banking sector amid macroeconomic concerns, making it relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "publishedAtSgt": "2026-12-19T02:15:23+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-19T04:34:09+08:00"
-    },
-    {
-      "articleId": "dc83e3eb5473623a5e49a4948ee127e16ed31382b2bca98d19eb10fc0d73e9d4",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "The Federal Reserve is currently reconsidering how it communicates future interest rate paths to the public and markets, with potential changes to the traditional 'dot plot' grid of individual officials' expectations as officials like Warsh decline to submit forecasts.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "Potential changes to Federal Reserve signaling mechanisms could alter how market participants gauge future monetary policy, introducing volatility or shifting how interest rate expectations are priced into financial assets.",
-      "reasoning": "The article discusses changes in Federal Reserve forecasting and communication policy, which is a high-importance topic for macroeconomic monitoring and market sentiment analysis.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "publishedAtSgt": "2026-12-19T01:11:02+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-19T04:34:08+08:00"
     }
   ]
 }
