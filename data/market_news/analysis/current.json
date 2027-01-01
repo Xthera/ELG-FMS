@@ -1,10 +1,75 @@
 {
-  "generatedAtSgt": "2027-01-01T02:12:57.897876+08:00",
+  "generatedAtSgt": "2027-01-01T08:59:48.567515+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 87,
+  "articleCount": 89,
   "analyses": [
+    {
+      "articleId": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "U.S. President Trump has increased tariffs on Canadian autos to 35%, prompting Canadian Prime Minister Mark Carney to condemn the action as entirely unjustified and a violation of the trilateral trade deal with Canada and Mexico.",
+      "assetClasses": [
+        "Equities",
+        "Currencies"
+      ],
+      "geographies": [
+        "United States",
+        "Canada",
+        "North America"
+      ],
+      "sectors": [
+        "Automotive",
+        "Transportation"
+      ],
+      "investorImpact": "The tariff hike increases cost pressures and trade friction for automotive manufacturers operating across the U.S. and Canada, likely impacting sector equities and broader North American trade sentiment.",
+      "reasoning": "Classified as GEOPOLITICAL due to direct trade policy actions and international tensions between the U.S. and Canada, with significant implications for the automotive sector and regional economic relationships.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "publishedAtSgt": "2027-01-01T07:22:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2027-01-01T08:44:03+08:00"
+    },
+    {
+      "articleId": "530d9126f18bc1ba488188b463f479a047df056da503e9972f9dc3e96cb2fe7a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Stocks face pressure from turmoil in the oil and bond markets amid reports that President Donald Trump is considering attacks on Iran, raising concerns over higher oil prices and sticky inflation. Additionally, the administration has imposed a 15% tariff on refined copper, contributing to inflationary pressures and bond sell-offs.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Materials",
+        "Industrials"
+      ],
+      "investorImpact": "Investors face headwinds as geopolitical tensions drive oil prices higher and bond yields rise, while new tariffs on refined copper add to inflationary pressures affecting input costs for multiple sectors.",
+      "reasoning": "The article is classified as MARKET because it directly addresses broad market movements, bond sell-offs, and commodity pressures driven by geopolitical events and tariffs. It is important due to its macro implications for inflation, equities, and fixed income assets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "publishedAtSgt": "2027-01-01T03:29:07+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2027-01-01T08:44:03+08:00"
+    },
     {
       "articleId": "c10d844a243710e9933911b1c8658599f5c70f687558eceea1db759e9a81b7ce",
       "relevant": true,
