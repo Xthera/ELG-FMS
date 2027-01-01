@@ -5,6 +5,37 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
+      "source": "CNBC",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "publishedAtSgt": "2027-01-01T07:22:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "While the tariff hike may further strain trade tensions between the U.S. Prime Minister Mark Carney, in a statement later Thursday, called Trump's tariff actions \"entirely unjustified\" and said they violate the U.S.' trilateral trade deal with Canada and Mexico. Carney has sought to diversify Canada's economic partnerships amid an ongoing trade war with the U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2027-01-01T08:44:03+08:00"
+    },
+    {
+      "id": "530d9126f18bc1ba488188b463f479a047df056da503e9972f9dc3e96cb2fe7a",
+      "source": "CNBC",
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "publishedAtSgt": "2027-01-01T03:29:07+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The biggest problems for stocks on Thursday are the oil and bond markets, following reports that President Donald Trump is considering a new round of attacks on Iran. With traders considering the prospect of higher oil and stickier inflation, bonds are selling off, putting upward pressure on yields. Not helping inflation worries is the Trump administration's imposition of a 15% tariff on refined copper, which is used to make common products like wire and pipe.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2027-01-01T08:44:03+08:00"
+    },
+    {
       "id": "c10d844a243710e9933911b1c8658599f5c70f687558eceea1db759e9a81b7ce",
       "source": "CNBC",
       "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
@@ -82,6 +113,6 @@
       "collectedAtSgt": "2027-01-01T01:56:11+08:00"
     }
   ],
-  "articleCount": 5,
-  "updatedAtSgt": "2027-01-01T01:56:12+08:00"
+  "articleCount": 7,
+  "updatedAtSgt": "2027-01-01T08:44:03+08:00"
 }
