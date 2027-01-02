@@ -1,11 +1,11 @@
 {
-  "generatedAtSgt": "2027-01-02T02:16:47+08:00",
+  "generatedAtSgt": "2027-01-02T08:45:00+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
   "maxArticles": 100,
   "source": "CNBC",
-  "articleCount": 88,
+  "articleCount": 84,
   "articles": [
     {
       "id": "b13e0da14bb2429a47de0669440a51aecd80644bca9263d85c32b0e7c7a6215e",
@@ -1341,68 +1341,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-12-20T03:51:47+08:00"
-    },
-    {
-      "id": "7657b6387202109698b7a0c3e950eeb110583ee5940474c35a2d4e816280ac40",
-      "source": "CNBC",
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "publishedAtSgt": "2026-12-19T07:14:06+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"The stock will then give up all its gains and more, a baffling development for investors who read a bunch of headlines about how great the quarter was.\" \"If you're ever tempted to jump the gun, take a deep breath and make sure you're getting the full story before you pull the trigger,\" he added.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-19T09:21:47+08:00"
-    },
-    {
-      "id": "98691bb18d9804ed250e8b363861778506c3cbf9b671d642cf7c8ddcd4df739f",
-      "source": "CNBC",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "publishedAtSgt": "2026-12-19T03:54:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "New York Federal Reserve President John Williams said Friday that artificial intelligence is creating demand in the economy that is driving up prices and likely will require higher interest rates. National Economic Council Director Kevin Hassett, preceding Williams on CNBC, suggested that Federal Open Market Committee members \"might be overplaying their hand\" by thinking about interest rates \"in an old-fashioned Phillips curve kind of way.\" The Phillips curve generally asserts an inverse...",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-19T04:34:09+08:00"
-    },
-    {
-      "id": "670a505c7862a8cba481c79c53953ad50ed98bd246ae73e5aa795d52d47d39c7",
-      "source": "CNBC",
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "publishedAtSgt": "2026-12-19T03:31:31+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Earlier, we picked up some more Bank of New York shares. The announcement is expected to come after the close, with shares of the AI lab added before Monday's open. (See here for a full list of the stocks in Jim Cramer's Charitable Trust.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-19T04:34:09+08:00"
-    },
-    {
-      "id": "097d8d4a716acf48bb1e41bd0e2ce029ec7d8630927e5ff47920fa192a9afaed",
-      "source": "CNBC",
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "publishedAtSgt": "2026-12-19T03:01:45+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 52,
-      "relevanceReason": "supporting_geopolitical_economic_description",
-      "summary": "A federal lawsuit filed Friday seeks to reverse President Donald Trump's August executive order changing the name of Lake Ontario to \"Lake America\" amid a trade war with Canada. \"The President has no authority to unilaterally rename geographic features on a whim, out of pique, for personal convenience, or as a tool in a trade war,\" the plaintiffs said in the suit in U.S.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-19T04:34:09+08:00"
     }
   ]
 }
